@@ -17,9 +17,9 @@ Hipótese de público: pessoas interessadas em hambúrgueres artesanais e experi
 - Implementação em HTML, CSS e JavaScript, incluindo seleção demonstrativa de produtos e complementos.
 
 ## Limites
-Sem pagamento real, backend, pedidos comerciais ou localização real. Endereço, preços e informações comerciais são fictícios. Fotografias são ilustrativas.
+Sem pagamento real, backend, pedidos comerciais ou localização real. Endereço, preços e informações comerciais são fictícios. As fotografias possuem finalidade ilustrativa e representam os produtos e ambientes da marca fictícia. Foram utilizados bancos de imagens e recursos visuais com apoio de inteligência artificial, conforme documentado nos créditos do projeto.
 
-## Critérios de aceite
+## Critérios de aprovação
 Navegação funcional, identidade visual consistente, ausência de rolagem horizontal indevida, foco visível, leitura confortável, PDF acessível por link e créditos de mídia documentados. Publicação condicionada à revisão dos direitos de uso.
 
 ## Processo
