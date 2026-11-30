@@ -1,0 +1,33 @@
+# Design System — G2P
+
+A referência editável está no Figma. Este documento resume as decisões para implementação.
+
+## Cores
+| Token | Valor |
+|---|---|
+| charcoal | #1A1A1A |
+| cocoa | #2B1D14 |
+| gold-brass | #E0A96D |
+| burnt-red | #C84B31 |
+| off-white | #F9F6F0 |
+| graphite | #333333 |
+| gold-on-light | #79502E |
+| muted-on-dark | #BEB8B0 |
+| divider-dark | #51463E |
+
+Usar dourado escuro sobre superfícies claras quando necessário para contraste. Vermelho queimado é cor de apoio, não obrigatória.
+
+## Tipografia
+Playfair Display para títulos e destaques editoriais; Inter para textos e controles. A Home ainda contém usos de Open Sans, a revisar sem alterar o protótipo aprovado indiscriminadamente.
+
+Web: títulos 40/36/32 px, corpo 20/16 px, rótulos 15 px.
+Cardápio: títulos 34 px, produtos 20/18 px, editorial 17 px, corpo 13/14 px, preços 15 px, legendas 11 px.
+
+## Layout
+Desktop de referência: 1440 px. Mobile proposto: 390 px, margens de 20 px, controles de pelo menos 44 px quando possível. Fotografias com raio de 8 px. Espaçamentos e demais raios conforme variáveis locais do Figma.
+
+## Componentes e movimento
+Botões, cartões de produto, selos, navegação do índice, carrossel e fotografias com zoom. Preservar navegação por teclado, foco visível e alternativa a movimentos automáticos. Respeitar prefers-reduced-motion na implementação.
+
+## Validação
+Auditoria de contraste preliminar realizada no Figma; fundos fotográficos, opacidade e estados interativos ainda exigem revisão visual. Não há declaração de conformidade integral com WCAG.
