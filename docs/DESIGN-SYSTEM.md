@@ -29,5 +29,8 @@ Desktop de referência: 1440 px. Mobile proposto: 390 px, margens de 20 px, cont
 ## Componentes e movimento
 Botões, cartões de produto, selos, navegação do índice, carrossel e fotografias com zoom. Preservar navegação por teclado, foco visível e alternativa a movimentos automáticos. Respeitar prefers-reduced-motion na implementação.
 
+## Mapa ilustrativo
+306 × 188 px, raio 8 px; ruas secundárias #BEB8B0 (1,35 px), avenida #F9F6F0 (2,4 px), marcador #E0A96D. SVG sem API externa. Aprovado no desktop; revisar no mobile.
+
 ## Validação
 Auditoria de contraste preliminar realizada no Figma; fundos fotográficos, opacidade e estados interativos ainda exigem revisão visual. Não há declaração de conformidade integral com WCAG.
