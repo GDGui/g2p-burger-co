@@ -9,8 +9,8 @@
 - [x] 07 Repositório privado e integração
 - [x] 08 Estrutura do Design System
 - [x] 09 Vinculação de tokens e revisão preliminar
-- [ ] 10 Auditoria de mídias — inventário concluído; direitos pendentes
-- [ ] 11 Briefing e documentação — revisão
+- [ ] 10 Auditoria de mídias — inventário consolidado; direitos pendentes
+- [ ] 11 Briefing e documentação — inventário técnico CSV ainda local
 - [ ] 12 Adaptar cardápio para PDF
 - [ ] 13 Exportar e testar PDF
 - [ ] 14 Hospedar e integrar cardápio
@@ -21,4 +21,6 @@
 - [ ] 19 JavaScript
 - [ ] 20 Testes e publicação
 
-Pendências transversais: mapa esquemático fictício, direitos de mídia, teste dos links e vídeo do PDF. Não publicar mídias com direitos não esclarecidos.
+Mapa esquemático aprovado e incorporado ao pacote local.
+
+Pendências transversais: direitos de mídia, teste dos links e vídeo do PDF. Não publicar mídias com direitos não esclarecidos.
