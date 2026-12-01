@@ -9,6 +9,7 @@ Protótipo desktop e cardápio animado aprovados. Pacote de 33 mídias consolida
 - [Briefing](docs/BRIEFING.md)
 - [Design System](docs/DESIGN-SYSTEM.md)
 - [Roadmap](docs/ROADMAP.md)
+- [Créditos de mídia](docs/IMAGE-CREDITS.md)
 
 ## Transparência
 Marca, endereço, preços e produtos fictícios. Mídias ilustrativas de bancos de imagens e geração/tratamento com IA, com revisão humana. A publicação depende da resolução das pendências de direitos de mídia.
