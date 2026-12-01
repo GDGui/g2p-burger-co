@@ -11,11 +11,11 @@
 - [x] 09 Vinculação de tokens e revisão preliminar
 - [ ] 10 Auditoria de mídias — inventário consolidado; direitos pendentes
 - [ ] 11 Briefing e documentação — inventário técnico CSV ainda local
-- [ ] 12 Adaptar cardápio para PDF
-- [ ] 13 Exportar e testar PDF
-- [ ] 14 Hospedar e integrar cardápio
-- [ ] 15 Versão mobile
-- [ ] 16 Validar protótipo responsivo
+- [x] 12 Adaptar cardápio para PDF
+- [x] 13 Exportar e testar PDF
+- [x] 14 Hospedar e integrar cardápio
+- [x] 15 Versão mobile
+- [x] 16 Validar protótipo responsivo
 - [ ] 17 HTML
 - [ ] 18 CSS
 - [ ] 19 JavaScript
@@ -23,4 +23,4 @@
 
 Mapa esquemático aprovado e incorporado ao pacote local.
 
-Pendências transversais: direitos de mídia, teste dos links e vídeo do PDF. Não publicar mídias com direitos não esclarecidos.
+Homologação do protótipo: 01/12/2026. Etapas 10 e 11 mantidas abertas até concluir direitos e inventário técnico. Revalidar links, mídias, acessibilidade e responsividade no navegador antes da publicação. Não publicar mídias com direitos não esclarecidos.
