@@ -1,6 +1,6 @@
 # Créditos de imagem e vídeo — G2P Burger & Co.
 
-Consolidação de 01/12/2026. 33 mídias para desenvolvimento local. Esta relação não constitui autorização geral de publicação. Consulte também o inventário detalhado entregue no pacote local, com evidências e SHA-256.
+Consolidação de 01/12/2026. 34 mídias para desenvolvimento local. Esta relação não constitui autorização geral de publicação. Consulte também o inventário detalhado entregue no pacote local, com evidências e SHA-256.
 
 Licenças: https://www.pexels.com/license/ e https://unsplash.com/license. Não sugerir endosso, nem redistribuir como banco de imagens. Ativos com direitos ou associação pendentes não devem ser publicados até esclarecimento. As cinco imagens geradas para G2P e o mapa têm origem documentada, sem garantia de exclusividade.
 
@@ -39,3 +39,4 @@ Licenças: https://www.pexels.com/license/ e https://unsplash.com/license. Não 
 | `assets/videos/hero-burger.mp4` | https://www.pexels.com/pt-br/video/hamburguer-31741794/ | La Doncella Audiovisual | Captura: grátis; correspondência visual confirmada |
 | `assets/videos/nossa-inspiracao.mp4` | https://www.pexels.com/video/delicious-burger-and-fries-at-cozy-cafe-39494325/ | Syafril Anggara | Captura: grátis; correspondência visual confirmada |
 | `assets/videos/nossa-proposta.mp4` | https://www.pexels.com/video/three-freshly-cooked-hamburgers-5488025/ | Bonus Studio | Associação pendente |
+| `assets/videos/signature-steam.mp4` | Master `G2P-Signature-Steam-V6-Master.mp4` recuperado e incorporado pelo PO. [Camada homologada no Figma](https://www.figma.com/design/SQloJFtpzJqTohIiZYxkb0/?node-id=2766-410) | Não informada | Reprodução em modo mudo e loop validados no Chrome. Direitos de publicação não informados. Alternativa estática: `assets/images/brand/logo-footer.png` |

@@ -1,0 +1,266 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>G2P Burger &amp; Co.</title>
+  <link rel="stylesheet" href="css/fonts.css">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/styles.css">
+  <script type="module" src="js/main.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-brand">
+      <div class="header-logo">
+        <img src="assets/images/brand/logo-header.png" alt="G2P Burger &amp; Co." width="472" height="180">
+        <svg class="golden-flow" viewBox="0 0 236 90" aria-hidden="true" focusable="false">
+          <defs>
+            <linearGradient id="golden-flow-gradient">
+              <stop offset="0%" stop-color="#91602F"/>
+              <stop offset="28%" stop-color="#B77B32"/>
+              <stop offset="43%" stop-color="#E0A96D"/>
+              <stop offset="50%" stop-color="#F8D78B"/>
+              <stop offset="57%" stop-color="#E0A96D"/>
+              <stop offset="72%" stop-color="#B77B32"/>
+              <stop offset="100%" stop-color="#91602F"/>
+              <animateTransform attributeName="gradientTransform" type="rotate"
+                values="0 .5 .5;0 .5 .5;-90 .5 .5;-90 .5 .5;-180 .5 .5;-180 .5 .5;-270 .5 .5;-270 .5 .5;-360 .5 .5"
+                keyTimes="0;.008333333;.25;.258333333;.5;.508333333;.75;.758333333;1"
+                dur="6s" calcMode="linear" repeatCount="indefinite" begin="indefinite"/>
+            </linearGradient>
+            <mask id="golden-flow-outside" maskUnits="userSpaceOnUse" x="0" y="0" width="236" height="90">
+              <rect width="236" height="90" fill="white"/>
+              <ellipse cx="118" cy="45" rx="117" ry="44" fill="black"/>
+            </mask>
+          </defs>
+          <ellipse cx="118" cy="45" rx="117" ry="44" fill="none"
+            stroke="url(#golden-flow-gradient)" stroke-width="2" mask="url(#golden-flow-outside)"/>
+        </svg>
+      </div>
+      <button class="motion-toggle" type="button" aria-label="Pausar animação do logotipo"
+        aria-pressed="false" hidden>
+        <span aria-hidden="true"></span>
+      </button>
+    </div>
+    <button class="menu-toggle" type="button" aria-controls="header-navigation"
+      aria-expanded="false" aria-label="Abrir menu" hidden>
+      <span aria-hidden="true"></span>
+      <span aria-hidden="true"></span>
+      <span aria-hidden="true"></span>
+    </button>
+    <nav id="header-navigation" class="header-navigation" aria-label="Navegação principal">
+      <div class="header-navigation-panel">
+        <ul>
+          <li>
+            <a href="assets/documents/cardapio-g2p.pdf" target="_blank" rel="noopener">
+              O CARDÁPIO<span class="visually-hidden"> (PDF, abre em nova aba)</span>
+            </a>
+          </li>
+          <li><a href="#nossa-inspiracao">NOSSA HISTÓRIA</a></li>
+          <li><a href="#nosso-espaco">UNIDADE</a></li>
+          <li><a href="#acompanhe-g2p">CONTATO</a></li>
+        </ul>
+      </div>
+    </nav>
+    <a class="header-order" href="#favoritos">PEDIR AGORA</a>
+  </header>
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <h1 id="hero-title" tabindex="-1">O PONTO ALTO DO SEU DIA.</h1>
+      <div class="hero-media">
+        <div class="hero-frame">
+          <video poster="assets/images/restaurant/hero-poster.webp" data-src="assets/videos/hero-burger.mp4"
+            preload="none" autoplay muted loop playsinline aria-hidden="true"></video>
+        </div>
+        <button class="hero-playback" type="button" aria-label="Reproduzir vídeo da apresentação" hidden>
+          <span aria-hidden="true"></span>
+        </button>
+      </div>
+      <a class="hero-order" href="#favoritos">PEDIR AGORA</a>
+    </section>
+    <section id="nossa-inspiracao" class="inspiration" aria-labelledby="inspiration-title">
+      <div class="inspiration-introduction">
+        <p class="inspiration-eyebrow" data-editorial-reveal>NOSSA INSPIRAÇÃO</p>
+        <h2 id="inspiration-title" data-editorial-reveal>A excelência começa na escolha.</h2>
+        <p class="inspiration-intro-copy" data-editorial-reveal>Não é apenas sobre preparar hambúrgeres. É sobre valorizar cada ingrediente e transformar momentos simples em experiências memoráveis.</p>
+      </div>
+      <div class="inspiration-feature">
+        <div class="inspiration-video">
+          <img class="inspiration-poster" src="assets/images/restaurant/nossa-inspiracao-poster.webp" alt="Preparo artesanal do hambúrguer">
+          <video data-src="assets/videos/nossa-inspiracao.mp4" poster="assets/images/restaurant/nossa-inspiracao-poster.webp" preload="none" autoplay muted loop playsinline aria-label="Vídeo de preparo artesanal"></video>
+          <button class="inspiration-playback" type="button" aria-label="Reproduzir vídeo de Nossa Inspiração" aria-pressed="true" hidden></button>
+        </div>
+        <div class="inspiration-editorial">
+          <h3 data-editorial-reveal>Nossa paixão está em cada detalhe.</h3>
+          <p data-editorial-reveal>Nossa proposta é valorizar cada ingrediente, cada preparo e cada detalhe para transformar uma refeição em um momento especial.</p>
+          <p class="inspiration-signature" data-editorial-reveal>O ponto alto do seu dia começa aqui.</p>
+        </div>
+      </div>
+      <div class="inspiration-care" data-editorial-reveal>
+        <h3>O cuidado está em cada detalhe.</h3>
+        <p>Cada ingrediente tem uma história.</p>
+      </div>
+      <ul class="inspiration-ingredients" aria-label="Ingredientes que inspiram a G2P">
+        <li class="inspiration-ingredient" data-cinematic-reveal>
+          <figure><img src="assets/images/ingredients/artisanal-beef.webp" alt=""></figure>
+          <h3>1. O Blend</h3>
+          <p>Carne selecionada e preparada com cuidado para garantir sabor e suculência.</p>
+        </li>
+        <li class="inspiration-ingredient" data-cinematic-reveal>
+          <figure><img src="assets/images/ingredients/brioche-buns.webp" alt=""></figure>
+          <h3>2. O Pão</h3>
+          <p>Pães especiais que complementam a textura e o sabor de cada hambúrguer.</p>
+        </li>
+        <li class="inspiration-ingredient" data-cinematic-reveal>
+          <figure><img src="assets/images/ingredients/house-sauce.webp" alt=""></figure>
+          <h3>3. Os Molhos</h3>
+          <p>Combinações de sabores que dão personalidade às nossas receitas.</p>
+        </li>
+      </ul>
+    </section>
+    <section id="favoritos" class="favorites" aria-labelledby="favorites-title">
+      <header class="favorites-heading" data-editorial-reveal>
+        <p>OS FAVORITOS DA CASA</p>
+        <h2 id="favorites-title">Feitos para despertar desejos.</h2>
+        <p>Conheça algumas das nossas criações especiais.</p>
+      </header>
+      <div class="favorites-carousel" aria-roledescription="carrossel" aria-label="Favoritos da Casa" data-cinematic-reveal>
+        <ol class="favorites-track" tabindex="0">
+          <li class="favorite-card" aria-roledescription="slide" aria-label="1 de 3: Classique Burger">
+            <figure><img src="assets/images/burgers/classique-burger.webp" alt=""></figure>
+            <div class="favorite-details">
+              <p class="favorite-label">01 — CLÁSSICO DA CASA</p>
+              <h3>Classique Burger</h3>
+              <p class="favorite-description">Blend 180g, queijo derretido, alface fresca e molho especial da casa.</p>
+              <p class="favorite-price">R$ 38,00</p>
+              <button type="button" data-favorite-add>+ ADICIONAR</button>
+            </div>
+          </li>
+          <li class="favorite-card" aria-roledescription="slide" aria-label="2 de 3: Double Smash Supremo">
+            <figure><img src="assets/images/burgers/double-smash.webp" alt=""></figure>
+            <div class="favorite-details">
+              <p class="favorite-label">02 — MAIS VENDIDO DA CASA</p>
+              <h3>Double Smash Supremo</h3>
+              <p class="favorite-description">Duplo blend 160g, queijo derretido, alface fresca, tomate, cebola roxa e molho especial cremoso no pão brioche.</p>
+              <p class="favorite-price">R$ 44,00</p>
+              <button type="button" data-favorite-add>+ ADICIONAR</button>
+            </div>
+          </li>
+          <li class="favorite-card" aria-roledescription="slide" aria-label="3 de 3: Rustic Brie Burguer">
+            <figure><img src="assets/images/burgers/rustic-brie.webp" alt=""></figure>
+            <div class="favorite-details">
+              <p class="favorite-label">03 — FAVORITO DA CASA</p>
+              <h3>Rustic Brie Burguer</h3>
+              <p class="favorite-description">Blend 180g, queijo brie cremoso, bacon crocante, fatia de presunto/lombo, batata palha fina e maionese temperada no pão brioche.</p>
+              <p class="favorite-price">R$ 42,00</p>
+              <button type="button" data-favorite-add>+ ADICIONAR</button>
+            </div>
+          </li>
+        </ol>
+        <div class="favorites-pagination" aria-label="Escolher favorito">
+          <button type="button" aria-label="Mostrar Classique Burger" aria-current="true"></button>
+          <button type="button" aria-label="Mostrar Double Smash Supremo"></button>
+          <button type="button" aria-label="Mostrar Rustic Brie Burguer"></button>
+        </div>
+      </div>
+      <dialog class="favorite-dialog" aria-labelledby="favorite-dialog-title">
+        <h2 id="favorite-dialog-title">Item adicionado!</h2>
+        <p>Continue explorando os favoritos da casa.</p>
+        <button type="button" data-favorites-close>CONTINUAR ESCOLHENDO</button>
+      </dialog>
+    </section>
+    <section id="nosso-espaco" class="space" aria-labelledby="space-title">
+      <div class="space-inner">
+        <header class="space-heading" data-editorial-reveal>
+          <p>NOSSO ESPAÇO</p>
+          <h2 id="space-title">Viva a experiência no local.</h2>
+          <p>Mais que um hambúrguer, um ambiente preparado para transformar sua refeição em um momento especial.</p>
+        </header>
+        <div class="space-gallery" aria-roledescription="carrossel" aria-label="Galeria do espaço" data-cinematic-reveal>
+          <ol class="space-gallery-track" tabindex="0">
+            <li><img src="assets/images/restaurant/restaurant-wood-ceiling.webp" alt="Salão com teto de madeira"></li>
+            <li><img src="assets/images/restaurant/dining-room.webp" alt=""></li>
+            <li><img src="assets/images/restaurant/restaurant-interior.webp" alt=""></li>
+            <li><img src="assets/images/restaurant/gallery-combo-1.webp" alt=""></li>
+            <li><img src="assets/images/restaurant/gallery-combo-2.webp" alt=""></li>
+            <li><img src="assets/images/restaurant/gallery-combo-3.webp" alt=""></li>
+            <li><img src="assets/images/restaurant/gallery-combo-4.webp" alt=""></li>
+          </ol>
+          <div class="space-gallery-controls" hidden>
+            <button type="button" data-gallery-previous aria-label="Foto anterior">‹</button>
+            <div class="space-gallery-pagination" aria-label="Posição na galeria"></div>
+            <button type="button" data-gallery-next aria-label="Próxima foto">›</button>
+            <button type="button" data-gallery-toggle aria-pressed="false" aria-label="Pausar galeria">Ⅱ</button>
+          </div>
+        </div>
+        <div class="space-information" data-editorial-reveal>
+          <div class="space-golden-line" aria-hidden="true">
+            <img src="assets/images/restaurant/space-golden-line.svg" alt="">
+          </div>
+          <div class="space-address">
+            <p><img src="assets/images/restaurant/space-location.svg" alt="">Rua dos Gastrônomos, 1000 — Jardins</p>
+            <p><img src="assets/images/restaurant/space-clock.svg" alt="">Terça a domingo, das 18h às 23h.</p>
+          </div>
+          <span class="space-directions" role="link" aria-disabled="true">COMO CHEGAR</span>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer" aria-label="Rodapé">
+    <div class="footer-main">
+      <div class="footer-signature" data-signature-steam>
+        <img class="footer-signature-fallback" src="assets/images/brand/logo-footer.png" alt="G2P Burger &amp; Co.">
+        <video class="footer-signature-video" data-src="assets/videos/signature-steam.mp4" preload="none" muted loop playsinline aria-hidden="true"></video>
+        <button class="footer-signature-toggle" type="button" aria-label="Pausar animação da marca" aria-pressed="false" hidden>
+          <span aria-hidden="true"></span>
+        </button>
+      </div>
+
+      <nav class="footer-explore" aria-label="Explorar">
+        <h2>EXPLORE</h2>
+        <ul>
+          <li><a href="assets/documents/cardapio-g2p.pdf" target="_blank" rel="noopener">O CARDÁPIO<span class="visually-hidden"> (PDF, abre em nova aba)</span></a></li>
+          <li><a href="#nossa-inspiracao" data-scroll-duration="1000" data-scroll-mobile-duration="1800">Nossa História</a></li>
+          <li><a href="#nosso-espaco" data-scroll-duration="1000" data-scroll-mobile-duration="2500">Unidade</a></li>
+          <li><a href="#acompanhe-g2p" data-scroll-duration="1000" data-scroll-mobile-duration="2600">Contato</a></li>
+        </ul>
+      </nav>
+
+      <section id="acompanhe-g2p" class="footer-social" aria-labelledby="footer-social-title">
+        <h2 id="footer-social-title">ACOMPANHE A G2P</h2>
+        <p>Instagram — @g2pburger<br>Facebook — G2P Burger &amp; Co<br>TikTok — @g2pburger</p>
+        <div class="footer-social-icons" aria-label="Redes sociais demonstrativas">
+          <img src="assets/images/brand/social-instagram.svg" alt="Instagram — demonstração">
+          <img src="assets/images/brand/social-facebook.svg" alt="Facebook — demonstração">
+          <img src="assets/images/brand/social-whatsapp.svg" alt="WhatsApp — demonstração">
+          <img src="assets/images/brand/social-tiktok.svg" alt="TikTok — demonstração">
+        </div>
+      </section>
+
+      <section class="footer-location" aria-label="Localização ilustrativa">
+        <figure>
+          <img src="assets/images/restaurant/location-map.svg" alt="Mapa ilustrativo da localização da G2P">
+          <figcaption>Localização ilustrativa · Projeto acadêmico</figcaption>
+        </figure>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=Rua%20dos%20Gastr%C3%B4nomos%2C%201000%20-%20Jardins%2C%20S%C3%A3o%20Paulo%20-%20SP%2C%20Brasil" target="_blank" rel="noopener noreferrer">
+          <span><img src="assets/images/brand/footer-pin.svg" alt="">Rua dos Gastrônomos, 1000 — Jardins</span>
+          <span>Ver no Google Maps ↗</span>
+        </a>
+      </section>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 G2P Burger &amp; Co. Todos os direitos reservados.</p>
+      <button class="gran-finale" type="button" aria-label="Destacar assinatura Non Ducor, Duco">
+        <span>Non Ducor, Duco</span>
+        <img src="assets/images/brand/bandeira-sp-g2p.svg" alt="">
+      </button>
+      <nav aria-label="Documentos legais">
+        <a href="assets/documents/politica-de-privacidade-g2p.pdf" target="_blank" rel="noopener">Política de Privacidade<span class="visually-hidden"> (PDF, abre em nova aba)</span></a>
+        <span aria-hidden="true">|</span>
+        <a href="assets/documents/termos-de-uso-g2p.pdf" target="_blank" rel="noopener">Termos de Uso<span class="visually-hidden"> (PDF, abre em nova aba)</span></a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

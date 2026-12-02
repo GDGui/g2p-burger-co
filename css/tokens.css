@@ -1,0 +1,60 @@
+:root {
+  --color-charcoal: #1A1A1A;
+  --color-cocoa: #2B1D14;
+  --color-gold-brass: #E0A96D;
+  --color-burnt-red: #C84B31;
+  --color-off-white: #F9F6F0;
+  --color-graphite: #333333;
+  --color-gold-on-light: #79502E;
+  --color-muted-on-dark: #BEB8B0;
+  --color-divider-dark: #51463E;
+
+  --spacing-4: 4px;
+  --spacing-5: 5px;
+  --spacing-6: 6px;
+  --spacing-8: 8px;
+  --spacing-10: 10px;
+  --spacing-12: 12px;
+  --spacing-14: 14px;
+  --spacing-16: 16px;
+  --spacing-18: 18px;
+  --spacing-20: 20px;
+  --spacing-24: 24px;
+  --spacing-32: 32px;
+  --spacing-40: 40px;
+  --spacing-48: 48px;
+  --spacing-64: 64px;
+
+  --radius-2: 2px;
+  --radius-5: 5px;
+  --radius-6: 6px;
+  --radius-8: 8px;
+  --radius-12: 12px;
+  --radius-26: 26px;
+
+  --surface-dark: var(--color-charcoal);
+  --surface-warm: var(--color-cocoa);
+  --surface-light: var(--color-off-white);
+  --text-on-dark: var(--color-off-white);
+  --text-on-light: var(--color-graphite);
+  --accent-on-dark: var(--color-gold-brass);
+  --accent-on-light: var(--color-gold-on-light);
+  --text-secondary-dark: var(--color-muted-on-dark);
+  --border-on-dark: var(--color-divider-dark);
+
+  --font-playfair: "Playfair", serif;
+  --font-playfair-display: "Playfair Display", serif;
+  --font-inter: "Inter", sans-serif;
+  --font-open-sans: "Open Sans", sans-serif;
+  --font-abhaya-libre: "Abhaya Libre", serif;
+
+  --font-size-heading-xl: 2.5rem;
+  --font-size-heading-l: 2.25rem;
+  --font-size-heading-m: 2rem;
+  --font-size-body-l: 1.25rem;
+  --font-size-body-m: 1rem;
+  --font-size-label: 0.9375rem;
+  --font-weight-regular: 400;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+}
