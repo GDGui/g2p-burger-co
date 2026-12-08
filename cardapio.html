@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Cardápio — G2P Burger &amp; Co.</title>
+  <link rel="stylesheet" href="css/fonts.css">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/cardapio.css">
+  <link rel="stylesheet" href="css/personalize.css">
+  <script type="module" src="js/main.js"></script>
+  <script type="module" src="js/cardapio.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-brand"><div class="header-logo"><a href="index.html" aria-label="Página inicial"><img src="assets/images/brand/logo-header-circular.webp" width="500" height="500" alt="G2P Burger &amp; Co."></a><span class="golden-flow" aria-hidden="true"></span></div><button class="motion-toggle" type="button" aria-label="Pausar animação do logotipo" aria-pressed="false" hidden></button></div>
+    <button class="header-order header-bag" type="button" aria-label="Abrir sacola, 0 itens"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1 13H6L5 8ZM9 8V6a3 3 0 0 1 6 0v2"/></svg><span class="header-order-label">PEDIR AGORA</span><span class="header-bag-count" aria-hidden="true" hidden></span></button>
+    <button class="menu-toggle" type="button" aria-controls="header-navigation" aria-expanded="false" aria-label="Abrir menu" hidden><span></span><span></span><span></span></button>
+    <nav id="header-navigation" class="header-navigation" aria-label="Navegação principal"><div class="header-navigation-panel"><ul><li><a href="cardapio.html">O CARDÁPIO</a></li><li><a href="index.html#nossa-inspiracao">NOSSA HISTÓRIA</a></li><li><a href="index.html#nosso-espaco">UNIDADE</a></li><li><a href="index.html#acompanhe-g2p">CONTATO</a></li></ul></div></nav>
+  </header>
+  <main class="menu-page">
+    <header class="menu-cover"><img class="menu-cover-logo" src="assets/images/brand/logo-footer.webp" alt="G2P Burger &amp; Co."><p>CARDÁPIO DIGITAL</p><h1>O ponto alto do seu dia.</h1><img class="menu-cover-photo" src="assets/images/burgers/classique-burger.webp" alt=""><p>Feitos para despertar desejos.</p><a href="#sumario">Explorar cardápio</a> <a href="assets/documents/cardapio-g2p.pdf" target="_blank" rel="noopener noreferrer">Ver cardápio em PDF</a></header>
+    <nav id="sumario" class="menu-index" aria-label="Categorias do cardápio"><h2>Explore nossos sabores</h2><div class="category-mobile-controls"><button type="button" data-category-previous aria-label="Categoria anterior">‹</button><button type="button" data-category-toggle aria-expanded="false" aria-controls="category-navigation">Explore nossos sabores</button><button type="button" data-category-next aria-label="Próxima categoria">›</button></div><div id="category-navigation"></div></nav>
+    <section class="menu-proposal" data-media-name="Nossa Proposta"><h2>Nossa Proposta</h2><h3>A excelência começa na escolha.</h3><p>Nossa proposta é valorizar cada ingrediente, cada preparo e cada detalhe para transformar uma refeição em um momento especial.</p><div class="inspiration-video proposal-media"><img class="inspiration-poster" src="assets/images/restaurant/nossa-proposta-video-poster.webp" alt=""><video data-src="assets/videos/nossa-proposta.mp4" poster="assets/images/restaurant/nossa-proposta-video-poster.webp" preload="none" autoplay muted loop playsinline aria-label="Vídeo de Nossa Proposta"></video><button class="inspiration-playback" type="button" aria-label="Reproduzir vídeo de Nossa Proposta" aria-pressed="true" hidden></button></div><div class="proposal-ingredients"><figure><img src="assets/images/ingredients/artisanal-beef.webp" alt=""><figcaption><strong>Ingredientes</strong><br>Ingredientes selecionados para valorizar o sabor de cada criação.</figcaption></figure><figure><img src="assets/images/ingredients/brioche-buns.webp" alt=""><figcaption><strong>Cuidado</strong><br>Atenção aos detalhes, da escolha dos insumos à apresentação.</figcaption></figure><figure><img src="assets/images/ingredients/house-sauce.webp" alt=""><figcaption><strong>Preparo</strong><br>Técnica e dedicação para transformar ingredientes em experiências.</figcaption></figure></div><div class="editorial-signature"><img src="assets/images/restaurant/space-golden-line.svg" alt=""><p>Nossa paixão está em cada detalhe.</p></div></section>
+    <div id="catalog-sections"></div>
+    <noscript><p>Para consultar o cardápio completo, <a href="assets/documents/cardapio-g2p.pdf">abra o PDF local</a>.</p></noscript>
+  </main>
+  <footer class="site-footer" aria-label="Rodapé">
+    <div class="footer-main">
+      <div class="footer-signature" data-signature-steam>
+        <img class="footer-signature-fallback" src="assets/images/brand/logo-footer.png" alt="G2P Burger &amp; Co.">
+        <video class="footer-signature-video" data-src="assets/videos/signature-steam.mp4" preload="none" muted loop playsinline aria-hidden="true"></video>
+        <button class="footer-signature-toggle" type="button" aria-label="Pausar animação da marca" aria-pressed="false" hidden>
+          <span aria-hidden="true"></span>
+        </button>
+      </div>
+
+      <nav class="footer-explore" aria-label="Explorar">
+        <h2>EXPLORE</h2>
+        <ul>
+          <li><a href="cardapio.html">O CARDÁPIO</a></li>
+          <li><a href="index.html#nossa-inspiracao" data-scroll-duration="1000" data-scroll-mobile-duration="1800">Nossa História</a></li>
+          <li><a href="index.html#nosso-espaco" data-scroll-duration="1000" data-scroll-mobile-duration="2500">Unidade</a></li>
+          <li><a href="#acompanhe-g2p" data-scroll-duration="1000" data-scroll-mobile-duration="2600">Contato</a></li>
+        </ul>
+      </nav>
+
+      <section id="acompanhe-g2p" class="footer-social" aria-labelledby="footer-social-title">
+        <h2 id="footer-social-title">ACOMPANHE A G2P</h2>
+        <p>Instagram — @g2pburger<br>Facebook — G2P Burger &amp; Co<br>TikTok — @g2pburger</p>
+        <div class="footer-social-icons" aria-label="Redes sociais demonstrativas">
+          <img src="assets/images/brand/social-instagram.svg" alt="Instagram — demonstração">
+          <img src="assets/images/brand/social-facebook.svg" alt="Facebook — demonstração">
+          <img src="assets/images/brand/social-whatsapp.svg" alt="WhatsApp — demonstração">
+          <img src="assets/images/brand/social-tiktok.svg" alt="TikTok — demonstração">
+        </div>
+      </section>
+
+      <section class="footer-location" aria-label="Localização ilustrativa">
+        <figure>
+          <img src="assets/images/restaurant/location-map.svg" alt="Mapa ilustrativo da localização da G2P">
+          <figcaption>Localização ilustrativa · Projeto acadêmico</figcaption>
+        </figure>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=Rua%20dos%20Gastr%C3%B4nomos%2C%201000%20-%20Jardins%2C%20S%C3%A3o%20Paulo%20-%20SP%2C%20Brasil" target="_blank" rel="noopener noreferrer">
+          <span><img src="assets/images/brand/footer-pin.svg" alt="">Rua dos Gastrônomos, 1000 — Jardins</span>
+          <span>Ver no Google Maps ↗</span>
+        </a>
+      </section>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 G2P Burger &amp; Co. Todos os direitos reservados.</p>
+      <button class="gran-finale" type="button" aria-label="Destacar assinatura Non Dvcor, Dvco">
+        <span>Non Dvcor, Dvco</span>
+        <img src="assets/images/brand/bandeira-sp-g2p.svg" alt="">
+      </button>
+      <nav aria-label="Documentos legais">
+        <a href="assets/documents/politica-de-privacidade-g2p.pdf" target="_blank" rel="noopener">Política de Privacidade<span class="visually-hidden"> (PDF, abre em nova aba)</span></a>
+        <span aria-hidden="true">|</span>
+        <a href="assets/documents/termos-de-uso-g2p.pdf" target="_blank" rel="noopener">Termos de Uso<span class="visually-hidden"> (PDF, abre em nova aba)</span></a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,41 @@
+import { products } from '../js/catalog.js';
+import { originalConfiguration, configurationKey } from '../js/personalization.js';
+import { createOrderBag, BAG_STORAGE_KEY, orderBag } from '../js/order-bag.js';
+import { openOrderBag } from '../js/order-bag-ui.js';
+let passed = 0; const failures = [];
+function check(name, ok) { if (ok) passed++; else failures.push(name); }
+function rejects(fn) { try { fn(); return false; } catch { return true; } }
+function closeWith(dialog, action) { return new Promise((resolve, reject) => { const timer = setTimeout(() => reject(new Error('Timeout ao fechar diálogo')), 3000); dialog.addEventListener('close', () => { clearTimeout(timer); resolve(); }, { once: true }); action(); }); }
+const memory = { value: null, getItem() { return this.value; }, setItem(key, value) { this.value = value; } };
+const bag = createOrderBag(memory);
+products.forEach(p => bag.add(originalConfiguration(p.id)));
+check('40 produtos', bag.snapshot().items.length === 40 && bag.snapshot().count === 40);
+bag.clear(); const original = originalConfiguration('classique'); bag.add(original); bag.add(original);
+check('agrupamento e subtotal', bag.snapshot().count === 2 && bag.snapshot().items.length === 1 && bag.snapshot().totalCents === 7600);
+const changed = { ...original, removed: ['alface'], extras: { bacon: 1 }, quantity: 1 }; bag.add(changed);
+check('configurações distintas', bag.snapshot().items.length === 2 && bag.snapshot().totalCents === 11900);
+const key = configurationKey(changed); const before = JSON.stringify(bag.snapshot());
+check('edição inválida transacional', rejects(() => bag.edit(key, { ...changed, extras: { bacon: 5 } })) && before === JSON.stringify(bag.snapshot()));
+bag.edit(key, { ...original, quantity: 3 }); check('edição agrupada', bag.snapshot().items.length === 1 && bag.snapshot().count === 5 && bag.snapshot().totalCents === 19000);
+check('quantidade inválida', rejects(() => bag.add({ ...original, quantity: 0 })) && bag.snapshot().count === 5);
+check('overflow seguro', rejects(() => bag.add({ ...original, quantity: Number.MAX_SAFE_INTEGER })) && bag.snapshot().count === 5);
+const reloaded = createOrderBag(memory); check('recuperação e recálculo', reloaded.snapshot().totalCents === 19000 && reloaded.snapshot().count === 5 && !memory.value.includes('priceCents'));
+check('sync entre páginas', createOrderBag(memory).snapshot().count === 5);
+reloaded.remove(configurationKey(original)); check('remoção', !reloaded.snapshot().count);
+reloaded.add(original); reloaded.clear(); check('esvaziar persistido', createOrderBag(memory).snapshot().count === 0);
+memory.value = '{'; check('JSON corrompido', createOrderBag(memory).snapshot().count === 0);
+memory.value = JSON.stringify({ version: 2, items: [original] }); check('versão incompatível', createOrderBag(memory).snapshot().count === 0);
+const broken = createOrderBag({ getItem() { throw Error(); }, setItem() { throw Error(); } }); broken.add(original); check('armazenamento indisponível', broken.snapshot().count === 1);
+const sync = createOrderBag(null); check('sincronização', sync.sync(JSON.stringify({ version: 1, items: [original] })) && sync.snapshot().count === 1 && !sync.sync('{') && sync.snapshot().count === 1 && sync.sync(null) && sync.snapshot().count === 0);
+check('chave versionada', BAG_STORAGE_KEY.includes('v1'));
+orderBag.clear(); const source = document.querySelector('#source'); source.focus(); openOrderBag(source);
+let dialog = document.querySelector('.order-bag[open]'); check('estado vazio', !!dialog.querySelector('.order-bag-empty') && dialog.querySelector('[data-finish]').disabled);
+orderBag.add(original); check('linha e total', !!dialog.querySelector('.order-bag-item') && dialog.querySelector('footer strong').textContent.includes('38,00'));
+await closeWith(dialog, () => dialog.querySelector('.order-bag-actions button').click());
+let personalize = document.querySelector('.personalize-dialog[open]'); check('integração edição', !!personalize && personalize.querySelector('[data-submit]').textContent === 'SALVAR ALTERAÇÕES');
+personalize.querySelector('[aria-label="Aumentar produto"]').click(); await closeWith(personalize, () => personalize.querySelector('[data-close]').click());
+check('cancelar edição', orderBag.snapshot().count === 1 && !!document.querySelector('.order-bag[open]'));
+dialog = document.querySelector('.order-bag[open]'); dialog.querySelector('[data-finish]').click(); let confirm = document.querySelector('.g2p-confirm[open]'); check('resumo demonstrativo', confirm.textContent.includes('38,00') && confirm.textContent.includes('Não haverá cobrança'));
+await closeWith(confirm, () => confirm.querySelector('button').click()); await Promise.resolve(); check('cancelar finalização', orderBag.snapshot().count === 1);
+dialog.querySelector('[data-finish]').click(); confirm = document.querySelector('.g2p-confirm[open]'); await closeWith(confirm, () => confirm.querySelector('.g2p-confirm-primary').click()); await Promise.resolve(); check('finalização confirmada', orderBag.snapshot().count === 0 && !!dialog.querySelector('.order-bag-success'));
+dialog.close(); document.querySelector('#result').textContent = JSON.stringify({ passed, failures });

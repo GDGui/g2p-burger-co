@@ -1,67 +1,35 @@
 import { setupMotionControl } from "./motion-control.js";
 
 export function initMotion(header) {
-  const logo = header.querySelector(".header-logo");
   const flow = header.querySelector(".golden-flow");
-  const animation = flow.querySelector("animateTransform");
   const toggle = header.querySelector(".motion-toggle");
   const reducedMotion = matchMedia("(prefers-reduced-motion: reduce)");
+  let paused = false;
+  let maskReady = false;
+  const maskSupported = CSS.supports("mask-image", "url('x')") || CSS.supports("-webkit-mask-image", "url('x')");
   setupMotionControl(toggle);
 
-  if (typeof animation.beginElement !== "function" ||
-      typeof flow.pauseAnimations !== "function") {
-    return;
-  }
-
-  let started = false;
-  let paused = false;
-  let artworkRequested = false;
-  let artworkReady = false;
-
   function updateMotion() {
-    const reduce = reducedMotion.matches;
-    const active = !reduce && artworkReady;
-
-    if (!reduce && !artworkRequested) {
-      artworkRequested = true;
-      const image = new Image(796, 300);
-      image.className = "header-logo-motion";
-      image.alt = logo.querySelector("img").alt;
-      image.src = "assets/images/brand/logo-header-golden-flow.png";
-      image.decode().then(() => {
-        logo.insertBefore(image, flow);
-        artworkReady = true;
-        updateMotion();
-      }, () => {
-        // Keep the static PNG when the animated artwork is unavailable.
-      });
-    }
-
+    const active = maskReady && !reducedMotion.matches;
     if (!active && document.activeElement === toggle) {
-      header.querySelector(".menu-toggle:not([hidden]), .header-navigation a").focus();
+      header.querySelector(".menu-toggle:not([hidden]), .header-navigation a")?.focus();
     }
     toggle.hidden = !active;
+    toggle.setAttribute("aria-pressed", String(paused));
     toggle.setAttribute("aria-label", paused ? "Retomar animação do logotipo" : "Pausar animação do logotipo");
     header.toggleAttribute("data-flow", active);
-
-    if (active && !started) {
-      animation.beginElement();
-      started = true;
-    }
-
-    if (!active || paused) {
-      flow.pauseAnimations();
-    } else {
-      flow.unpauseAnimations();
-    }
+    flow.style.animationPlayState = paused ? "paused" : "running";
+    flow.classList.toggle("is-paused", paused);
   }
 
   toggle.addEventListener("click", () => {
     paused = !paused;
-    toggle.setAttribute("aria-pressed", String(paused));
     updateMotion();
   });
-
   reducedMotion.addEventListener("change", updateMotion);
+  const mask = new Image();
+  mask.onload = () => { maskReady = maskSupported; updateMotion(); };
+  mask.onerror = () => { console.error("[G2P] motion: falha ao carregar máscara do Golden Flow"); };
+  mask.src = "assets/images/brand/logo-header-circular-mask.png";
   updateMotion();
 }

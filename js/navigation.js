@@ -6,7 +6,7 @@ export function initNavigation(header) {
   const reducedMotion = matchMedia("(prefers-reduced-motion: reduce)");
 
   function scrollToTarget(target, link) {
-    const destination = target.getBoundingClientRect().top + window.scrollY;
+    const destination = Math.max(0, target.getBoundingClientRect().top + window.scrollY - header.getBoundingClientRect().height);
 
     if (reducedMotion.matches) {
       window.scrollTo(0, destination);
@@ -87,7 +87,7 @@ export function initNavigation(header) {
         setOpen(false);
       }
 
-      if (link.hash && !event.metaKey && !event.ctrlKey && !event.shiftKey) {
+      if (link.hash && link.origin === location.origin && link.pathname === location.pathname && !event.metaKey && !event.ctrlKey && !event.shiftKey) {
         const target = document.querySelector(link.hash);
         if (target) {
           event.preventDefault();
@@ -98,7 +98,7 @@ export function initNavigation(header) {
   }
 
   for (const link of document.querySelectorAll('a[href^="#"]')) {
-    if (navigation.contains(link)) {
+    if (navigation.contains(link) || link.closest("#category-navigation") || link.classList.contains("header-order")) {
       continue;
     }
 

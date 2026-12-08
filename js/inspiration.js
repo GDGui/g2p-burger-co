@@ -4,6 +4,7 @@ export function initInspiration(section) {
   const video = section.querySelector("video");
   const frame = section.querySelector(".inspiration-video");
   const control = section.querySelector(".inspiration-playback");
+  const mediaName = section.dataset.mediaName || "Nossa Inspiração";
   let manuallyPaused = false;
   let visible = false;
   setupMotionControl(control);
@@ -11,7 +12,7 @@ export function initInspiration(section) {
   function syncControl() {
     const playing = !video.paused && !video.error;
     control.setAttribute("aria-pressed", String(!playing));
-    control.setAttribute("aria-label", playing ? "Pausar vídeo de Nossa Inspiração" : "Retomar vídeo de Nossa Inspiração");
+    control.setAttribute("aria-label", `${playing ? "Pausar" : "Retomar"} vídeo de ${mediaName}`);
   }
 
   function play() {

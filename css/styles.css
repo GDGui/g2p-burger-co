@@ -185,6 +185,7 @@ svg {
 
 .header-navigation a {
   text-decoration: none;
+  font-size: 20px;
 }
 
 .header-navigation a:focus-visible {
@@ -572,7 +573,7 @@ svg {
   block-size: 218px;
   margin: 0;
   overflow: hidden;
-  border-radius: var(--radius-12);
+  border-radius: var(--radius-8);
 }
 
 .inspiration-ingredient img {
@@ -1924,6 +1925,7 @@ svg {
 }
 
 .g2p-motion-control[hidden] { display: none; }
+.favorites-playback { margin: 8px auto 0; }
 .space-gallery-controls > .g2p-motion-control {
   border: 1px solid var(--accent-on-dark);
   color: var(--accent-on-dark);
@@ -2005,3 +2007,81 @@ svg {
   .gran-finale { transition: none; }
   .favorite-dialog[open] { animation: none; }
 }
+
+/* Circular header identity; the mask leaves the artwork itself untouched. */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  min-block-size: 130px;
+  padding: max(10px, env(safe-area-inset-top)) var(--header-gutter-end) 10px var(--header-gutter-start);
+}
+html { scroll-padding-top: 160px; }
+.header-logo { inline-size: 110px; block-size: 110px; flex: none; }
+.site-header[data-menu="closed"] .header-navigation { margin-block-start: 0; }
+.site-header[data-flow] .header-logo img:not(.header-logo-motion) { display: block; }
+.golden-flow {
+  display: none;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  pointer-events: none;
+  -webkit-mask: url('../assets/images/brand/logo-header-circular-mask.png') center / contain no-repeat;
+  mask: url('../assets/images/brand/logo-header-circular-mask.png') center / contain no-repeat;
+}
+.golden-flow::before {
+  content: "";
+  display: block;
+  width: 100%;
+  height: 100%;
+  background: conic-gradient(from 0deg, transparent 0deg, rgba(255,238,181,.9) 22deg, rgba(224,169,109,.25) 45deg, transparent 75deg);
+  animation: circular-golden-flow 6s linear infinite;
+}
+.golden-flow.is-paused::before { animation-play-state: paused; }
+@keyframes circular-golden-flow { to { transform: rotate(360deg); } }
+@supports ((mask-image: url('x')) or (-webkit-mask-image: url('x'))) {
+  @media (prefers-reduced-motion: no-preference) {
+    .site-header[data-flow] .golden-flow { display: block; }
+  }
+}
+@media (min-width: 68em) {
+  .site-header {
+    min-block-size: 160px;
+    grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+    padding: 10px 20px;
+  }
+  .header-logo { inline-size: 140px; block-size: 140px; aspect-ratio: 1; }
+  .site-header .header-navigation { transform: none; justify-self: center; }
+  .header-navigation ul { flex-wrap: nowrap; gap: clamp(12px, 2vw, 32px); }
+  .header-order { justify-self: end; }
+}
+
+/* Golden Lift uses individual transforms alongside the existing reveal transform. */
+@media (prefers-reduced-motion: no-preference) {
+  .inspiration-ingredient figure img,
+  .favorite-card figure img {
+    transition: transform 1250ms ease-out, scale 350ms ease-out, translate 350ms ease-out;
+  }
+  .inspiration[data-motion="ready"] [data-cinematic-reveal] figure img,
+  .favorites[data-motion="ready"] [data-cinematic-reveal] .favorite-card img {
+    transition: transform 1250ms ease-out, scale 350ms ease-out, translate 350ms ease-out;
+  }
+  @media (hover: hover) and (pointer: fine) {
+    .inspiration-ingredient figure:hover img,
+    .favorite-card figure:hover img { scale: 1.05; translate: 0 -6px; }
+  }
+  @media (hover: none) {
+    .inspiration-ingredient figure img,
+    .favorite-card figure img,
+    .inspiration[data-motion="ready"] [data-cinematic-reveal] figure img,
+    .favorites[data-motion="ready"] [data-cinematic-reveal] .favorite-card img {
+      transition-duration: 1250ms, 250ms, 250ms;
+    }
+    .inspiration-ingredient figure:active img,
+    .favorite-card figure:active img { scale: 1.03; translate: 0 -3px; }
+  }
+}
+.space-directions { text-decoration: none; transition: transform 150ms ease-out; }
+.space-directions:active { transform: scale(.96); }
+@media (hover: hover) { .space-directions:hover { transform: scale(.96); transition-duration: 250ms; } }
+@media (prefers-reduced-motion: reduce) { .space-directions { transition: none; } }

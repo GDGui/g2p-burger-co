@@ -1,0 +1,66 @@
+// Valores comerciais em centavos; imagens são correspondências nominais a validar.
+export const categories = [
+  { id: "favoritos", name: "Favoritos da Casa" },
+  { id: "premium", name: "Linha Premium" },
+  { id: "classica", name: "Linha Clássica" },
+  { id: "essencial", name: "Linha Essencial" },
+  { id: "acompanhamentos", name: "Acompanhamentos e Combos" },
+  { id: "bebidas", name: "Sucos e Bebidas" },
+  { id: "cervejas-shakes", name: "Cervejas e Milkshakes" },
+  { id: "sweet", name: "Sweet Collection" },
+  { id: "signature", name: "Golden Signature" },
+];
+
+const records = [
+  ["classique", "favoritos", "Classique Burger", 3800, "Blend 180g, queijo derretido, alface fresca e molho especial da casa.", "burgers/classique-burger.webp"],
+  ["double-smash", "favoritos", "Double Smash Supremo", 4400, "Duplo blend 160g, queijo derretido, alface fresca, tomate, cebola roxa e molho especial cremoso no pão brioche.", "burgers/double-smash.webp"],
+  ["rustic-brie", "favoritos", "Rustic Brie Burguer", 4200, "Blend 180g, queijo brie cremoso, bacon crocante, presunto/lombo, batata palha fina e maionese temperada no pão brioche.", "burgers/rustic-brie.webp"],
+  ["truffle", "premium", "Truffle Signature", 4890, "Blend bovino, cheddar derretido, bacon crocante, cebola crispy e maionese trufada no pão brioche.", "burgers/truffle-signature.webp"],
+  ["golden-bacon", "premium", "Golden Bacon", 3990, "Dois blends de 80 g, cheddar derretido, bacon crocante, cebola crispy e molho barbecue da casa.", "burgers/golden-bacon.webp"],
+  ["mushroom", "premium", "Mushroom Melt", 3890, "Blend bovino, cogumelos salteados, cheddar derretido e molho cremoso da casa no pão brioche.", "burgers/mushroom-melt.webp"],
+  ["classic-cheese", "classica", "Classic Cheese", 3490, "Blend 150g, cheddar, alface, tomate, cebola e molho especial.", "burgers/classic-cheese.webp"],
+  ["bacon-classic", "classica", "Bacon Classic", 3690, "Blend 150g, cheddar, bacon, alface, tomate e maionese especial.", "burgers/bacon-classic.webp"],
+  ["smash-original", "essencial", "Smash Original", 2790, "Blend 100 g, cheddar derretido, bacon crocante, chips artesanais e molho especial da casa.", "burgers/smash-original.webp"],
+  ["cheese-salad", "essencial", "Cheese Salad", 2990, "Blend 120 g, cheddar, alface fresca, tomate, cebola roxa e molho da casa.", "burgers/cheese-salad.webp"],
+  ["batatas", "acompanhamentos", "Batatas da Casa", 1690, "", "", "200 g"],
+  ["golden-fries", "acompanhamentos", "Golden Fries com Cheddar e Bacon", 2490, "", "", "300 g"],
+  ["onion-rings", "acompanhamentos", "Onion Rings", 1990, "", "", "8 unidades"],
+  ["molho-g2p", "acompanhamentos", "Molho Especial G2P", 590, "", "", "40 g"],
+  ["combo-classique", "acompanhamentos", "Combo Classique", 5490, "Classique Burger, Batatas da Casa (150 g) e refrigerante à escolha (350 ml)."],
+  ["combo-double", "acompanhamentos", "Combo Double Supreme", 6090, "Double Smash Supremo, Batatas da Casa (150 g) e refrigerante à escolha (350 ml)."],
+  ["combo-essencial", "acompanhamentos", "Combo Essencial", 4490, "Smash Original, Batatas da Casa (150 g) e refrigerante à escolha (350 ml)."],
+  ["golden-fresh", "bebidas", "Golden Fresh", 1890, "Combinação refrescante de maracujá, laranja e hortelã fresca.", "drinks/golden-fresh.webp", "400 ml"],
+  ["limonada", "bebidas", "Limonada artesanal", 1490, "", "", "400 ml"],
+  ["suco-laranja", "bebidas", "Suco natural de laranja", 1290, "", "", "400 ml"],
+  ["suco-maracuja", "bebidas", "Suco natural de maracujá", 1290, "", "", "400 ml"],
+  ["agua-sem-gas", "bebidas", "Água sem gás", 590, "", "", "500 ml"],
+  ["agua-com-gas", "bebidas", "Água com gás", 690, "", "", "500 ml"],
+  ["coca-cola", "bebidas", "Coca-Cola / Zero", 790, "", "", "350 ml", ["Coca-Cola", "Zero"]],
+  ["guarana", "bebidas", "Guaraná Antarctica", 790, "", "", "350 ml"],
+  ["sprite", "bebidas", "Sprite", 790, "", "", "350 ml"],
+  ["golden-shake", "cervejas-shakes", "Golden Shake", 2990, "Baunilha, caramelo salgado e crocante caramelizado.", "drinks/golden-shake.webp", "400 ml"],
+  ["vanilla-shake", "cervejas-shakes", "Vanilla Shake", 2490, "", "", "400 ml"],
+  ["chocolate-shake", "cervejas-shakes", "Chocolate Shake", 2490, "", "", "400 ml"],
+  ["heineken", "cervejas-shakes", "Heineken", 1490, "", "", "330 ml"],
+  ["corona", "cervejas-shakes", "Corona", 1590, "", "", "330 ml"],
+  ["stella", "cervejas-shakes", "Stella Artois", 1490, "", "", "330 ml"],
+  ["ipa", "cervejas-shakes", "IPA artesanal", 1990, "", "", "355 ml"],
+  ["petit-gateau", "sweet", "Golden Petit Gâteau", 3290, "Petit gâteau de chocolate com recheio cremoso, sorvete de baunilha, framboesas frescas e açúcar de confeiteiro.", "desserts/golden-petit-gateau.webp"],
+  ["dulce-pancakes", "sweet", "Dulce Pancakes", 2990, "Panquecas artesanais com morangos, mirtilos frescos e calda dourada da casa.", "desserts/dulce-pancakes.webp"],
+  ["hazelnut", "sweet", "Hazelnut Brownie", 3490, "Brownie de chocolate com avelãs, sorvete de creme, calda de caramelo, morangos frescos e decoração de chocolate.", "desserts/hazelnut-brownie.webp"],
+  ["berry", "sweet", "Berry Cheesecake", 3290, "Cheesecake cremoso com calda de frutas vermelhas."],
+  ["cookie", "sweet", "Cookie Skillet", 3690, "Cookie quente com gotas de chocolate e sorvete de baunilha."],
+  ["churros", "sweet", "Rustic Churros", 2490, "Churros crocantes com açúcar, canela e doce de leite."],
+  ["golden-signature", "signature", "Golden Signature", 3990, "Brownie artesanal de chocolate com castanhas, picolé de chocolate, creme delicado e calda de caramelo.", "desserts/golden-signature.webp"],
+];
+
+export const products = records.map(([id, category, name, priceCents, description = "", image = "", measure = "", options = []]) => ({
+  id, category, name, priceCents, description, image: image ? `assets/images/${image}` : "", measure, options,
+}));
+
+export const extras = [
+  ["blend", "Blend bovino adicional", 1200], ["cheddar", "Cheddar", 400], ["brie", "Queijo brie", 700],
+  ["bacon", "Bacon", 500], ["cebola", "Cebola crispy", 300], ["molho", "Molho especial", 590],
+  ["cogumelos", "Cogumelos", 500], ["sorvete", "Sorvete", 600], ["calda", "Calda adicional", 300],
+  ["frutas", "Frutas adicionais", 400],
+].map(([id, name, priceCents]) => ({ id, name, priceCents }));

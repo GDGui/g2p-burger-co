@@ -1,5 +1,87 @@
 # Roteiro do projeto
 
+## Entrega V2 acadêmica privada — preparação final
+
+O PO confirmou em 08/12/2026 identidade, selos, vídeos, fotografias e PDFs para a entrega privada e declarou os logos e selos criações do grupo no Figma. O registro não é comprovação independente de licença de terceiros nem autorização de publicação pública. A cópia isolada de 144 arquivos passou as 62 verificações e testes de HTTP e responsividade em cenários selecionados. A Sprint 15.2 permanece homologada na web com ressalvas; a 15.3 e demais sprints ainda não homologadas permanecem nesse estado. Sincronização do Figma e validação em dispositivos físicos continuam pendentes.
+
+## Preparação técnica V2 para compartilhamento privado
+
+Regressão por HTTP em Chrome: 62 verificações das suítes passaram; Home e Cardápio em oito larguras, personalização, sacola, persistência entre abas, vídeos e carrosséis em cenários selecionados, links locais e subdiretório simulado verificados. Ajustados scripts de auditoria que poderiam interagir antes da inicialização do Smart Order Button. O envio privado permanece condicionado à seleção revisada, backup verificado e autorização de commit e push. Direitos e publicação pública, verificações em dispositivos reais e sincronização futura do Figma continuam pendentes; nenhuma sprint foi homologada nesta etapa.
+
+## Sprint 15.3 — implementada, aguardando homologação
+
+Espaçamento editorial de Cervejas e Milkshakes ajustado localmente. Chrome por HTTP: em 320 e 390 px, título/subtítulo de 40 para 32 px e subtítulo/caixa do produto de 16 para 24 px; em 768, 1440 e 1920 px, de 40 para 48 px e de 16 para 32 px, respectivamente. Cervejas segue o mesmo espaço até a caixa do primeiro item. No desktop, o alinhamento superior da imagem contida elimina o vazio acima da foto sem alterar a moldura ou o enquadramento. Sem overflow medido; capturas preservadas no backup de auditoria, fora do pacote. A validação presencial e homologação da Sprint 15.3 estão pendentes.
+
+## Sprint 15.2 — homologada na web com ressalvas
+
+Smart Order Button integrado aos dois Headers; sacola anterior independente removida, sem alteração dos demais CTAs. Chrome headless por HTTP: suítes 28/28, 11/11 e 23/23; oito larguras nas duas páginas sem overflow medido nos estados testados; contador 123 sem deslocamento da navegação; toque simulado, teclado, hover, movimento reduzido e sincronização entre abas verificados em cenários selecionados. Capturas preservadas no backup de auditoria, fora do pacote. Homologação web concedida pelo PO em 08/12/2026, com ressalvas de sincronização do Figma e verificações em dispositivos físicos pendentes.
+
+## Retomada — Sprint 17.1 e preparação da Sprint 18
+
+- Em 08/12/2026, conferidos `develop`, a tag local `v1.0.0-academic` e a cobertura dos 154 caminhos rastreados ou não rastreados pela classificação. Duas exclusões anteriores continuam pendentes de revisão; nenhuma foi executada nesta retomada.
+- A preparação de versionamento, integração futura, backup e recuperação e a matriz de direitos já estavam documentadas. Backup externo, revisão final dos arquivos e operações Git continuam dependentes de decisão e autorização específicas.
+- Entrega final, roteiro de 5 a 7 minutos e checklist manual estão disponíveis. A direção visual geral foi aprovada pelo PO por vídeo; isso não substitui auditoria presencial nem homologa as sprints. Preservar Category Navigator, identidade, botões Personalizar Pedido, footer cocoa e composição dos painéis.
+- Na auditoria presencial, registrar separadamente refinamentos estéticos observados, sem reformulação estrutural; verificar os fluxos e dispositivos do checklist. Nenhuma falha crítica nova foi comprovada nesta revisão documental.
+- Publicação e divulgação da gravação permanecem bloqueadas por direitos e autorizações pendentes. Sprints 14–18 não foram homologadas nesta retomada.
+
+## Sprint 14.1 — motor em validação
+
+- Sprint 13 homologada com ressalvas pelo PO em 08/12/2026 às 02h00; pendências transferidas às Sprints 15 e 16. Sprint 14.1 autorizada, ainda não homologada.
+- Motor independente em `js/personalization.js`; testes nativos em `tests/personalization.html`. A matriz conservadora requer validação comercial individual antes da interface e da sacola.
+
+## Sprint 13 — encerramento técnico em andamento
+
+- RN01–RN25 e compatibilidade individual documentadas; matriz de opções por produto reservada à Sprint 14. Inventário atualizado com o SVG horizontal derivado.
+- Auditoria comercial por produto e validação funcional final permanecem pendentes; não há homologação da Sprint 13.
+
+## Sprint 13 — verificação complementar
+
+- Chrome headless: em 320, 360, 390, 430, 768, 1024, 1440 e 1920 px, o DOM apresentou 40 produtos e nove categorias, sem overflow horizontal medido ou imagens concluídas com erro. Isso não substitui testes interativos ou inspeção visual.
+- Sprints 14–16: implementação de personalização e sacola; regressão e validação visual; revisão de autoria e licenças, respectivamente. Sprint 13 permanece não homologada.
+
+## Sprint 13 — implementação inicial
+
+- Sprint 12 homologada com ressalvas pelo PO em 07/12/2026 às 21h44. Sprint 13 em implementação, sem homologação.
+- Catálogo central `js/catalog.js`: 40 registros, nove categorias e preços em centavos. Cardápio web inicial em `cardapio.html`; correspondências fotográficas e fidelidade visual ao Figma aguardam validação.
+- Sprint 14: personalização, sacola e regras comerciais. Sprint 15: regressão e sincronização visual. Sprint 16: revisão documental e autoria.
+
+## Sprint 12 — auditoria e preparação do Cardápio Digital
+
+- Sprint 11 homologada pelo PO em 07/12/2026 após aprovação manual de 9/9 critérios; pendências complementares de sincronização do Figma e QA transferidas para a Sprint 15.
+- Sprint 12 autorizada para auditoria de ativos e preparação técnica; o Cardápio Digital existente no Figma é a referência visual oficial, sem redesenho independente. Catálogo oficial informado pelo PO: 40 registros comerciais em nove categorias.
+- A implementação do `cardapio.html` pertence à Sprint 13 e depende de validação do PO; Sprint 12 ainda não homologada.
+
+## Sprint 10.7 — organização de ativos e documentação
+
+- Sprints 10.3 a 10.6 homologadas explicitamente pelo PO em 07/12/2026 quanto à implementação e validação visual, incluindo a máscara Golden Flow.
+- Ativos definitivos preservados: `logo-header-circular.webp`, `logo-header-circular-mask.png`, `logo-footer.png`, `logo-footer.webp` e Signature Steam.
+- Ativos horizontais e experimentais descontinuados após cópia para backup externo da Sprint 10.7.
+- Sincronização definitiva do Figma em andamento sob responsabilidade do ChatGPT.
+- Sprint 10.7 homologada com ressalvas pelo PO em 07/12/2026. Sincronização funcional do protótipo Figma, inspeção visual final e testes complementares foram transferidos para a Sprint 15.
+
+## Sprint 11 — implementação em validação
+
+- Golden Lift aplicado às fotografias de ingredientes e Favoritos; COMO CHEGAR usa o destino demonstrativo do Footer; Gran Finale atualizado para `Non Dvcor, Dvco`.
+- A sincronização dessas alterações no Figma permanece pendente. Sprint 11 ainda não homologada.
+
+## G2P 2.0 — Sprint 09 encerrada com ressalvas
+
+- Sprint 09.1 (auditoria) e Sprint 09.2 (estabilidade técnica) homologadas com ressalvas pelo PO em 07/12/2026.
+- Evidências registradas: carregamento HTTP local e em subdiretório; execução no Chrome headless; isolamento de falhas de importação e inicialização; reprodução dos três vídeos; autoplay, pausa, retomada e movimento reduzido de Favoritos nas condições testadas; conteúdo editorial, imagens, posters e navegação básica presentes sem JavaScript.
+- A causa original do incidente ocorrido na faculdade não foi confirmada.
+- Sprint 10 — Identidade visual e Header: iniciada exclusivamente em fase de auditoria.
+- Sprints futuras, sem homologação:
+  - Sprint 11 — Refinamentos da Home e Golden Lift.
+  - Sprint 12 — Design do cardápio web.
+  - Sprint 13 — Implementação do cardápio.
+  - Sprint 14 — G2P Order Bag.
+  - Sprint 15 — Integração e Quality Assurance.
+  - Sprint 16 — Documentação e autoria.
+  - Sprint 17 — GitHub e publicação.
+  - Sprint 18 — Gravação final.
+- Transferências aprovadas para a Sprint 15: medição precisa dos 4.000 ms de Favoritos; navegação funcional e validação mobile sem JavaScript; regressão nas oito larguras; compatibilidade entre navegadores; auditoria de codecs e metadados; acessibilidade completa.
+- Transferência aprovada para a Sprint 17: validação na hospedagem definitiva.
+
 ## Versão acadêmica v1.0.0-academic — 02/12/2026
 
 As Sprints 01 a 08.2 estão concluídas operacionalmente para a entrega acadêmica; a Sprint 08.2 recebeu homologação expressa do PO após validação manual. Este marco congela a Home responsiva para demonstração, sem caracterizar aprovação de produção ou publicação.
@@ -49,3 +131,23 @@ Sprints 01, tipografia, 02, 02.1, 02.3, 03 e Header centralizado homologados pel
 Mapa esquemático aprovado e incorporado ao pacote local.
 
 Homologação do protótipo: 01/12/2026. Etapas 10 e 11 mantidas abertas até concluir a revisão de direitos e sua documentação. Revalidar links, mídias, acessibilidade e responsividade no navegador antes da publicação. Não publicar mídias com direitos não esclarecidos.
+
+## Sprint 14.2.1 — refinamento em validação
+
+Painel, controles, confirmação de restauração e botões de personalização implementados; sacola permanece para a Sprint 14.3. Testes headless locais: 28 do motor e 11 de interface passaram. Auditoria visual, cinco larguras solicitadas, teclado e toque reais, contraste, movimento reduzido e subdiretório HTTP permanecem pendentes. Sprint não homologada.
+
+## Sprints 14.3 e 14.4 — implementação em validação
+
+Sacola persistente e finalização demonstrativa implementadas, sem operação comercial. Testes headless: 28 do motor, 11 de Personalize e 22 verificações de sacola; smoke de carregamento em Home e Cardápio. Sprint 15 deve validar a finalização ponta a ponta, HTTP e subdiretório, abas reais, larguras efetivas, interação, acessibilidade e fidelidade visual. Sprint 14 não homologada.
+
+## Sprint 15 — auditoria integrada em andamento
+
+HTTP local, suítes repetidas, fluxos principais e medições de oito viewports executados; correções e limites em PERSONALIZACAO.md. A verificação visual exaustiva, regressão de mídia e navegação, acessibilidade, fotos e PDF permanecem abertas. Sprint 16 pode iniciar a revisão de direitos, sem tratar as Sprints 14 ou 15 como homologadas.
+
+## Sprint 16 — auditoria e documentação em validação
+
+Inventário e classificação dos 63 recursos atuais, confronto documental do catálogo e verificações complementares registrados em IMAGE-CREDITS.md e PERSONALIZACAO.md. Publicação permanece bloqueada por direitos e pendências de validação. Sprint 17 pode preparar a proposta de versionamento, condicionada à revisão dos arquivos e evidências pelo PO; sem homologação das Sprints 14–16.
+
+## Preparação da Sprint 17
+
+A revisão local de status, tamanhos, arquivos não rastreados, evidências e riscos de publicação está em `PREPARACAO-SPRINT-17.md`. A busca limitada de padrões de credenciais não substitui revisão de segredos. Publicação permanece bloqueada pelas pendências de direitos e validação, e exige autorização específica.

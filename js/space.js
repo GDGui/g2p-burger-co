@@ -102,7 +102,7 @@ export function initSpace(section) {
         ]
       : [incoming.animate([{ opacity: 0 }, { opacity: 1 }], options)];
     transition = animations;
-    animations.at(-1).onfinish = () => {
+    animations[animations.length - 1].onfinish = () => {
       if (transition === animations) {
         settle();
         startAutoplay();

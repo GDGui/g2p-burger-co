@@ -7,42 +7,22 @@
   <link rel="stylesheet" href="css/fonts.css">
   <link rel="stylesheet" href="css/tokens.css">
   <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/personalize.css">
   <script type="module" src="js/main.js"></script>
 </head>
 <body>
   <header class="site-header">
     <div class="header-brand">
       <div class="header-logo">
-        <img src="assets/images/brand/logo-header.png" alt="G2P Burger &amp; Co." width="472" height="180">
-        <svg class="golden-flow" viewBox="0 0 236 90" aria-hidden="true" focusable="false">
-          <defs>
-            <linearGradient id="golden-flow-gradient">
-              <stop offset="0%" stop-color="#91602F"/>
-              <stop offset="28%" stop-color="#B77B32"/>
-              <stop offset="43%" stop-color="#E0A96D"/>
-              <stop offset="50%" stop-color="#F8D78B"/>
-              <stop offset="57%" stop-color="#E0A96D"/>
-              <stop offset="72%" stop-color="#B77B32"/>
-              <stop offset="100%" stop-color="#91602F"/>
-              <animateTransform attributeName="gradientTransform" type="rotate"
-                values="0 .5 .5;0 .5 .5;-90 .5 .5;-90 .5 .5;-180 .5 .5;-180 .5 .5;-270 .5 .5;-270 .5 .5;-360 .5 .5"
-                keyTimes="0;.008333333;.25;.258333333;.5;.508333333;.75;.758333333;1"
-                dur="6s" calcMode="linear" repeatCount="indefinite" begin="indefinite"/>
-            </linearGradient>
-            <mask id="golden-flow-outside" maskUnits="userSpaceOnUse" x="0" y="0" width="236" height="90">
-              <rect width="236" height="90" fill="white"/>
-              <ellipse cx="118" cy="45" rx="117" ry="44" fill="black"/>
-            </mask>
-          </defs>
-          <ellipse cx="118" cy="45" rx="117" ry="44" fill="none"
-            stroke="url(#golden-flow-gradient)" stroke-width="2" mask="url(#golden-flow-outside)"/>
-        </svg>
+        <img src="assets/images/brand/logo-header-circular.webp" alt="G2P Burger &amp; Co." width="500" height="500">
+        <span class="golden-flow" aria-hidden="true"></span>
       </div>
       <button class="motion-toggle" type="button" aria-label="Pausar animação do logotipo"
         aria-pressed="false" hidden>
         <span aria-hidden="true"></span>
       </button>
     </div>
+    <button class="header-order header-bag" type="button" aria-label="Abrir sacola, 0 itens"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1 13H6L5 8ZM9 8V6a3 3 0 0 1 6 0v2"/></svg><span class="header-order-label">PEDIR AGORA</span><span class="header-bag-count" aria-hidden="true" hidden></span></button>
     <button class="menu-toggle" type="button" aria-controls="header-navigation"
       aria-expanded="false" aria-label="Abrir menu" hidden>
       <span aria-hidden="true"></span>
@@ -53,8 +33,8 @@
       <div class="header-navigation-panel">
         <ul>
           <li>
-            <a href="assets/documents/cardapio-g2p.pdf" target="_blank" rel="noopener">
-              O CARDÁPIO<span class="visually-hidden"> (PDF, abre em nova aba)</span>
+            <a href="cardapio.html">
+              O CARDÁPIO
             </a>
           </li>
           <li><a href="#nossa-inspiracao">NOSSA HISTÓRIA</a></li>
@@ -63,7 +43,6 @@
         </ul>
       </div>
     </nav>
-    <a class="header-order" href="#favoritos">PEDIR AGORA</a>
   </header>
   <main>
     <section class="hero" aria-labelledby="hero-title">
@@ -134,7 +113,7 @@
               <h3>Classique Burger</h3>
               <p class="favorite-description">Blend 180g, queijo derretido, alface fresca e molho especial da casa.</p>
               <p class="favorite-price">R$ 38,00</p>
-              <button type="button" data-favorite-add>+ ADICIONAR</button>
+              <button type="button" class="g2p-personalize-button g2p-personalize-button--dark" data-favorite-add><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 17h16M8 4v6m8 4v6"/></svg><span>PERSONALIZAR PEDIDO</span></button>
             </div>
           </li>
           <li class="favorite-card" aria-roledescription="slide" aria-label="2 de 3: Double Smash Supremo">
@@ -144,7 +123,7 @@
               <h3>Double Smash Supremo</h3>
               <p class="favorite-description">Duplo blend 160g, queijo derretido, alface fresca, tomate, cebola roxa e molho especial cremoso no pão brioche.</p>
               <p class="favorite-price">R$ 44,00</p>
-              <button type="button" data-favorite-add>+ ADICIONAR</button>
+              <button type="button" class="g2p-personalize-button g2p-personalize-button--dark" data-favorite-add><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 17h16M8 4v6m8 4v6"/></svg><span>PERSONALIZAR PEDIDO</span></button>
             </div>
           </li>
           <li class="favorite-card" aria-roledescription="slide" aria-label="3 de 3: Rustic Brie Burguer">
@@ -154,7 +133,7 @@
               <h3>Rustic Brie Burguer</h3>
               <p class="favorite-description">Blend 180g, queijo brie cremoso, bacon crocante, fatia de presunto/lombo, batata palha fina e maionese temperada no pão brioche.</p>
               <p class="favorite-price">R$ 42,00</p>
-              <button type="button" data-favorite-add>+ ADICIONAR</button>
+              <button type="button" class="g2p-personalize-button g2p-personalize-button--dark" data-favorite-add><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 17h16M8 4v6m8 4v6"/></svg><span>PERSONALIZAR PEDIDO</span></button>
             </div>
           </li>
         </ol>
@@ -163,6 +142,7 @@
           <button type="button" aria-label="Mostrar Double Smash Supremo"></button>
           <button type="button" aria-label="Mostrar Rustic Brie Burguer"></button>
         </div>
+        <button class="favorites-playback" type="button" data-favorites-toggle aria-label="Pausar favoritos" aria-pressed="false" hidden></button>
       </div>
       <dialog class="favorite-dialog" aria-labelledby="favorite-dialog-title">
         <h2 id="favorite-dialog-title">Item adicionado!</h2>
@@ -202,7 +182,7 @@
             <p><img src="assets/images/restaurant/space-location.svg" alt="">Rua dos Gastrônomos, 1000 — Jardins</p>
             <p><img src="assets/images/restaurant/space-clock.svg" alt="">Terça a domingo, das 18h às 23h.</p>
           </div>
-          <span class="space-directions" role="link" aria-disabled="true">COMO CHEGAR</span>
+          <a class="space-directions" href="https://www.google.com/maps/search/?api=1&amp;query=Rua%20dos%20Gastr%C3%B4nomos%2C%201000%20-%20Jardins%2C%20S%C3%A3o%20Paulo%20-%20SP%2C%20Brasil" target="_blank" rel="noopener noreferrer" aria-label="Como chegar: localização ilustrativa no Google Maps, abre em nova aba">COMO CHEGAR</a>
         </div>
       </div>
     </section>
@@ -220,7 +200,7 @@
       <nav class="footer-explore" aria-label="Explorar">
         <h2>EXPLORE</h2>
         <ul>
-          <li><a href="assets/documents/cardapio-g2p.pdf" target="_blank" rel="noopener">O CARDÁPIO<span class="visually-hidden"> (PDF, abre em nova aba)</span></a></li>
+          <li><a href="cardapio.html">O CARDÁPIO</a></li>
           <li><a href="#nossa-inspiracao" data-scroll-duration="1000" data-scroll-mobile-duration="1800">Nossa História</a></li>
           <li><a href="#nosso-espaco" data-scroll-duration="1000" data-scroll-mobile-duration="2500">Unidade</a></li>
           <li><a href="#acompanhe-g2p" data-scroll-duration="1000" data-scroll-mobile-duration="2600">Contato</a></li>
@@ -251,8 +231,8 @@
     </div>
     <div class="footer-bottom">
       <p>© 2026 G2P Burger &amp; Co. Todos os direitos reservados.</p>
-      <button class="gran-finale" type="button" aria-label="Destacar assinatura Non Ducor, Duco">
-        <span>Non Ducor, Duco</span>
+      <button class="gran-finale" type="button" aria-label="Destacar assinatura Non Dvcor, Dvco">
+        <span>Non Dvcor, Dvco</span>
         <img src="assets/images/brand/bandeira-sp-g2p.svg" alt="">
       </button>
       <nav aria-label="Documentos legais">

@@ -6,6 +6,14 @@ desktop.ini
 .env.*
 *.zip
 *.tmp
+*.log
+*.bak
+*.pem
+*.key
+.cache/
+__pycache__/
+.pytest_cache/
+.playwright/
 node_modules/
 backup/
 originais/

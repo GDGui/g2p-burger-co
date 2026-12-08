@@ -1,5 +1,53 @@
 # G2P Burger & Co. — Design Handoff
 
+## Sprint 15.2 — Smart Order Button
+
+Alternativa B aprovada pelo PO e implementada na Home e no Cardápio: sacola integrada ao PEDIR AGORA desktop e botão compacto dourado antes do menu em larguras menores. O Figma não foi alterado; sincronização visual e homologação da implementação permanecem pendentes. Especificações em [DESIGN-SYSTEM.md](DESIGN-SYSTEM.md).
+
+## Regras comerciais homologadas — preparação da Sprint 14
+
+Compatibilidade individual homologada: cada produto deve oferecer exclusivamente ingredientes, adicionais, substituições e preferências coerentes com sua composição. A associação detalhada de opções por produto ainda requer definição; a sacola e a personalização não foram implementadas nesta etapa.
+
+- RN01 — Preservar o preço original do produto.
+- RN02 — Remoções não geram descontos.
+- RN03 — Adicionais possuem cobrança individual.
+- RN04 — Preservar ingredientes essenciais.
+- RN05 — Personalização específica por produto.
+- RN06 — Permitir observações e quantidades.
+- RN07 — Calcular subtotal automaticamente.
+- RN08 — Permitir edição e exclusão na sacola.
+- RN09 — Separar produtos com personalizações diferentes.
+- RN10 — Persistir pedidos via localStorage.
+- RN11 — Compartilhar a sacola entre Home e Cardápio.
+- RN12 — Finalização demonstrativa, sem pagamento real.
+- RN13 — Cada adicional possui contador independente de 0 a 4.
+- RN14 — O limite aplica-se por adicional e por unidade do produto, admitindo limites específicos por ingrediente.
+- RN15 — O preço do adicional é multiplicado pela quantidade selecionada.
+- RN16 — A quantidade do produto multiplica o valor completo da personalização.
+- RN17 — Configurações idênticas podem ser agrupadas na sacola.
+- RN18 — Os adicionais podem ser editados após a inclusão na sacola.
+- RN19 — O sistema valida quantidades, compatibilidade e preços antes de salvar o pedido.
+- RN20 — Permitir restaurar a configuração original de qualquer produto.
+- RN21 — Solicitar confirmação antes da restauração.
+- RN22 — Preservar os demais produtos da sacola durante a restauração individual.
+- RN23 — Permitir esvaziar completamente a sacola mediante confirmação.
+- RN24 — Desabilitar a restauração quando o produto já estiver na configuração original.
+- RN25 — Atualizar automaticamente subtotais, contador e persistência após confirmar alterações na sacola.
+
+Adicionais em centavos: blend bovino 1200; cheddar 400; brie 700; bacon 500; cebola crispy 300; molho especial 590; cogumelos 500; sorvete 600; calda 300; frutas 400. As regras aguardam implementação na Sprint 14.
+
+## Sprint 13 — cardápio web inicial
+
+O catálogo central está em `js/catalog.js` e a página inicial em `cardapio.html`. A composição é provisória e não foi comparada ao cardápio do Figma. Fotografias são correspondências nominais sujeitas a validação. A Sprint 12 foi homologada com ressalvas; a Sprint 13 aguarda validação do PO.
+
+## Atualização da identidade circular — Sprint 10.7
+
+A marca circular V2 foi aprovada e sincronizada localmente em `assets/images/brand/logo-header-circular.webp`. O Golden Flow web usa a máscara raster `assets/images/brand/logo-header-circular-mask.png`, derivada diretamente da marca, com gradiente cônico, movimento horário linear contínuo e duração de 6 segundos. A marca permanece estática durante o reflexo; fallback e movimento reduzido preservam a apresentação sem animação.
+
+Dimensões implementadas: desktop 140 px para a marca e 160 px para o Header; mobile 110 px para a marca e 130 px de altura útil. A navegação desktop usa Playfair Display SemiBold em 20 px. A validação visual do PO aprovou oito itens nas onze larguras testadas. A sincronização definitiva do Figma está em andamento sob responsabilidade do ChatGPT; este documento não altera o Figma.
+
+Os arquivos horizontais e experimentais anteriores foram descontinuados após backup externo da Sprint 10.7; referências históricas anteriores permanecem neste documento.
+
 Status: v1.0 — referência de implementação incremental, decisões funcionais homologadas pelo responsável em 01/12/2026. Fonte: leitura direta do Figma e decisões registradas na conversa. A exclusão autorizada da camada residual 23:1057 ocorreu na revisão anterior. Esta versão não altera o Figma e não autoriza por si só a edição de código, versionamento ou publicação. Pendências de implementação e validação permanecem na seção 13.
 
 ## 1. Referências oficiais
@@ -115,7 +163,7 @@ Header mobile: padding Figma 76/20/12/20 (top/right/bottom/left), gap16. O topo 
 
 Reações verificadas: menu mobile alterna booleano Menu aberto e fecha ao selecionar destino. Header desktop e menu mobile: história 1800 ms, unidade 2500 ms, contato 2600 ms, ease-in-out. No protótipo, Cardápio abre PDF externo; no site, usar PDF local homologado na seção 18. CTA desktop deve navegar até Favoritos em 1800 ms, decisão homologada para a web. Proposta web: menu com aria-expanded, aria-controls, Escape, foco visível, transição suave, sem prender foco se não modal; abertura 400 ms e fechamento 350 ms conforme seção 14. Scroll com âncoras, compensação do header, cancelável pelo usuário e instantâneo em reduced motion.
 
-Golden Flow: set 2720:120, quatro fases 2720:121/123/125/127; 50 ms de espera + 1450 ms de Smart Animate linear por fase, ciclo nominal 6 s. Marca original 234 × 88 dentro do master 236 × 90. Na web manter marca imóvel e animar apenas o fluxo dourado interno, sem saltos entre fases. A técnica CSS/SVG é proposta; contorno extraído: elipse 234 × 88, x1 y1 no master 236 × 90, stroke externo 1 px, sem fill. Gradiente e matrizes documentados na seção 14; fidelidade da interpolação web a testar. Não substituir a marca por uma elipse genérica. Fallback logo-header.png, inclusive reduced motion.
+Golden Flow: set 2720:120, quatro fases 2720:121/123/125/127; 50 ms de espera + 1450 ms de Smart Animate linear por fase, ciclo nominal 6 s. A implementação web atual usa a máscara raster circular aprovada em `assets/images/brand/logo-header-circular-mask.png`, com a marca estática `assets/images/brand/logo-header-circular.webp`; o reflexo fica limitado ao aro externo e há fallback estático com `prefers-reduced-motion`. A referência horizontal `logo-header.png` foi descontinuada na Sprint 10.7 e permanece somente como registro histórico no backup externo.
 
 ## 6. Hero
 

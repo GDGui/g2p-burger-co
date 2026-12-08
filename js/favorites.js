@@ -1,4 +1,16 @@
+import { setupMotionControl } from "./motion-control.js";
+import { products } from "./catalog.js";
+import { openPersonalize } from "./personalize-ui.js";
+
 export function initFavorites(section) {
+  const featured = products.filter((product) => product.category === "favoritos");
+  section.querySelectorAll(".favorite-card").forEach((card, index) => {
+    const product = featured[index];
+    if (!product) return;
+    card.querySelector("h3").textContent = product.name;
+    card.querySelector(".favorite-description").textContent = product.description;
+    card.querySelector(".favorite-price").textContent = new Intl.NumberFormat("pt-BR", { style: "currency", currency: "BRL" }).format(product.priceCents / 100);
+  });
   const track = section.querySelector(".favorites-track");
   const controls = section.querySelectorAll(".favorites-pagination button");
   const dialog = section.querySelector(".favorite-dialog");
@@ -13,9 +25,31 @@ export function initFavorites(section) {
   let dialogSource;
   let pointerStart;
   let slideFrame;
+  let autoplayId;
+  let visible = false;
+  let manuallyPaused = false;
+  let dragging = false;
+  let sliding = false;
+  const toggle = section.querySelector("[data-favorites-toggle]");
+  setupMotionControl(toggle);
+  toggle.hidden = reducedMotion.matches;
+
+  function scheduleAutoplay() {
+    clearTimeout(autoplayId);
+    if (reducedMotion.matches || manuallyPaused || !visible || document.hidden || dragging || sliding || dialog.open || document.querySelector(".personalize-dialog[open]")) return;
+    autoplayId = setTimeout(() => scrollToIndex((activeIndex + 1) % controls.length), 4000);
+  }
+
+  toggle.addEventListener("click", () => {
+    manuallyPaused = !manuallyPaused;
+    toggle.setAttribute("aria-pressed", String(manuallyPaused));
+    toggle.setAttribute("aria-label", manuallyPaused ? "Retomar favoritos" : "Pausar favoritos");
+    scheduleAutoplay();
+  });
 
   function cancelSlide() {
     cancelAnimationFrame(slideFrame);
+    sliding = false;
     track.style.removeProperty("scroll-snap-type");
   }
 
@@ -30,18 +64,21 @@ export function initFavorites(section) {
 
   function scrollToIndex(index) {
     cancelSlide();
+    clearTimeout(autoplayId);
     const destination = Math.max(0, Math.min(index, controls.length - 1)) * track.clientWidth;
     const start = track.scrollLeft;
 
     if (reducedMotion.matches) {
       track.scrollLeft = destination;
       setActive(index);
+      scheduleAutoplay();
       return;
     }
 
     const startedAt = performance.now();
     const duration = desktop.matches ? 800 : 200;
     track.style.scrollSnapType = "none";
+    sliding = true;
 
     function step(now) {
       const progress = Math.min((now - startedAt) / duration, 1);
@@ -55,6 +92,8 @@ export function initFavorites(section) {
       } else {
         track.style.removeProperty("scroll-snap-type");
         setActive(index);
+        sliding = false;
+        scheduleAutoplay();
       }
     }
 
@@ -110,13 +149,17 @@ export function initFavorites(section) {
 
   track.addEventListener("scroll", updateFromScroll, { passive: true });
   track.addEventListener("pointerdown", (event) => {
+    dragging = true;
+    clearTimeout(autoplayId);
     cancelSlide();
     if (event.pointerType === "touch" && event.isPrimary) {
       pointerStart = { x: event.clientX, y: event.clientY };
     }
   });
   track.addEventListener("pointerup", (event) => {
+    dragging = false;
     if (!pointerStart || event.pointerType !== "touch") {
+      scheduleAutoplay();
       return;
     }
 
@@ -125,10 +168,14 @@ export function initFavorites(section) {
     pointerStart = undefined;
     if (Math.abs(deltaX) > 40 && Math.abs(deltaX) > Math.abs(deltaY)) {
       scrollToIndex(activeIndex + (deltaX < 0 ? 1 : -1));
+    } else {
+      scheduleAutoplay();
     }
   });
   track.addEventListener("pointercancel", () => {
+    dragging = false;
     pointerStart = undefined;
+    scheduleAutoplay();
   });
   track.addEventListener("keydown", (event) => {
     if (event.key === "ArrowRight") {
@@ -146,17 +193,29 @@ export function initFavorites(section) {
     }
   });
 
-  addButtons.forEach((button) => {
+  addButtons.forEach((button, index) => {
     button.addEventListener("click", () => {
-      dialogSource = button;
-      dialog.showModal();
+      openPersonalize(featured[index].id, button);
+      scheduleAutoplay();
+      document.querySelector(".personalize-dialog").addEventListener("close", scheduleAutoplay, { once: true });
     });
   });
 
   closeDialog.addEventListener("click", () => dialog.close());
-  dialog.addEventListener("close", () => dialogSource?.focus());
-  reducedMotion.addEventListener("change", updateMotion);
+  dialog.addEventListener("close", () => { dialogSource?.focus(); scheduleAutoplay(); });
+  reducedMotion.addEventListener("change", () => { toggle.hidden = reducedMotion.matches; updateMotion(); scheduleAutoplay(); });
   desktop.addEventListener("change", updateMotion);
   setActive(0);
   updateMotion();
+  document.addEventListener("visibilitychange", scheduleAutoplay);
+  if ("IntersectionObserver" in window) {
+    const visibilityObserver = new IntersectionObserver(([entry]) => {
+      visible = entry.isIntersecting;
+      scheduleAutoplay();
+    }, { threshold: 0.15 });
+    visibilityObserver.observe(section);
+  } else {
+    visible = true;
+    scheduleAutoplay();
+  }
 }

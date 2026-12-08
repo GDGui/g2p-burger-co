@@ -1,5 +1,24 @@
 # Design System — G2P
 
+## G2P Smart Order Button — Sprint 15.2
+
+No Header, o botão abre a Order Bag mesmo vazia. Desktop: ícone, PEDIR AGORA e contador à direita em largura fixa; abaixo de 1088 px: botão compacto imediatamente antes do menu, com área de 44 × 44 px. O contador mostra unidades e fica oculto quando zero; nome acessível e anúncio informam a quantidade.
+
+Inter Semibold, raio 8 px, fundo #E0A96D e conteúdo #2B1D14; badge cocoa com texto dourado. No hover, cores invertidas. Transição de 250 ms, Golden Touch de 150 ms com escala 0,96 e pulse de 300 ms ao aumentar a quantidade. Foco visível e movimento reduzido; nenhuma animação contínua. Implementado, aguardando homologação do PO.
+
+## Golden Lift — Sprint 11 em validação
+
+Fotografias de ingredientes e Favoritos: hover em dispositivo compatível com escala 1,05 e deslocamento vertical de -6 px em 350 ms ease-out; toque com escala 1,03 e -3 px em 250 ms. As imagens permanecem recortadas em molduras de raio 8 px. Movimento reduzido desativa o efeito. A sincronização da inscrição `Non Dvcor, Dvco` e do botão COMO CHEGAR no Figma permanece pendente.
+
+## Identidade circular do Header — Sprint 10.3–10.6
+
+- Marca definitiva: `assets/images/brand/logo-header-circular.webp`, 500 × 500 px, transparência preservada.
+- Máscara do Golden Flow: `assets/images/brand/logo-header-circular-mask.png`, 500 × 500 px, aplicada somente ao aro externo.
+- Desktop: marca 140 px; Header 160 px. Mobile: marca 110 px; altura útil 130 px.
+- Navegação desktop: Playfair Display SemiBold, 20 px.
+- Golden Flow: máscara raster, gradiente cônico, sentido horário, linear, contínuo, duração de 6 segundos; fallback estático e `prefers-reduced-motion`.
+- Validação visual do PO: oito itens aprovados; onze larguras testadas. Testes completos de teclado, foco, toque, dispositivos reais, regressão de animações, compensação de rolagem e compatibilidade foram transferidos para a Sprint 15.
+
 A referência editável está no Figma. Este documento resume as decisões para implementação.
 
 ## Cores
