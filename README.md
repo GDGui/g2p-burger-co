@@ -1,80 +1,85 @@
-# G2P Burger & Co.
+﻿# G2P Burger & Co.
 
-## Identidade atual do Header
+**O PONTO ALTO DO SEU DIA.**
 
-A marca circular aprovada usa `assets/images/brand/logo-header-circular.webp` (500 × 500 px) e a máscara `assets/images/brand/logo-header-circular-mask.png` (500 × 500 px) para o Golden Flow. No desktop, a marca mede 140 px e o Header 160 px; no mobile, a marca mede 110 px e a altura útil do Header é 130 px. A navegação desktop usa Playfair Display SemiBold em 20 px. O Golden Flow usa máscara raster, gradiente cônico, movimento horário linear contínuo e ciclo de 6 segundos, com fallback estático e suporte a `prefers-reduced-motion`.
+## V2.0.0 Academic Final
 
-Os antigos `logo-header.png`, `logo-header-golden-flow.png`, `logo-header-circular-v2.webp` e as prévias experimentais foram descontinuados após backup externo da Sprint 10.7. O Footer e o Signature Steam continuam usando seus ativos próprios.
+Versão web acadêmica homologada pelo Product Owner em 08/12/2026. A versão funcional está congelada na tag `v2.0.0-academic-final`, commit `b456a3477448d12d11a59b245aaa953ab10e9b85`. O repositório é privado; a Sprint 18, de gravação final, é a próxima etapa.
 
-Projeto acadêmico de uma hamburgueria premium, desenvolvido com foco em UX/UI, Design System, responsividade e front-end. A Home responsiva foi implementada e homologada para demonstração acadêmica em 02/12/2026, na versão local `v1.0.0-academic`.
+## Sobre o projeto
 
-## Tecnologias
+G2P Burger & Co. é uma hamburgueria fictícia apresentada em uma experiência digital responsiva. O projeto reúne Home, Cardápio Digital e uma simulação de escolha de produtos. Endereço, produtos e preços são fictícios; não há operação comercial real.
 
-- HTML5 semântico
-- CSS3 responsivo, tokens e fontes locais
-- JavaScript puro com ES Modules
+## Objetivos acadêmicos
 
-Não há framework, dependência de execução externa, backend, pagamento, checkout comercial ou operação real. A sacola local e a finalização são exclusivamente demonstrativas.
+Explorar UX/UI, identidade de marca, Design System, responsividade e desenvolvimento front-end, da prototipação à validação de uma experiência navegável.
 
-## Executar localmente
+## Identidade visual e Design System
 
-Sirva a raiz do projeto por HTTP local, por exemplo com a extensão Live Server do editor ou outro servidor HTTP já disponível no ambiente. Depois, abra `index.html` pelo endereço HTTP fornecido pelo servidor. A execução por `file://` não é recomendada para validar vídeos, módulos e fontes.
+A identidade combina cocoa, charcoal, dourado e off-white com tipografia editorial e componentes responsivos. Golden Flow, Signature Steam e demais movimentos possuem alternativas para movimento reduzido. Logos e selos foram criados pelo grupo no Figma, conforme declaração do PO. Decisões e limites estão no [Design System](docs/DESIGN-SYSTEM.md).
 
-Para outro integrante, após o futuro envio autorizado da V2 à branch privada `develop`:
+## Funcionalidades implementadas
+
+- Home com vídeo, Nossa Inspiração, Favoritos da Casa, Nosso Espaço e Footer.
+- Cardápio Digital com 40 produtos em nove categorias e PDF local.
+- G2P Smart Order Button e Category Navigator responsivos.
+- G2P Personalize com ingredientes, adicionais, variantes, observações e quantidade, conforme cada produto.
+- G2P Order Bag com edição, agrupamento, remoção e persistência em `localStorage` na mesma origem; valores recalculados pelo catálogo.
+- Finalização demonstrativa, sem cobrança, envio de pedido, pagamento ou coleta de dados pessoais.
+
+## Tecnologias utilizadas
+
+HTML semântico, CSS responsivo e JavaScript puro com ES Modules. Fontes e mídias são locais. Não há framework, backend ou serviço de pagamento.
+
+## Arquitetura e organização
+
+```text
+assets/       imagens, vídeos, fontes, licenças e PDFs locais
+css/          tokens, fontes e estilos responsivos
+js/           catálogo, personalização, sacola, navegação e interações
+docs/         documentação técnica, direitos, homologação e histórico
+tests/        suítes e ferramentas locais de auditoria
+index.html    Home
+cardapio.html Cardápio Digital
+```
+
+## Execução local
+
+Com acesso ao repositório privado:
 
 ```sh
 git clone --branch develop https://github.com/GDGui/g2p-burger-co.git
 cd g2p-burger-co
 ```
 
-No Windows, execute `powershell -NoProfile -ExecutionPolicy Bypass -File tests/http-server.ps1` e acesse `http://127.0.0.1:18765/` ou `http://127.0.0.1:18765/cardapio.html`. Encerre o servidor com Ctrl+C. Em outros sistemas, use um servidor HTTP local disponível, por exemplo `python3 -m http.server 8000`, e acesse `http://localhost:8000/`. O clone atual ainda não contém as alterações V2 enquanto não houver commit e push autorizados. O prefixo `/demo/` é uma simulação do servidor de testes; a hospedagem real requer validação própria.
+No Windows, execute `powershell -NoProfile -ExecutionPolicy Bypass -File tests/http-server.ps1` e abra `http://127.0.0.1:18765/` ou `http://127.0.0.1:18765/cardapio.html`. Encerre com Ctrl+C. Em outros sistemas, use um servidor HTTP disponível, por exemplo `python3 -m http.server 8000`, e abra `http://localhost:8000/`. A execução por `file://` não é recomendada. O prefixo `/demo/` do servidor de testes simula subdiretório, sem substituir a validação de hospedagem real.
 
-## Estrutura
+## Testes e homologações
 
-```text
-assets/       imagens, vídeos, fontes, licenças e PDFs locais
-css/          tokens, fontes e estilos responsivos
-js/           catálogo, personalização, sacola, navegação, mídia e interações
-docs/         briefing, handoff, Design System, inventário, créditos e histórico
-tests/        suítes de navegador, ferramentas locais de auditoria e capturas
-index.html    Home
-cardapio.html Cardápio Digital
-```
+No clone limpo da tag V2, as suítes por HTTP passaram: 28/28 do motor, 11/11 de Personalize e 23/23 da sacola, totalizando 62/62. Foram avaliadas oito larguras, e 63 recursos responderam HTTP; testes selecionados cobriram mídia, navegação, persistência e painéis. A árvore da tag contém 144 arquivos; o commit funcional teve 81 alterações.
 
-## Funcionalidades implementadas
+O PO homologou a Sprint 14 com ressalvas para entrega acadêmica, a Sprint 15 sem ressalvas no escopo web acadêmico, a 15.2 com as ressalvas originalmente registradas, a 15.3 após validação presencial e as Sprints 16 e 17 sem ressalvas para entrega privada acadêmica. A Sprint 18 ainda não foi homologada. Os critérios manuais e demais sprints estão no [roadmap](docs/ROADMAP.md). A navegação rápida por links foi aceita pelo PO; eventual refinamento é opcional.
 
-- Header responsivo, navegação expansível e Golden Flow.
-- Hero com vídeo, poster local e controles acessíveis.
-- Seções Nossa Inspiração, Favoritos da Casa e Nosso Espaço, incluindo carrosséis e interações demonstrativas.
-- Footer, Signature Steam, Gran Finale, documentos PDF locais e preferência por movimento reduzido.
-- Cardápio Digital com 40 produtos em nove categorias; catálogo e preços em centavos em `js/catalog.js`.
-- G2P Personalize: ingredientes, adicionais, variantes, preferências, observações e quantidade conforme as regras de cada produto.
-- G2P Order Bag: edição, agrupamento, remoção e persistência versionada em `localStorage`, compartilhada entre as páginas na mesma origem. Valores são recalculados pelo catálogo; armazenamento indisponível mantém a sacola somente na sessão.
-- Finalização exclusivamente acadêmica, sem cobrança, envio, pagamento ou coleta de dados pessoais.
+Esses resultados não certificam produção comercial, conformidade integral de acessibilidade ou todos os dispositivos. Permanecem verificações complementares em aparelhos físicos, leitores de tela e hospedagem real.
 
-Os painéis usam diálogos com foco, teclado, rolagem independente e alternativa a movimento reduzido. A implementação responsiva e as animações foram verificadas parcialmente em navegador; dispositivos físicos, leitores de tela e auditoria completa de acessibilidade permanecem pendentes.
+## Documentação técnica
 
-## Testes locais
+- [Briefing](docs/BRIEFING.md) e [Design System](docs/DESIGN-SYSTEM.md)
+- [Roadmap e homologações](docs/ROADMAP.md), [histórico](docs/CHANGELOG.md) e [entrega acadêmica](docs/ENTREGA-FINAL.md)
+- [Personalização e auditorias](docs/PERSONALIZACAO.md), [checklist](docs/CHECKLIST-HOMOLOGACAO.md) e [roteiro de apresentação](docs/ROTEIRO-APRESENTACAO.md)
+- [Inventário](docs/INVENTARIO.csv), [créditos de mídia](docs/IMAGE-CREDITS.md) e [matriz de direitos](docs/MATRIZ-DIREITOS-17.md)
+- [Handoff do Figma](docs/FIGMA-HANDOFF.md) e [preparação de versionamento](docs/PREPARACAO-SPRINT-17.md)
 
-Sirva a raiz por HTTP e abra `tests/personalization.html`, `tests/personalize-ui.html` e `tests/order-bag.html`. Cada página informa os testes aprovados e falhas. Em Windows, o servidor simples de auditoria pode ser iniciado com `powershell -NoProfile -ExecutionPolicy Bypass -File tests/http-server.ps1`, na porta 18765; `/demo/` simula caminhos em subdiretório. Ele é destinado a testes locais e não substitui um servidor de produção. Os scripts CDP em `tests/` exigem Chrome headless com depuração local na porta 19222; capturas são evidências de auditoria.
+## Equipe e contribuições
 
-## Documentação
+- **Guilherme Dourado Nascimento** — Product Owner, UX/UI Design, Design System e Desenvolvimento.
+- **Pedro Viana Santos** — Desenvolvimento, UX/UI Design, Design System e Quality Assurance (QA).
+- **Guilherme Rebouças** — Design Templates (Figma), UI Design e Desenvolvimento do Cardápio.
 
-- [Briefing](docs/BRIEFING.md)
-- [Design System](docs/DESIGN-SYSTEM.md)
-- [Handoff do Figma](docs/FIGMA-HANDOFF.md)
-- [Roadmap](docs/ROADMAP.md)
-- [Inventário de ativos](docs/INVENTARIO.csv)
-- [Créditos de mídia](docs/IMAGE-CREDITS.md)
-- [Histórico de versões](docs/CHANGELOG.md)
-- [Personalização, sacola e auditorias](docs/PERSONALIZACAO.md)
-- [Entrega acadêmica](docs/ENTREGA-FINAL.md)
-- [Roteiro de apresentação](docs/ROTEIRO-APRESENTACAO.md)
-- [Checklist de homologação](docs/CHECKLIST-HOMOLOGACAO.md)
-- [Preparação de versionamento](docs/PREPARACAO-SPRINT-17.md)
+## Créditos, licenciamento e limitações
 
-## Limitações e publicação
+O PO confirmou os recursos para compartilhamento acadêmico privado. Essa declaração não substitui evidências independentes de licenciamento ou condições de terceiros; consultar o [inventário](docs/INVENTARIO.csv), os [créditos](docs/IMAGE-CREDITS.md) e a [matriz](docs/MATRIZ-DIREITOS-17.md). Fontes sob OFL acompanham seus arquivos de licença. Não há autorização para publicação pública ou uso comercial. A sincronização futura do Figma permanece pendente.
 
-Marca, endereço, preços e produtos são fictícios. A versão `v1.0.0-academic` foi congelada para demonstração; as evoluções V2 e as Sprints 14 a 16 não foram homologadas. Há pendências de autoria, licenciamento, direitos de mídia, validação visual e acessibilidade registradas na documentação; o projeto não está autorizado para publicação pública ou uso comercial. Os testes em Chrome headless não substituem validação em dispositivos reais.
+## Figma oficial
 
-[Protótipo no Figma](https://www.figma.com/design/SQloJFtpzJqTohIiZYxkb0/)
+[Protótipo G2P Burger & Co.](https://www.figma.com/design/SQloJFtpzJqTohIiZYxkb0/)

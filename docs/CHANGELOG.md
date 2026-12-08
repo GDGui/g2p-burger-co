@@ -1,5 +1,12 @@
 # Histórico de versões
 
+## Homologação oficial da V2 — 08/12/2026
+
+- O PO homologou a versão funcional `v2.0.0-academic-final`, commit `b456a3477448d12d11a59b245aaa953ab10e9b85`. Sprints 01–08.2 encerradas academicamente na V1; 09–13 homologadas com ressalvas; 14 homologada com ressalvas para entrega acadêmica; 15 sem ressalvas no escopo web acadêmico; 15.2 mantém as ressalvas originais; 15.3 homologada após validação presencial; 16 e 17 sem ressalvas para entrega privada acadêmica. Sprint 18 é a próxima e não está homologada.
+- PO registrou 7/7 critérios manuais de Personalize e sacola e 8/8 critérios da Sprint 15, detalhados no ROADMAP. Navegação rápida por links foi aceita, com possível melhoria futura opcional.
+- Clone limpo da versão funcional validado: 28/28 motor, 11/11 Personalize, 23/23 sacola; oito larguras e 63 recursos HTTP em verificações selecionadas. A árvore da tag contém 144 arquivos; o commit funcional registra 81 alterações. As entradas seguintes são históricas.
+- Créditos oficiais: Guilherme Dourado Nascimento, Pedro Viana Santos e Guilherme Rebouças, com contribuições registradas no README e na entrega final. Declaração do PO atribui ao grupo os logos e selos criados no Figma.
+
 ## Preparação da entrega V2 acadêmica privada — 08/12/2026
 
 - O PO confirmou identidade, selos, vídeos institucionais, fotografias e PDFs e declarou os logos e selos como criações do grupo no Figma; autorizou a entrega privada. A declaração está identificada separadamente das evidências independentes e não libera publicação pública.

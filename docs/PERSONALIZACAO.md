@@ -1,5 +1,11 @@
 # Motor de personalização — Sprint 14.1
 
+## Estado oficial — 08/12/2026
+
+O PO homologou a Sprint 14 com ressalvas para entrega acadêmica após 7/7 critérios manuais: Classique, retirada de alface e inclusão de bacon, quantidade dois, inclusão na sacola, edição com retirada de bacon, persistência após recarga e navegação entre páginas, e finalização demonstrativa. Sprint 15 foi homologada sem ressalvas no escopo web acadêmico após 8/8 critérios; Sprint 15.2 mantém suas ressalvas originais e 15.3 foi homologada presencialmente. Os relatos abaixo preservam resultados e pendências como observados em suas datas, não o estado atual de homologação.
+
+No clone limpo da V2, as suítes passaram 28/28, 11/11 e 23/23; oito larguras e 63 recursos HTTP foram verificados em cenários selecionados. Permanecem testes complementares em aparelhos físicos e leitores de tela, condições de terceiros e sincronização futura do Figma. Não há certificação de acessibilidade integral ou autorização de publicação pública.
+
 `js/catalog.js` fornece produtos e preços; `js/personalization.js` fornece a matriz por ID e funções puras `originalConfiguration`, `normalizeConfiguration`, `calculateConfiguration` e `configurationKey`. O cálculo usa centavos e consulta preços oficiais, ignorando preços enviados pela interface. A chave exclui quantidade para permitir agrupamento futuro.
 
 A matriz executável contém uma entrada para cada ID do catálogo; suas listas `essential`, `removable`, `extras`, `variants`, `substitutions` e `preferences` são a referência técnica. Combos reutilizam as remoções e adicionais do hambúrguer associado, mantendo o preço base do combo; componentes do combo não podem ser removidos. Bebidas preparadas Golden Fresh, limonada e sucos naturais oferecem a preferência `sem gelo`. Substituições têm suporte estrutural, mas nenhuma está autorizada. O limite geral é quatro por adicional. Ingredientes e adicionais indicados por coerência não configuram garantia comercial ou de ausência de alérgenos; pode haver contaminação cruzada.

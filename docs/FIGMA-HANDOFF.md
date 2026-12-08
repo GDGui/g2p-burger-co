@@ -1,8 +1,12 @@
 # G2P Burger & Co. — Design Handoff
 
+## Estado da entrega web — 08/12/2026
+
+A V2 web foi homologada e congelada na tag `v2.0.0-academic-final`. A sincronização futura do Figma permanece pendente e não altera a homologação acadêmica web. Os registros abaixo preservam o histórico de cada etapa; a Sprint 15.2 mantém suas ressalvas originais e a 15.3 foi homologada após validação presencial.
+
 ## Sprint 15.2 — Smart Order Button
 
-Alternativa B aprovada pelo PO e implementada na Home e no Cardápio: sacola integrada ao PEDIR AGORA desktop e botão compacto dourado antes do menu em larguras menores. O Figma não foi alterado; sincronização visual e homologação da implementação permanecem pendentes. Especificações em [DESIGN-SYSTEM.md](DESIGN-SYSTEM.md).
+Alternativa B aprovada pelo PO e implementada na Home e no Cardápio: sacola integrada ao PEDIR AGORA desktop e botão compacto dourado antes do menu em larguras menores. A implementação foi homologada na web com as ressalvas originais; o Figma não foi alterado e a sincronização visual permanece pendente. Especificações em [DESIGN-SYSTEM.md](DESIGN-SYSTEM.md).
 
 ## Regras comerciais homologadas — preparação da Sprint 14
 

@@ -10,7 +10,7 @@ A identidade combina superfícies cocoa e charcoal, dourado brass e off-white; P
 
 ## Experiência implementada
 
-A Home responsiva reúne Header, Hero com vídeo e poster, Nossa Inspiração, Favoritos da Casa, Nosso Espaço e Footer. Os carrosséis, Golden Lift, Golden Line, Golden Flow, Signature Steam e Gran Finale compõem a experiência com alternativas a movimento reduzido. A versão acadêmica anterior está marcada pela tag local `v1.0.0-academic`; a evolução V2 e as Sprints 14–18 não foram homologadas.
+A Home responsiva reúne Header, Hero com vídeo e poster, Nossa Inspiração, Favoritos da Casa, Nosso Espaço e Footer. Os carrosséis, Golden Lift, Golden Line, Golden Flow, Signature Steam e Gran Finale compõem a experiência com alternativas a movimento reduzido. A versão acadêmica anterior está marcada pela tag `v1.0.0-academic`; a V2 funcional foi homologada pelo PO e congelada na tag `v2.0.0-academic-final`, commit `b456a3477448d12d11a59b245aaa953ab10e9b85`.
 
 O Cardápio Digital apresenta 40 produtos em nove categorias, PDF local e navegação por categorias. O catálogo em `js/catalog.js` centraliza preços em centavos, nomes e opções. G2P Personalize aplica as regras por produto: ingredientes essenciais e removíveis, adicionais compatíveis, variantes, preferências, observações e quantidade. O footer cocoa é a decisão aprovada para o site; sua divergência com a tela atual do Figma permanece para sincronização.
 
@@ -24,4 +24,18 @@ Na auditoria HTTP em Chrome headless foram comprovados 28/28 testes do motor, 11
 
 ## Limitações e pendências
 
-A navegação por teclado, foco visível, diálogos e movimento reduzido foram implementados e verificados em cenários selecionados, sem declaração de conformidade WCAG. Persistem testes com leitores de tela, toque e dispositivos físicos, regressão completa, comparação visual detalhada e homologação do PO. O [inventário](INVENTARIO.csv) e os [créditos](IMAGE-CREDITS.md) registram direitos de mídia incompletos; Signature Steam, Golden Fresh e outros recursos impedem publicação pública até esclarecimento. Não foram informados nomes, funções ou identificadores dos integrantes, portanto não são atribuídas contribuições aqui.
+A navegação por teclado, foco visível, diálogos e movimento reduzido foram implementados e verificados em cenários selecionados, sem declaração de conformidade WCAG. Persistem testes complementares com leitores de tela e dispositivos físicos, sincronização futura do Figma e verificações de estados não cobertos. O [inventário](INVENTARIO.csv) e os [créditos](IMAGE-CREDITS.md) registram direitos de mídia incompletos; Signature Steam, Golden Fresh e outros recursos impedem publicação pública até esclarecimento.
+
+## Equipe e contribuições
+
+- **Guilherme Dourado Nascimento** — Product Owner, UX/UI Design, Design System e Desenvolvimento.
+- **Pedro Viana Santos** — Desenvolvimento, UX/UI Design, Design System e Quality Assurance (QA).
+- **Guilherme Rebouças** — Design Templates (Figma), UI Design e Desenvolvimento do Cardápio.
+
+Conforme declaração do PO, os logos e selos foram criados pelo grupo no Figma. Os direitos de terceiros ainda exigem comprovação independente para publicação pública.
+
+## Homologação e versão funcional
+
+O PO homologou a Sprint 14 com ressalvas para entrega acadêmica (7/7 critérios manuais), a Sprint 15 sem ressalvas para o escopo web acadêmico (8/8), a Sprint 15.3 após aprovação visual e validação presencial e as Sprints 16 e 17 sem ressalvas para entrega acadêmica privada. A Sprint 15.2 conserva as ressalvas originalmente registradas; a Sprint 18 é a próxima etapa e ainda não está homologada. Consulte o [roadmap](ROADMAP.md) para os critérios. A navegação rápida por links foi aceita e pode ser refinada opcionalmente no futuro.
+
+O clone limpo validado da tag V2 passou 28/28 testes do motor, 11/11 de Personalize e 23/23 da sacola; foram avaliadas oito larguras e 63 recursos por HTTP em cenários selecionados. A árvore da tag tem 144 arquivos, e o commit funcional teve 81 alterações. Esses resultados não certificam produção comercial ou acessibilidade integral.

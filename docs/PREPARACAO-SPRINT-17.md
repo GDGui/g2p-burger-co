@@ -1,6 +1,10 @@
 ﻿# Preparação local — Sprint 17
 
-Esta proposta não autoriza commit, push, publicação ou alteração de visibilidade. Sprints 14–16 permanecem sem homologação.
+## Estado atual — 08/12/2026
+
+A entrega privada foi versionada em `v2.0.0-academic-final` e a Sprint 17 foi homologada sem ressalvas para a entrega acadêmica privada. A preparação e as propostas abaixo são registros históricos, não instruções atuais de commit ou tag. Publicação pública continua sem autorização e condicionada à comprovação de direitos e validações aplicáveis.
+
+No momento da proposta, ela não autorizava commit, push, publicação ou alteração de visibilidade; as Sprints 14–16 ainda não estavam homologadas.
 
 ## Estado observado
 

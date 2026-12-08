@@ -1,6 +1,10 @@
 ﻿# Checklist de homologação do PO
 
-A execução é manual e não implica homologação automática. Registrar resultado, navegador/dispositivo, largura e evidência de cada falha; Sprints 14–18 continuam abertas até decisão expressa.
+## Resultado oficial do PO — 08/12/2026
+
+A Sprint 14 foi homologada com ressalvas para entrega acadêmica após 7/7 critérios manuais: Classique, retirada de alface e inclusão de bacon, quantidade dois, inclusão, edição com retirada de bacon, persistência após recarga e navegação Home/Cardápio e finalização demonstrativa. A Sprint 15 foi homologada sem ressalvas no escopo web acadêmico após 8/8 critérios: Header/navegação, Hero/Nossa Inspiração, Favoritos, Nosso Espaço, Footer, Cardápio, Cervejas e Milkshakes e Mobile. A Sprint 15.3 foi homologada presencialmente; a 15.2 mantém as ressalvas originais. Sprints 16 e 17 foram homologadas sem ressalvas para entrega acadêmica privada; Sprint 18 ainda não foi homologada.
+
+O checklist complementar abaixo é preservado para trabalhos futuros: seus itens não representam os 7 ou 8 critérios validados nem foram marcados sem evidência específica. Registrar resultado, navegador/dispositivo, largura e evidência de cada falha.
 
 ## Fidelidade visual e Header
 
@@ -27,6 +31,6 @@ A execução é manual e não implica homologação automática. Registrar resul
 ## Direitos, autoria e publicação
 
 - [ ] Revisar cada pendência da [matriz de direitos](MATRIZ-DIREITOS-17.md), incluindo Signature Steam, Golden Fresh, marcas, fotos, posters e PDFs derivados.
-- [ ] Fornecer e confirmar autores, licenças e contribuições dos integrantes antes de divulgá-las.
+- [ ] Confirmar licenças e direitos de terceiros antes de eventual divulgação pública; os integrantes e suas contribuições foram informados pelo PO e constam na entrega final.
 - [ ] Revisar a [proposta de versionamento](PREPARACAO-SPRINT-17.md), seleção de arquivos e backup; autorizar separadamente operações futuras.
 - [ ] Validar caminhos e mídia no subdiretório da hospedagem final. Decidir sobre direitos, homologação e publicação separadamente; nenhuma dessas decisões está presumida.

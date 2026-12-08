@@ -4,7 +4,7 @@
 
 No Header, o botão abre a Order Bag mesmo vazia. Desktop: ícone, PEDIR AGORA e contador à direita em largura fixa; abaixo de 1088 px: botão compacto imediatamente antes do menu, com área de 44 × 44 px. O contador mostra unidades e fica oculto quando zero; nome acessível e anúncio informam a quantidade.
 
-Inter Semibold, raio 8 px, fundo #E0A96D e conteúdo #2B1D14; badge cocoa com texto dourado. No hover, cores invertidas. Transição de 250 ms, Golden Touch de 150 ms com escala 0,96 e pulse de 300 ms ao aumentar a quantidade. Foco visível e movimento reduzido; nenhuma animação contínua. Implementado, aguardando homologação do PO.
+Inter Semibold, raio 8 px, fundo #E0A96D e conteúdo #2B1D14; badge cocoa com texto dourado. No hover, cores invertidas. Transição de 250 ms, Golden Touch de 150 ms com escala 0,96 e pulse de 300 ms ao aumentar a quantidade. Foco visível e movimento reduzido; nenhuma animação contínua. Homologado na web pelo PO em 08/12/2026, mantendo as ressalvas originais de sincronização do Figma e verificações físicas.
 
 ## Golden Lift — Sprint 11 em validação
 

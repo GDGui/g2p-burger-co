@@ -1,5 +1,17 @@
 # Roteiro do projeto
 
+## Estado oficial após homologação — 08/12/2026
+
+A versão web `v2.0.0-academic-final` (commit `b456a3477448d12d11a59b245aaa953ab10e9b85`) foi homologada e congelada para entrega acadêmica privada. As entradas seguintes preservam o estado histórico de cada etapa.
+
+- Sprints 01–08.2: encerramento acadêmico da V1. Sprints 09, 10, 11, 12 e 13: homologadas com ressalvas.
+- Sprint 14: homologada com ressalvas para entrega acadêmica; 7/7 critérios manuais validados: abertura do Classique, retirada de alface e inclusão de bacon, quantidade dois, inclusão na sacola, edição com retirada de bacon, persistência após recarga e navegação Home/Cardápio, e finalização demonstrativa.
+- Sprint 15: homologada sem ressalvas para o escopo web acadêmico; 8/8 critérios manuais validados: Header e navegação, Hero e Nossa Inspiração, Favoritos, Nosso Espaço, Footer, Cardápio Digital, Cervejas e Milkshakes e Mobile.
+- Sprint 15.2: preservada a homologação web original com ressalvas. Sprint 15.3: homologada após aprovação visual e validação presencial.
+- Sprints 16 e 17: homologadas sem ressalvas para entrega acadêmica privada. Sprint 18: próxima etapa, ainda não homologada.
+
+A navegação por links foi considerada rápida pelo PO e aceita; eventual refinamento é melhoria futura opcional. Permanecem sincronização futura do Figma, verificações complementares em dispositivos físicos e leitores de tela, condições de terceiros sem comprovação independente e ausência de autorização de publicação pública. A homologação acadêmica não certifica produção comercial nem acessibilidade integral.
+
 ## Entrega V2 acadêmica privada — preparação final
 
 O PO confirmou em 08/12/2026 identidade, selos, vídeos, fotografias e PDFs para a entrega privada e declarou os logos e selos criações do grupo no Figma. O registro não é comprovação independente de licença de terceiros nem autorização de publicação pública. A cópia isolada de 144 arquivos passou as 62 verificações e testes de HTTP e responsividade em cenários selecionados. A Sprint 15.2 permanece homologada na web com ressalvas; a 15.3 e demais sprints ainda não homologadas permanecem nesse estado. Sincronização do Figma e validação em dispositivos físicos continuam pendentes.
@@ -8,7 +20,7 @@ O PO confirmou em 08/12/2026 identidade, selos, vídeos, fotografias e PDFs para
 
 Regressão por HTTP em Chrome: 62 verificações das suítes passaram; Home e Cardápio em oito larguras, personalização, sacola, persistência entre abas, vídeos e carrosséis em cenários selecionados, links locais e subdiretório simulado verificados. Ajustados scripts de auditoria que poderiam interagir antes da inicialização do Smart Order Button. O envio privado permanece condicionado à seleção revisada, backup verificado e autorização de commit e push. Direitos e publicação pública, verificações em dispositivos reais e sincronização futura do Figma continuam pendentes; nenhuma sprint foi homologada nesta etapa.
 
-## Sprint 15.3 — implementada, aguardando homologação
+## Sprint 15.3 — registro anterior à homologação
 
 Espaçamento editorial de Cervejas e Milkshakes ajustado localmente. Chrome por HTTP: em 320 e 390 px, título/subtítulo de 40 para 32 px e subtítulo/caixa do produto de 16 para 24 px; em 768, 1440 e 1920 px, de 40 para 48 px e de 16 para 32 px, respectivamente. Cervejas segue o mesmo espaço até a caixa do primeiro item. No desktop, o alinhamento superior da imagem contida elimina o vazio acima da foto sem alterar a moldura ou o enquadramento. Sem overflow medido; capturas preservadas no backup de auditoria, fora do pacote. A validação presencial e homologação da Sprint 15.3 estão pendentes.
 
