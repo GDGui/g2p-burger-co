@@ -8,6 +8,8 @@ G2P Burger & Co. é uma hamburgueria fictícia criada para um projeto acadêmico
 
 A identidade combina superfícies cocoa e charcoal, dourado brass e off-white; Playfair Display compõe títulos editoriais e Inter, textos e controles. Fotografias, componentes com raio de 8 px, Golden Flow e movimentos pontuais sustentam a apresentação premium. O [Design System](DESIGN-SYSTEM.md) e o [handoff](FIGMA-HANDOFF.md) registram decisões e limitações. O [Figma oficial](https://www.figma.com/design/SQloJFtpzJqTohIiZYxkb0/) é a referência visual; suas telas foram adaptadas para HTML semântico, CSS responsivo e módulos JavaScript puros. Não há framework nem backend.
 
+Na Sprint 17.2, foram instalados o favicon institucional derivado da marca circular V2, a correção responsiva de Golden Reflection e a padronização visual da G2P Order Bag com o Personalize. O Header usa o rótulo CARDÁPIO. As seis capturas oficiais ficam em [`docs/screenshots/`](screenshots/). Esses refinamentos são posteriores à versão congelada na tag `v2.0.0-academic-final`.
+
 ## Experiência implementada
 
 A Home responsiva reúne Header, Hero com vídeo e poster, Nossa Inspiração, Favoritos da Casa, Nosso Espaço e Footer. Os carrosséis, Golden Lift, Golden Line, Golden Flow, Signature Steam e Gran Finale compõem a experiência com alternativas a movimento reduzido. A versão acadêmica anterior está marcada pela tag `v1.0.0-academic`; a V2 funcional foi homologada pelo PO e congelada na tag `v2.0.0-academic-final`, commit `b456a3477448d12d11a59b245aaa953ab10e9b85`.
@@ -20,7 +22,7 @@ G2P Order Bag agrupa configurações iguais, mantém as diferentes em linhas sep
 
 Sirva a raiz por HTTP, por exemplo com Live Server. No Windows, também é possível executar `powershell -NoProfile -ExecutionPolicy Bypass -File tests/http-server.ps1` e abrir `http://127.0.0.1:18765/`; `/demo/` simula um subdiretório. O servidor de teste não substitui hospedagem de produção. Abra as três páginas em `tests/`: `personalization.html`, `personalize-ui.html` e `order-bag.html`.
 
-Na auditoria HTTP em Chrome headless foram comprovados 28/28 testes do motor, 11/11 de Personalize e 23/23 da sacola, além de verificações selecionadas de edição, simulação, persistência e duas abas. Oito larguras efetivas foram medidas para Home, Cardápio e estados selecionados dos painéis; o teste não equivale a auditoria de todos os estados. Os quatro vídeos foram exercitados para reprodução, pausa e retomada; houve teste de toque simulado e de movimento reduzido em casos selecionados. Evidências e limites estão em [PERSONALIZACAO.md](PERSONALIZACAO.md).
+Na auditoria HTTP em Chrome headless foram comprovados 28/28 testes do motor, 11/11 de Personalize e 23/23 da sacola, além de verificações selecionadas de edição, simulação, persistência e duas abas. Oito larguras — 320, 360, 390, 430, 768, 1024, 1440 e 1920 px — foram medidas em estados selecionados de Home, Cardápio e sacola. Foram verificadas 92 relações de links, 41 na Home e 51 no Cardápio. Os vídeos foram exercitados para reprodução, pausa e retomada; houve teste de toque simulado, foco, teclado e movimento reduzido em casos selecionados. Evidências e limites estão em [PERSONALIZACAO.md](PERSONALIZACAO.md).
 
 ## Limitações e pendências
 
@@ -39,3 +41,5 @@ Conforme declaração do PO, os logos e selos foram criados pelo grupo no Figma.
 O PO homologou a Sprint 14 com ressalvas para entrega acadêmica (7/7 critérios manuais), a Sprint 15 sem ressalvas para o escopo web acadêmico (8/8), a Sprint 15.3 após aprovação visual e validação presencial e as Sprints 16 e 17 sem ressalvas para entrega acadêmica privada. A Sprint 15.2 conserva as ressalvas originalmente registradas; a Sprint 18 é a próxima etapa e ainda não está homologada. Consulte o [roadmap](ROADMAP.md) para os critérios. A navegação rápida por links foi aceita e pode ser refinada opcionalmente no futuro.
 
 O clone limpo validado da tag V2 passou 28/28 testes do motor, 11/11 de Personalize e 23/23 da sacola; foram avaliadas oito larguras e 63 recursos por HTTP em cenários selecionados. A árvore da tag tem 144 arquivos, e o commit funcional teve 81 alterações. Esses resultados não certificam produção comercial ou acessibilidade integral.
+
+Em 13/12/2026, o PO homologou o encerramento da Sprint 17.2 no escopo acadêmico, com as limitações documentadas. A homologação não autoriza commit, push, merge, deploy ou alteração de visibilidade.

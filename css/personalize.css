@@ -122,6 +122,13 @@
 .order-bag-item.is-removing { animation: bag-remove 250ms ease-out forwards; }
 @keyframes bag-remove { to { opacity: 0; transform: translateY(-4px); } }
 @media (prefers-reduced-motion: reduce) { .order-bag-item.is-removing { animation: none; } }
-.order-bag header { display: block; padding-top: max(12px, env(safe-area-inset-top)); }
-.order-bag-header-actions { display: flex; justify-content: space-between; }
-.order-bag-heading h2 { font: 600 28px var(--font-inter); }
+.order-bag header { display: grid; grid-template-columns: 44px minmax(0, 1fr) 44px; align-items: center; gap: 8px; padding: max(16px, env(safe-area-inset-top)) max(16px, env(safe-area-inset-right)) 16px max(16px, env(safe-area-inset-left)); text-align: center; }
+.order-bag-header-actions { display: contents; }
+.order-bag-header-actions button:first-child { grid-column: 1; grid-row: 1; }
+.order-bag-header-actions button:last-child { grid-column: 3; grid-row: 1; }
+.order-bag-heading { grid-column: 2; grid-row: 1; min-width: 0; }
+.order-bag-heading h2 { font: 600 24px var(--font-playfair-display); }
+.order-bag-heading p { margin-top: 4px; font-size: 13px; }
+.order-bag footer { background: var(--color-cocoa); color: var(--color-off-white); border-top: 0; }
+.order-bag footer strong { color: var(--color-gold-brass); font-size: 20px; }
+.order-bag [data-finish] { border-color: var(--color-gold-brass); background: var(--color-gold-brass); color: var(--color-cocoa); }

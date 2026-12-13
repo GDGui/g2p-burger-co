@@ -1,11 +1,25 @@
 # Histórico de versões
 
+## Sprint 17.2 — acabamento homologado no escopo acadêmico — 13/12/2026
+
+- Product Owner homologou os refinamentos da Sprint 17.2 no escopo acadêmico e autorizou a instalação do README definitivo e das seis capturas oficiais.
+- Adicionado favicon derivado da marca circular V2, com recursos para navegadores e Apple Touch; corrigida a camada responsiva de Golden Reflection e padronizados cabeçalho e rodapé da Order Bag com Personalize.
+- Suítes: 28/28, 11/11 e 23/23; cenário Double Smash: duas configurações, contador 2 e R$ 93,90; 92 links verificados, oito larguras testadas em estados selecionados e coleta persistente sem erros classificados de console ou rede.
+- A tag `v2.0.0-academic-final` e as versões acadêmicas anteriores foram preservadas. Commit, push, merge, deploy e mudanças de visibilidade continuam condicionados a autorização posterior.
+
 ## Homologação oficial da V2 — 08/12/2026
 
 - O PO homologou a versão funcional `v2.0.0-academic-final`, commit `b456a3477448d12d11a59b245aaa953ab10e9b85`. Sprints 01–08.2 encerradas academicamente na V1; 09–13 homologadas com ressalvas; 14 homologada com ressalvas para entrega acadêmica; 15 sem ressalvas no escopo web acadêmico; 15.2 mantém as ressalvas originais; 15.3 homologada após validação presencial; 16 e 17 sem ressalvas para entrega privada acadêmica. Sprint 18 é a próxima e não está homologada.
 - PO registrou 7/7 critérios manuais de Personalize e sacola e 8/8 critérios da Sprint 15, detalhados no ROADMAP. Navegação rápida por links foi aceita, com possível melhoria futura opcional.
 - Clone limpo da versão funcional validado: 28/28 motor, 11/11 Personalize, 23/23 sacola; oito larguras e 63 recursos HTTP em verificações selecionadas. A árvore da tag contém 144 arquivos; o commit funcional registra 81 alterações. As entradas seguintes são históricas.
 - Créditos oficiais: Guilherme Dourado Nascimento, Pedro Viana Santos e Guilherme Rebouças, com contribuições registradas no README e na entrega final. Declaração do PO atribui ao grupo os logos e selos criados no Figma.
+
+## Sprint 17.2 — documentos legais homologados parcialmente — 13/12/2026
+
+- O Product Owner homologou sem ressalvas, no escopo acadêmico, a terceira proposta da Política de Privacidade e dos Termos de Uso e autorizou a substituição local dos PDFs oficiais. Os arquivos preservam a marca circular V2, Playfair Display, Inter, composição A4 de uma página, texto selecionável, paleta, divisores e rodapé.
+- O conteúdo legal passou a refletir o uso efetivo de `localStorage`, a persistência da sacola, produtos, quantidades, adicionais, personalizações e observações, além da ausência de backend próprio, pagamentos e pedidos reais, hospedagem pelo GitHub Pages e serviços externos sujeitos a suas próprias políticas.
+- O `cardapio-g2p.pdf` foi preservado sem alterações. O PO confirmou a correspondência do link Pexels 5488025 com o vídeo institucional utilizado em Nossa Proposta; a confirmação da correspondência não constitui comprovação independente de permissão para publicação pública.
+- Nenhum arquivo foi excluído. As 15 capturas locais de auditoria, backups, testes e demais evidências foram preservados. A atualização dos PDFs não declara a Sprint 17.2 integralmente homologada nem resolve as pendências de direitos de publicação pública.
 
 ## Preparação da entrega V2 acadêmica privada — 08/12/2026
 

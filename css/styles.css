@@ -532,9 +532,20 @@ svg {
 }
 
 .inspiration-editorial .inspiration-signature {
+  position: relative;
   font-weight: var(--font-weight-semibold);
   text-align: center;
-  text-shadow: 1px 18px 2.8px rgb(0 0 0 / 75%);
+}
+
+.inspiration-signature-reflection {
+  position: absolute;
+  inset-block-start: 100%;
+  inset-inline: 0;
+  pointer-events: none;
+  opacity: .35;
+  filter: blur(2.8px);
+  transform: scaleY(-.45) translateY(-100%);
+  transform-origin: top;
 }
 
 .inspiration-care {
@@ -712,7 +723,6 @@ svg {
     margin-block-start: 47px;
     font-size: 1.5rem;
     line-height: normal;
-    text-shadow: 2px 28px 4.8px rgb(0 0 0 / 75%);
   }
 
   .inspiration-care {

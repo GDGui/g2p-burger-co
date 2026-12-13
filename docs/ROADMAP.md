@@ -1,5 +1,9 @@
 # Roteiro do projeto
 
+## Sprint 17.2 — acabamento e encerramento acadêmico — 13/12/2026
+
+O Product Owner homologou os refinamentos visuais e funcionais no escopo acadêmico e autorizou a instalação do README definitivo e das seis capturas oficiais. Foram instalados o favicon derivado da marca circular V2, a correção responsiva de Golden Reflection, a padronização visual da G2P Order Bag e o rótulo CARDÁPIO no Header. As suítes registraram 28/28, 11/11 e 23/23; o cenário de duas configurações de Double Smash registrou R$ 93,90; 92 verificações de links e oito larguras responsivas foram verificadas em estados selecionados. A versão funcional congelada na tag `v2.0.0-academic-final` permanece preservada; os refinamentos da Sprint 17.2 são posteriores e locais. Commit, push, merge, deploy e publicação permanecem pendentes de autorização específica.
+
 ## Estado oficial após homologação — 08/12/2026
 
 A versão web `v2.0.0-academic-final` (commit `b456a3477448d12d11a59b245aaa953ab10e9b85`) foi homologada e congelada para entrega acadêmica privada. As entradas seguintes preservam o estado histórico de cada etapa.
@@ -11,6 +15,12 @@ A versão web `v2.0.0-academic-final` (commit `b456a3477448d12d11a59b245aaa953ab
 - Sprints 16 e 17: homologadas sem ressalvas para entrega acadêmica privada. Sprint 18: próxima etapa, ainda não homologada.
 
 A navegação por links foi considerada rápida pelo PO e aceita; eventual refinamento é melhoria futura opcional. Permanecem sincronização futura do Figma, verificações complementares em dispositivos físicos e leitores de tela, condições de terceiros sem comprovação independente e ausência de autorização de publicação pública. A homologação acadêmica não certifica produção comercial nem acessibilidade integral.
+
+## Sprint 17.2 — documentos legais — homologação parcial — 13/12/2026
+
+O Product Owner homologou sem ressalvas, no escopo acadêmico, a terceira proposta da Política de Privacidade e dos Termos de Uso e autorizou sua substituição local nos caminhos oficiais. Os documentos preservam a marca circular V2, Playfair Display, Inter, composição A4 de uma página, texto selecionável, fundo off-white, divisores dourados e rodapé. O conteúdo atualizado registra o uso efetivo de `localStorage`, persistência da sacola, produtos, quantidades, adicionais, personalizações e observações, além da ausência de backend próprio, pagamentos e pedidos reais, hospedagem pelo GitHub Pages e dependência de políticas de serviços externos.
+
+O `cardapio-g2p.pdf` não foi alterado. O PO confirmou a correspondência do link institucional Pexels 5488025 com o vídeo utilizado em Nossa Proposta; essa confirmação de origem/correspondência não comprova, por si só, permissões de publicação pública. Não houve exclusão de arquivos. As 15 capturas locais de auditoria foram preservadas. Esta entrada registra a homologação dos dois documentos legais, não a homologação integral da Sprint 17.2; direitos de publicação pública, testes físicos e demais pendências permanecem condicionados às evidências e decisões correspondentes.
 
 ## Entrega V2 acadêmica privada — preparação final
 
