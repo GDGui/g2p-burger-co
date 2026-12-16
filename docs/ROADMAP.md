@@ -4,6 +4,10 @@
 
 A referência homologada da implementação web é `v2.0.1-academic` (commit `7283beb2eca9bb134e137f63ea4761130df1891b`), enviada à branch `develop` em 13/12/2026. A Sprint 17.3 está em revisão editorial; não implica nova homologação, integração à main ou autorização de divulgação pública.
 
+Em 16/12/2026, o PO Guilherme Dourado Nascimento consolidou a declaração de autoria e autorização pública do grupo para logos, selos Signature, ícones institucionais, materiais gerados por IA e os três PDFs, preservadas as condições dos ativos incorporados. O inventário registra 72 recursos presentes, cinco documentos OFL e um registro histórico ausente. Permanecem pendentes somente associações e correspondências de fotografias e vídeos externos listadas em `docs/IMAGE-CREDITS.md` e `docs/MATRIZ-DIREITOS-17.md`; nenhuma alteração funcional ou de ativo foi realizada.
+
+O inventário contabiliza 11 pendências: dez recursos externos listados individualmente e o 11º recurso, `assets/images/restaurant/nossa-proposta-video-poster.webp`, poster efetivamente usado pelo vídeo de Nossa Proposta, cuja origem não foi comprovada. O PO confirmou a correspondência declaratória de `nossa-proposta.mp4` com o Pexels 5488025, sem substituir a comprovação técnica independente ou resolver as condições de publicação.
+
 ## Sprint 17.2 — acabamento e encerramento acadêmico — 13/12/2026
 
 O Product Owner homologou os refinamentos visuais e funcionais no escopo acadêmico e autorizou a instalação do README definitivo e das seis capturas oficiais. Foram instalados o favicon derivado da marca circular V2, a correção responsiva de Golden Reflection, a padronização visual da G2P Order Bag e o rótulo CARDÁPIO no Header. As suítes registraram 28/28, 11/11 e 23/23; o cenário de duas configurações de Double Smash registrou R$ 93,90; 92 verificações de links e oito larguras responsivas foram verificadas em estados selecionados. A versão funcional congelada na tag `v2.0.0-academic-final` permanece preservada; os refinamentos da Sprint 17.2 foram versionados na tag `v2.0.1-academic` e enviados à develop. Integração à main e novas operações de publicação dependem de autorização específica.

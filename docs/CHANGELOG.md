@@ -1,5 +1,12 @@
 # Histórico de versões
 
+## Sprint 17.3 — consolidação de autoria e autorização pública — 16/12/2026
+
+- Registrada a declaração do PO Guilherme Dourado Nascimento sobre autoria do grupo, concordância dos três integrantes com divulgação pública, materiais gerados por IA para a G2P, fontes externas Pexels/Unsplash e produção dos três PDFs.
+- Reclassificados os 78 registros do inventário: 72 recursos presentes, cinco documentos de licença OFL e um registro histórico ausente. A declaração não foi tratada como prova jurídica independente nem como exclusividade autoral de materiais gerados por IA.
+- Concentradas as ressalvas remanescentes nas associações e correspondências de fotografias e vídeos externos. Nenhum código funcional, ativo homologado ou Figma foi alterado; não houve commit, push ou publicação.
+- Reconciliada a contagem de pendências: dez recursos externos e o 11º recurso `assets/images/restaurant/nossa-proposta-video-poster.webp`, usado pelo vídeo e ainda sem origem comprovada. Registrada a confirmação declaratória do PO sobre a correspondência do vídeo com o Pexels 5488025, sem tratá-la como comprovação técnica independente.
+
 ## Sprint 17.3 — revisão editorial em andamento — 16/12/2026
 
 Preparação documental externa, sem alteração funcional ou homologação definitiva.

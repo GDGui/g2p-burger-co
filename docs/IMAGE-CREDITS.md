@@ -2,11 +2,32 @@
 
 ## Estado vigente — 16/12/2026
 
-O repositório está público, embora a autorização registrada em 08/12/2026 seja acadêmica privada. A disponibilidade pública não comprova direitos. Consultar a matriz individual e reconciliar as pendências antes de ampliar a divulgação.
+Em 16/12/2026, o Product Owner Guilherme Dourado Nascimento declarou que os logos, selos Signature e ícones institucionais são criações originais do grupo no Figma; que os três integrantes concordam com a divulgação no GitHub e em portfólios profissionais; que o vídeo Signature Steam foi gerado por IA especificamente para a G2P; que as imagens geradas por IA e o mapa fictício foram produzidos para o projeto; que fotografias e vídeos externos foram obtidos do Pexels e Unsplash; e que os três PDFs foram produzidos durante o desenvolvimento.
+
+Essa declaração registra autorização do grupo e contexto de autoria, mas não constitui prova jurídica independente, não atribui exclusividade autoral a materiais gerados por IA e não elimina as condições dos ativos de terceiros incorporados. O inventário reclassificado contém 72 recursos presentes, cinco documentos OFL e um registro histórico ausente. A divulgação pública permanece condicionada à resolução das associações externas abaixo.
+
+### Pendências externas remanescentes
+
+- `assets/images/burgers/bacon-classic.webp` — Pexels 12325278; autor e correspondência não confirmados, página indisponível. Ação: recuperar a fonte ou substituir somente com autorização posterior.
+- `assets/images/burgers/mushroom-melt.webp` — Pexels 17398044; tratamento com IA e fonte original sem correspondência comprovada. Ação: comprovar a origem e as condições aplicáveis.
+- `assets/images/burgers/rustic-brie.webp` — Pexels 34407508; Ramon Rangel associado, página indisponível. Ação: preservar a ressalva e confirmar a correspondência/licença.
+- `assets/images/desserts/dulce-pancakes.webp` — Pexels 15128148; ABNER LOBO e licença da plataforma identificados, mas associação com o arquivo local ainda não comprovada. Ação: manter evidência da página e confirmar a correspondência.
+- `assets/images/desserts/golden-signature.webp` — Pexels 11867534; Gonzalo Acuña e licença da plataforma identificados, mas associação com o arquivo local ainda não comprovada. Ação: manter evidência da página e confirmar a correspondência.
+- `assets/images/drinks/golden-fresh.webp` — Pexels 7014080; fonte e autor não validados. Ação: recuperar e verificar a fonte e a adequação do uso sem álcool.
+- `assets/images/drinks/golden-shake.webp` — Unsplash HKNvtYSZa7E; Kimia Kazemi associada, página indisponível. Ação: confirmar a correspondência e as condições da licença.
+- `assets/images/restaurant/hero-poster.webp` — vídeo Pexels 31741794; correspondência e condições de uso pendentes. Ação: validar a fonte antes da divulgação.
+- `assets/images/restaurant/nossa-proposta-poster.webp` — Pexels 5488051; Bonus Studio associado, página indisponível. Ação: confirmar a correspondência/licença.
+- `assets/videos/nossa-proposta.mp4` — Pexels 5488025; Bonus Studio associado, mas a autorização pública do arquivo local não foi comprovada. Ação: preservar a ressalva e confirmar as condições.
+
+O 11º recurso pendente é `assets/images/restaurant/nossa-proposta-video-poster.webp`. Ele é o poster efetivamente referenciado por `cardapio.html` e pelo atributo `poster` de `assets/videos/nossa-proposta.mp4`; a evidência existente não comprova sua extração a partir do vídeo nem sua origem independente. O arquivo `nossa-proposta-poster.webp` é distinto e não é o poster usado pelo vídeo.
+
+O PO confirmou anteriormente a correspondência de `assets/videos/nossa-proposta.mp4` com o [vídeo Pexels 5488025](https://www.pexels.com/video/three-freshly-cooked-hamburgers-5488025/). Essa confirmação é uma declaração de origem/correspondência do PO, não uma comprovação técnica independente nem autorização jurídica adicional. A ressalva de publicação permanece.
+
+As páginas Pexels de [15128148](https://www.pexels.com/photo/plate-with-a-stack-of-pancakes-15128148/) e [11867534](https://www.pexels.com/photo/delicious-brownies-and-chocolate-ice-cream-on-stick-beside-cream-on-white-plate-11867534/) identificam os autores e indicam licença gratuita da plataforma; isso não substitui a confirmação da correspondência com os arquivos locais. As demais fontes inacessíveis ou não corroboradas permanecem pendentes.
 
 ## Confirmação do PO para entrega privada — 08/12/2026
 
-O PO confirmou identidade, selos, vídeos institucionais, fotografias e PDFs para a entrega acadêmica privada e informou que os logos e selos foram criados pelo grupo no Figma. Esta declaração não substitui a comprovação independente das fontes, das licenças ou dos direitos de terceiros registrados abaixo e no inventário. As pendências de publicação pública, incluindo Signature Steam e Golden Fresh, permanecem abertas; preservar as condições aplicáveis e os arquivos OFL.
+O PO confirmou identidade, selos, vídeos institucionais, fotografias e PDFs para a entrega acadêmica privada e informou que os logos e selos foram criados pelo grupo no Figma. Esta declaração não substitui a comprovação independente das fontes, das licenças ou dos direitos de terceiros registrados abaixo e no inventário. As pendências de publicação pública, incluindo Golden Fresh e os recursos externos listados acima, permanecem abertas; preservar as condições aplicáveis e os arquivos OFL. O Signature Steam foi reclassificado como material gerado por IA para o projeto, sem atribuição de exclusividade autoral.
 
 Consolidação de 01/12/2026. 34 mídias para desenvolvimento local. Esta relação não constitui autorização geral de publicação. Consulte também o inventário detalhado entregue no pacote local, com evidências e SHA-256.
 
