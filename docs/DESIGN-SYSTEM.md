@@ -1,12 +1,16 @@
 # Design System — G2P
 
+## Estado vigente — 16/12/2026
+
+Na Sprint 17.2, o Header passou a usar CARDÁPIO; Golden Reflection passou a ter camada decorativa abaixo do texto; a Order Bag recebeu título editorial centralizado, cabeçalho e rodapé cocoa e ação principal dourada. O favicon deriva da marca circular V2. A sincronização do Figma e os testes físicos continuam pendentes.
+
 ## G2P Smart Order Button — Sprint 15.2
 
 No Header, o botão abre a Order Bag mesmo vazia. Desktop: ícone, PEDIR AGORA e contador à direita em largura fixa; abaixo de 1088 px: botão compacto imediatamente antes do menu, com área de 44 × 44 px. O contador mostra unidades e fica oculto quando zero; nome acessível e anúncio informam a quantidade.
 
 Inter Semibold, raio 8 px, fundo #E0A96D e conteúdo #2B1D14; badge cocoa com texto dourado. No hover, cores invertidas. Transição de 250 ms, Golden Touch de 150 ms com escala 0,96 e pulse de 300 ms ao aumentar a quantidade. Foco visível e movimento reduzido; nenhuma animação contínua. Homologado na web pelo PO em 08/12/2026, mantendo as ressalvas originais de sincronização do Figma e verificações físicas.
 
-## Golden Lift — Sprint 11 em validação
+## Golden Lift — especificação da Sprint 11 (registro histórico)
 
 Fotografias de ingredientes e Favoritos: hover em dispositivo compatível com escala 1,05 e deslocamento vertical de -6 px em 350 ms ease-out; toque com escala 1,03 e -3 px em 250 ms. As imagens permanecem recortadas em molduras de raio 8 px. Movimento reduzido desativa o efeito. A sincronização da inscrição `Non Dvcor, Dvco` e do botão COMO CHEGAR no Figma permanece pendente.
 

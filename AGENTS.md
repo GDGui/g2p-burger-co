@@ -1,5 +1,9 @@
 # G2P Burger & Co. — Diretrizes de desenvolvimento
 
+## Estado vigente — 16/12/2026
+
+O Figma permanece a referência de design; a V2.0.1 homologada é a referência da implementação para a futura sincronização. Divergências devem ser registradas antes de qualquer alteração.
+
 ## Referência e escopo
 O protótipo v1.0 foi homologado em 01/12/2026. O Figma é a referência visual oficial: [Desktop](https://www.figma.com/design/SQloJFtpzJqTohIiZYxkb0/?node-id=1-1511), [Mobile 390 px](https://www.figma.com/design/SQloJFtpzJqTohIiZYxkb0/?node-id=2618-49) e Design System (página 2081:47). A base histórica não é referência de implementação.
 Antes de trabalhar, leia README.md e docs/BRIEFING.md, docs/DESIGN-SYSTEM.md, docs/ROADMAP.md, docs/IMAGE-CREDITS.md e docs/CHANGELOG.md, quando disponíveis. Se houver divergência, falta de mídia ou acesso ao Figma, informe e aguarde esclarecimento; não invente conteúdo ou substitua imagens.

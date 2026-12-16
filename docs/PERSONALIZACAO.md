@@ -1,6 +1,10 @@
 # Motor de personalização — Sprint 14.1
 
-## Estado oficial — 08/12/2026
+## Estado vigente — 16/12/2026
+
+Na regressão da Sprint 17.2 foram registrados 28/28 testes do motor, 11/11 de Personalize UI e 23/23 de Order Bag. Duas configurações de Double Smash permaneceram após recarga, com contador 2 e total R$ 93,90. São evidências de cenários selecionados.
+
+## Registro de homologação — 08/12/2026
 
 O PO homologou a Sprint 14 com ressalvas para entrega acadêmica após 7/7 critérios manuais: Classique, retirada de alface e inclusão de bacon, quantidade dois, inclusão na sacola, edição com retirada de bacon, persistência após recarga e navegação entre páginas, e finalização demonstrativa. Sprint 15 foi homologada sem ressalvas no escopo web acadêmico após 8/8 critérios; Sprint 15.2 mantém suas ressalvas originais e 15.3 foi homologada presencialmente. Os relatos abaixo preservam resultados e pendências como observados em suas datas, não o estado atual de homologação.
 
@@ -66,4 +70,4 @@ Em Chrome headless via HTTP, Hero, Nossa Inspiração, Nossa Proposta e Signatur
 
 Com 40 linhas, observações longas e quantidade 123 por linha, a sacola não apresentou overflow horizontal em 320, 390 e 1440 px, rolou independentemente e manteve o footer visível. Contraste nominal medido no Personalize: título dourado/cocoa 7,81:1, texto cocoa/off-white 15,11:1, ação principal 7,81:1 e restauração 6,49:1; não substitui auditoria de todos os estados ou fundos. O footer cocoa permanece por aprovação do PO; sincronização com o Figma claro é pendência documental, sem alteração do Figma.
 
-Inventário atualizado: 63 recursos atuais, sendo seis fontes com licença OFL local, 32 com documentação incompleta ou condições pendentes e 25 com origem ou direitos não comprovados. Consulte `IMAGE-CREDITS.md` e `INVENTARIO.csv` para limitações e bloqueadores. Continuam pendentes a regressão integral de links e carrosséis, acessibilidade com leitores de tela, toque e dispositivos físicos, estados não cobertos e auditoria visual detalhada. Não há homologação das Sprints 14, 15 ou 16.
+Inventário atualizado: 63 recursos atuais, sendo seis fontes com licença OFL local, 32 com documentação incompleta ou condições pendentes e 25 com origem ou direitos não comprovados. Consulte `IMAGE-CREDITS.md` e `INVENTARIO.csv` para limitações e bloqueadores. Continuam pendentes a regressão integral de links e carrosséis, acessibilidade com leitores de tela, toque e dispositivos físicos, estados não cobertos e auditoria visual detalhada. Na data deste registro histórico, as Sprints 14, 15 e 16 ainda não estavam homologadas; consulte o estado vigente acima e o Roadmap.

@@ -1,10 +1,14 @@
 # Roteiro do projeto
 
+## Estado vigente — 16/12/2026
+
+A referência homologada da implementação web é `v2.0.1-academic` (commit `7283beb2eca9bb134e137f63ea4761130df1891b`), enviada à branch `develop` em 13/12/2026. A Sprint 17.3 está em revisão editorial; não implica nova homologação, integração à main ou autorização de divulgação pública.
+
 ## Sprint 17.2 — acabamento e encerramento acadêmico — 13/12/2026
 
-O Product Owner homologou os refinamentos visuais e funcionais no escopo acadêmico e autorizou a instalação do README definitivo e das seis capturas oficiais. Foram instalados o favicon derivado da marca circular V2, a correção responsiva de Golden Reflection, a padronização visual da G2P Order Bag e o rótulo CARDÁPIO no Header. As suítes registraram 28/28, 11/11 e 23/23; o cenário de duas configurações de Double Smash registrou R$ 93,90; 92 verificações de links e oito larguras responsivas foram verificadas em estados selecionados. A versão funcional congelada na tag `v2.0.0-academic-final` permanece preservada; os refinamentos da Sprint 17.2 são posteriores e locais. Commit, push, merge, deploy e publicação permanecem pendentes de autorização específica.
+O Product Owner homologou os refinamentos visuais e funcionais no escopo acadêmico e autorizou a instalação do README definitivo e das seis capturas oficiais. Foram instalados o favicon derivado da marca circular V2, a correção responsiva de Golden Reflection, a padronização visual da G2P Order Bag e o rótulo CARDÁPIO no Header. As suítes registraram 28/28, 11/11 e 23/23; o cenário de duas configurações de Double Smash registrou R$ 93,90; 92 verificações de links e oito larguras responsivas foram verificadas em estados selecionados. A versão funcional congelada na tag `v2.0.0-academic-final` permanece preservada; os refinamentos da Sprint 17.2 foram versionados na tag `v2.0.1-academic` e enviados à develop. Integração à main e novas operações de publicação dependem de autorização específica.
 
-## Estado oficial após homologação — 08/12/2026
+## Registro histórico após homologação — 08/12/2026
 
 A versão web `v2.0.0-academic-final` (commit `b456a3477448d12d11a59b245aaa953ab10e9b85`) foi homologada e congelada para entrega acadêmica privada. As entradas seguintes preservam o estado histórico de cada etapa.
 
@@ -168,7 +172,7 @@ HTTP local, suítes repetidas, fluxos principais e medições de oito viewports 
 
 ## Sprint 16 — auditoria e documentação em validação
 
-Inventário e classificação dos 63 recursos atuais, confronto documental do catálogo e verificações complementares registrados em IMAGE-CREDITS.md e PERSONALIZACAO.md. Publicação permanece bloqueada por direitos e pendências de validação. Sprint 17 pode preparar a proposta de versionamento, condicionada à revisão dos arquivos e evidências pelo PO; sem homologação das Sprints 14–16.
+Inventário e classificação dos 63 recursos atuais, confronto documental do catálogo e verificações complementares registrados em IMAGE-CREDITS.md e PERSONALIZACAO.md. Publicação permanece bloqueada por direitos e pendências de validação. Sprint 17 pode preparar a proposta de versionamento, condicionada à revisão dos arquivos e evidências pelo PO; sem homologação das Sprints 14–16 naquele momento histórico.
 
 ## Preparação da Sprint 17
 

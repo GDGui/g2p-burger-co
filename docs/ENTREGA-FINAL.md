@@ -1,4 +1,8 @@
-﻿# Entrega final — G2P Burger & Co.
+# Entrega final — G2P Burger & Co.
+
+## Estado vigente — 16/12/2026
+
+A referência homologada da implementação web é `v2.0.1-academic` (commit `7283beb2eca9bb134e137f63ea4761130df1891b`), enviada à branch `develop` em 13/12/2026. A Sprint 17.3 está em revisão editorial; não implica nova homologação, integração à main ou autorização de divulgação pública.
 
 ## Resumo executivo e objetivo
 
@@ -42,4 +46,4 @@ O PO homologou a Sprint 14 com ressalvas para entrega acadêmica (7/7 critérios
 
 O clone limpo validado da tag V2 passou 28/28 testes do motor, 11/11 de Personalize e 23/23 da sacola; foram avaliadas oito larguras e 63 recursos por HTTP em cenários selecionados. A árvore da tag tem 144 arquivos, e o commit funcional teve 81 alterações. Esses resultados não certificam produção comercial ou acessibilidade integral.
 
-Em 13/12/2026, o PO homologou o encerramento da Sprint 17.2 no escopo acadêmico, com as limitações documentadas. A homologação não autoriza commit, push, merge, deploy ou alteração de visibilidade.
+Em 13/12/2026, o PO homologou o encerramento da Sprint 17.2 no escopo acadêmico, com as limitações documentadas. O commit e o push foram autorizados posteriormente e concluídos em 13/12/2026. Novas operações de versionamento, integração ou publicação exigem autorização específica.

@@ -1,200 +1,120 @@
-﻿<p align="center">
+<p align="center">
   <img src="assets/images/brand/logo-header-circular.webp" width="180" alt="G2P Burger & Co.">
 </p>
 
 <h1 align="center">G2P Burger & Co.</h1>
-
 <p align="center"><strong>O PONTO ALTO DO SEU DIA.</strong></p>
-
 <p align="center">
   <a href="https://gdgui.github.io/g2p-burger-co/">Demonstração online</a> ·
   <a href="https://www.figma.com/design/SQloJFtpzJqTohIiZYxkb0/">Figma oficial</a> ·
+  <a href="docs/README.md">Documentação</a> ·
   <a href="https://github.com/GDGui/g2p-burger-co">Repositório</a>
 </p>
 
-## Sobre o projeto
+<p align="center"><strong>HTML5 · CSS3 · JavaScript · Figma</strong></p>
 
-G2P Burger & Co. é uma experiência digital acadêmica para uma hamburgueria fictícia. O projeto reúne identidade visual, UX/UI, Design System e desenvolvimento front-end em uma interface responsiva, com foco em descoberta de produtos, personalização demonstrativa e organização de uma sacola local.
+## Sobre o produto
 
-O produto não representa uma operação comercial real. Endereço, contatos, perfis, preços, produtos e demais informações comerciais são demonstrativos.
+G2P Burger & Co. é um projeto acadêmico de produto digital para uma hamburgueria fictícia. A proposta combina identidade visual premium, UX/UI, Design System e desenvolvimento front-end em uma experiência responsiva de descoberta, personalização demonstrativa e organização de uma sacola local.
 
-## Principais funcionalidades
+O projeto não representa uma operação comercial real. Endereço, contatos, preços, produtos e perfis são demonstrativos; não há cadastro, backend próprio, pagamento, pedido real ou operação de entrega.
 
-- Home responsiva com Hero, Nossa Inspiração, Favoritos da Casa, Nosso Espaço e Footer.
-- Cardápio Digital com 40 produtos em 9 categorias, navegação por categoria, preços e acesso aos documentos legais.
-- Seção Nossa Proposta posicionada no Cardápio Digital, com vídeo institucional demonstrativo.
-- G2P Personalize com ingredientes, adicionais, variantes, preferências, quantidade, observações e subtotal.
-- G2P Order Bag com agrupamento, edição, remoção, esvaziamento e total recalculado.
-- Persistência local na mesma origem por `localStorage`, sem cadastro, backend próprio, pagamentos ou pedidos reais.
-- Regras de negócio demonstrativas e cálculos monetários em centavos.
-- Interações responsivas, controles de teclado, foco visível e alternativas para movimento reduzido quando previstas.
+## Em números verificáveis
 
-## Capturas da experiência
+| Indicador | Resultado documentado |
+|---|---:|
+| Produtos no catálogo | 40 |
+| Categorias | 9 |
+| Testes automatizados | 62/62 — 28 motor, 11 Personalize UI, 23 Order Bag |
+| Larguras responsivas auditadas | 320, 360, 390, 430, 768, 1024, 1440 e 1920 px, nos estados registrados |
+| Verificações de links | 92 — 41 Home e 51 Cardápio |
+| Versão acadêmica | `v2.0.1-academic` |
 
-### Home Desktop
+Os números não representam cobertura integral de dispositivos, leitores de tela, WCAG, desempenho ou todos os estados possíveis.
 
-<p align="center">
-  <img src="docs/screenshots/home-desktop.webp" width="720" alt="Home Desktop do G2P Burger & Co.">
-</p>
+## Do conceito à implementação
 
-### Home Mobile
+O processo percorreu quatro frentes: definição de UX/UI e fluxos, consolidação do Design System, implementação modular em HTML/CSS/JavaScript e regressão orientada por sprints. O Figma oficial orienta a linguagem visual para Desktop, Mobile 390 px e Design System; a implementação traduz essa referência, sem declarar sincronização integral entre Figma e código.
 
-<p align="center">
-  <img src="docs/screenshots/home-mobile.webp" width="360" alt="Home Mobile do G2P Burger & Co.">
-</p>
+## Experiências principais
 
-### Favoritos da Casa
+- **Home responsiva:** Header, Hero, Nossa Inspiração, Favoritos da Casa, Nosso Espaço e Footer.
+- **Cardápio Digital:** 40 produtos distribuídos em 9 categorias, navegação por categoria, preços, personalização e documentos legais.
+- **G2P Personalize:** ingredientes, adicionais, variantes, preferências, quantidade, observações e subtotal demonstrativo.
+- **G2P Order Bag:** agrupamento, edição, remoção, esvaziamento, total recalculado e persistência local.
+- **Interações autorais:** Golden Flow, Golden Lift, Golden Reflection, Editorial Reveal, Cinematic Reveal, Golden Line, Signature Steam, Golden Touch e Gran Finale, com alternativas estáticas ou movimento reduzido quando previsto.
 
-<p align="center">
-  <img src="docs/screenshots/favoritos-da-casa.webp" width="720" alt="Seção Favoritos da Casa.">
-</p>
+## Capturas oficiais
 
-### Cardápio Digital
+As seis capturas homologadas documentam a experiência real. As imagens apresentam os estados selecionados da versão acadêmica.
 
-<p align="center">
-  <img src="docs/screenshots/cardapio-digital.webp" width="720" alt="Cardápio Digital com categorias e produtos.">
-</p>
+<p align="center"><img src="docs/screenshots/home-desktop.webp" width="720" alt="Home Desktop do G2P Burger & Co."></p>
+<p align="center"><em>Home Desktop</em></p>
 
-### G2P Personalize
+<p align="center"><img src="docs/screenshots/home-mobile.webp" width="390" alt="Home Mobile do G2P Burger & Co. em viewport estreita"></p>
+<p align="center"><em>Home Mobile</em></p>
 
-<p align="center">
-  <img src="docs/screenshots/g2p-personalize.webp" width="720" alt="Painel G2P Personalize aberto sobre o Cardápio Digital.">
-</p>
+<p align="center"><img src="docs/screenshots/favoritos-da-casa.webp" width="720" alt="Seção Favoritos da Casa"></p>
+<p align="center"><em>Favoritos da Casa</em></p>
 
-### G2P Order Bag
+<p align="center"><img src="docs/screenshots/cardapio-digital.webp" width="720" alt="Cardápio Digital com categorias e produtos"></p>
+<p align="center"><em>Cardápio Digital</em></p>
 
-<p align="center">
-  <img src="docs/screenshots/g2p-order-bag.webp" width="720" alt="G2P Order Bag preenchida com produtos demonstrativos.">
-</p>
+<p align="center"><img src="docs/screenshots/g2p-personalize.webp" width="720" alt="Painel G2P Personalize aberto sobre o Cardápio Digital"></p>
+<p align="center"><em>G2P Personalize</em></p>
+
+<p align="center"><img src="docs/screenshots/g2p-order-bag.webp" width="720" alt="G2P Order Bag preenchida com produtos demonstrativos"></p>
+<p align="center"><em>G2P Order Bag</em></p>
 
 ## Design System
 
-A identidade utiliza superfícies charcoal e cocoa, dourado brass, off-white, burnt red e graphite:
+A paleta institucional utiliza Charcoal `#1A1A1A`, Cocoa `#2B1D14`, Gold Brass `#E0A96D`, Off-white `#F9F6F0`, Burnt Red `#C84B31` e Graphite `#333333`.
 
-| Token | Valor |
-| --- | --- |
-| Charcoal | `#1A1A1A` |
-| Cocoa | `#2B1D14` |
-| Gold Brass | `#E0A96D` |
-| Off-white | `#F9F6F0` |
-| Burnt Red | `#C84B31` |
-| Graphite | `#333333` |
+**Playfair** identifica o slogan; **Playfair Display** compõe títulos editoriais e elementos do cardápio; **Inter** atende textos, controles e navegação. As famílias têm funções distintas e são acompanhadas pelas licenças OFL correspondentes.
 
-O favicon institucional deriva da marca circular V2; a Order Bag segue a hierarquia visual do Personalize.
+## Arquitetura e decisões técnicas
 
-A tipografia diferencia as funções editoriais: **Playfair** é usada no slogan; **Playfair Display** compõe títulos editoriais e elementos do cardápio; **Inter** atende textos, controles e navegação de interface. Essas famílias não são substitutas intercambiáveis.
-
-As interações documentadas e implementadas incluem Golden Flow, Golden Lift, Golden Reflection, Editorial Reveal, Cinematic Reveal, Golden Line, Signature Steam, Golden Touch e Gran Finale. Há fallback estático ou comportamento reduzido nos casos previstos, sem declarar conformidade WCAG integral.
-
-O [Figma oficial](https://www.figma.com/design/SQloJFtpzJqTohIiZYxkb0/) é a referência visual para Desktop, Mobile de 390 px e Design System. A implementação web traduz essa referência para HTML, CSS e JavaScript; isso não representa sincronização integral entre Figma e código.
-
-## Arquitetura e tecnologias
-
-A aplicação usa HTML semântico, CSS responsivo e JavaScript puro com ES Modules. Não há framework, backend próprio, serviço de pagamento ou etapa de build necessária para executar as páginas.
+A aplicação usa HTML semântico, CSS responsivo e JavaScript puro com ES Modules. Não há framework, backend próprio, serviço de pagamento ou build obrigatório.
 
 ```text
-index.html
-└── js/main.js
-    ├── navigation.js
-    ├── hero.js
-    ├── inspiration.js
-    ├── favorites.js ── catalog.js ── personalization.js
-    ├── space.js
-    ├── footer.js
-    └── motion.js ── motion-control.js
-
-cardapio.html
-├── js/main.js
-└── js/cardapio.js
-    ├── catalog.js
-    ├── personalize-ui.js ── order-bag.js ── personalization.js
-    └── order-bag-ui.js ── catalog.js / personalization.js / order-bag.js
+index.html  → js/main.js → navigation, hero, inspiration, favorites, space, footer, motion
+cardapio.html → js/main.js + js/cardapio.js
+              → catalog, personalization, personalize-ui, order-bag, order-bag-ui
 ```
 
-O catálogo centraliza produtos, categorias, preços em centavos, adicionais e definições de personalização. A sacola persiste configurações demonstrativas na mesma origem e recalcula valores a partir do catálogo.
-
-## Estrutura do repositório
-
-```text
-assets/       imagens, vídeos, fontes, licenças e PDFs locais
-css/          tokens, fontes e estilos responsivos
-docs/         briefing, Design System, roadmap, direitos e histórico
-js/           catálogo, personalização, sacola e interações
-tests/        Suítes automatizadas e scripts de auditoria
-index.html    Home
-cardapio.html Cardápio Digital
-```
+O catálogo centraliza os 40 produtos, categorias, preços em centavos, adicionais e regras de personalização. A Order Bag persiste configurações demonstrativas na mesma origem e recalcula valores a partir do catálogo.
 
 ## Execução local
-
-A execução deve ocorrer por HTTP, pois módulos ES, fontes, mídia e persistência dependem de uma origem. A execução por `file://` não é recomendada.
 
 ```sh
 git clone --branch develop https://github.com/GDGui/g2p-burger-co.git
 cd g2p-burger-co
 ```
 
-No Windows:
+No Windows, execute `powershell -NoProfile -ExecutionPolicy Bypass -File tests/http-server.ps1`. Em macOS, Linux ou ambientes com Python, use `python3 -m http.server 8000` — ou `python -m http.server 8000`. Acesse a URL indicada pelo servidor, incluindo `/cardapio.html` quando necessário. A execução por `file://` não é recomendada para módulos ES, mídia e persistência.
 
-```powershell
-powershell -NoProfile -ExecutionPolicy Bypass -File tests/http-server.ps1
-```
+## Testes, validações e limites
 
-Abra `http://127.0.0.1:18765/` ou `http://127.0.0.1:18765/cardapio.html`.
+As suítes estão em [Personalization](https://github.com/GDGui/g2p-burger-co/blob/develop/tests/personalization.html), [Personalize UI](https://github.com/GDGui/g2p-burger-co/blob/develop/tests/personalize-ui.html) e [Order Bag](https://github.com/GDGui/g2p-burger-co/blob/develop/tests/order-bag.html). A regressão registrada passou 62/62 testes. Há ainda 45 verificações E2E históricas e 92 verificações de links em execução anterior; elas não equivalem a cobertura integral.
 
-Em macOS, Linux ou outro ambiente com Python:
-
-```sh
-python3 -m http.server 8000
-```
-
-Abra `http://localhost:8000/`. Se o executável disponível for `python`, use `python -m http.server 8000`. O prefixo `/demo/` do servidor de testes simula um subdiretório, sem substituir a validação da hospedagem real.
-
-## Testes e validações
-
-As suítes existentes podem ser acessadas pelo servidor HTTP:
-
-- `tests/personalization.html` — motor de personalização.
-- `tests/personalize-ui.html` — interface G2P Personalize.
-- `tests/order-bag.html` — interface e regras da G2P Order Bag.
-
-Os scripts CDP em `tests/cdp-*.ps1` executam verificações adicionais quando há Chrome com depuração remota disponível. A execução registrada separa:
-
-- **62 testes automatizados:** 28/28 do motor, 11/11 de Personalize e 23/23 de Order Bag.
-- **45 verificações E2E:** fluxos selecionados de Home, Cardápio, mídia, navegação, persistência e painéis.
-- **92 verificações de links:** 41 na Home e 51 no Cardápio, em execução anterior.
-- **Responsividade:** 320, 360, 390, 430, 768, 1024, 1440 e 1920 px, com medições de overflow na Home e no Cardápio e do rodapé da sacola preenchida nos estados testados.
-
-O PO informou ter acessado manualmente o GitHub Pages; a disponibilidade não foi confirmada por verificação automatizada independente. Os resultados não constituem auditoria WCAG, teste físico em dispositivos ou prova de ausência de erros de console.
+As oito larguras listadas foram verificadas nos estados documentados. As verificações cobrem cenários selecionados; não constituem certificação de acessibilidade, avaliação de desempenho ou validação em todos os dispositivos físicos. Os detalhes de harness, API Pages, console persistente e limitações de publicação ficam na documentação técnica.
 
 ## Versionamento e documentação
 
-O trabalho foi organizado por sprints de prototipação, identidade, implementação, personalização, sacola, responsividade, movimento, direitos e documentação. A versão funcional acadêmica está congelada na tag `v2.0.0-academic-final`, preservando também a tag `v1.0.0-academic`. Os refinamentos posteriores da Sprint 17.2 são alterações locais e não integram essa tag.
+`v2.0.0-academic-final` é a baseline acadêmica anterior. Os refinamentos posteriores foram versionados em `v2.0.1-academic`, commit `7283beb2eca9bb134e137f63ea4761130df1891b`, na branch `develop` remota. A tag `v1.0.0-academic` também permanece preservada.
 
-Documentação relacionada:
+Consulte o [índice documental](docs/README.md), o [Roadmap](docs/ROADMAP.md), o [Changelog](docs/CHANGELOG.md), o [Design System](docs/DESIGN-SYSTEM.md), o [handoff do Figma](docs/FIGMA-HANDOFF.md), a [entrega final](docs/ENTREGA-FINAL.md), a [personalização](docs/PERSONALIZACAO.md), os [créditos de mídia](docs/IMAGE-CREDITS.md) e a [matriz de direitos](docs/MATRIZ-DIREITOS-17.md).
 
-- [Briefing](docs/BRIEFING.md)
-- [Design System](docs/DESIGN-SYSTEM.md)
-- [Roadmap](docs/ROADMAP.md)
-- [Changelog](docs/CHANGELOG.md)
-- [Handoff do Figma](docs/FIGMA-HANDOFF.md)
-- [Entrega final](docs/ENTREGA-FINAL.md)
-- [Personalização e auditorias](docs/PERSONALIZACAO.md)
-- [Créditos de mídia](docs/IMAGE-CREDITS.md)
-- [Matriz de direitos](docs/MATRIZ-DIREITOS-17.md)
-
-## Equipe e contribuições
+## Equipe
 
 - **Guilherme Dourado Nascimento** — Product Owner, UX/UI Design, Design System e desenvolvimento.
-- **Pedro Viana Santos** — Desenvolvimento, UX/UI Design System, UX Design e QA — Quality Assurance.
+- **Pedro Viana Santos** — Desenvolvimento, UX/UI Design System, UX Design e QA.
 - **Guilherme Rebouças** — Design Templates no Figma, UI Design e desenvolvimento do Cardápio.
 
-Segundo o PO, os logos e selos foram desenvolvidos pelo grupo no Figma; a declaração não comprova integralmente os direitos de publicação.
+## Créditos, direitos e limitações
 
-## Limitações, créditos e direitos
+O PO declarou que logos e selos foram criados pelo grupo no Figma. Essa declaração preserva a atribuição informada, mas não comprova integralmente os direitos de publicação pública de todos os elementos.
 
-A experiência é acadêmica e demonstrativa. Não há conformidade jurídica integral declarada, operação comercial, autorização pública ou comercial comprovada, nem garantia de que todos os materiais de terceiros estejam liberados para publicação pública.
+O repositório público e a disponibilidade HTTP observada não equivalem a autorização pública irrestrita. Fotografias, vídeos, posters, ícones, mapa, PDFs, fontes e materiais derivados têm condições individuais registradas na documentação. O vídeo Pexels 5488025 foi confirmado pelo PO como correspondente ao vídeo institucional de Nossa Proposta; essa correspondência não comprova, por si só, todas as permissões aplicáveis.
 
-Fontes locais devem permanecer acompanhadas das licenças correspondentes. Fotografias, vídeos, posters, ícones, mapa, PDFs e materiais derivados têm condições individuais registradas nos créditos e na matriz de direitos. A confirmação pelo PO de que o vídeo Pexels 5488025 corresponde ao vídeo institucional de Nossa Proposta confirma a correspondência utilizada no projeto, mas não comprova, por si só, as permissões necessárias para publicação pública.
-
-Os documentos legais são demonstrativos e devem ser revisados conforme a evolução das funcionalidades e das condições de disponibilização do projeto.
+Este README descreve uma entrega acadêmica e demonstrativa. Não declara conformidade jurídica integral, operação comercial, licença universal dos materiais ou autorização de uso comercial.

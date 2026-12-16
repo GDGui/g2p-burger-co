@@ -1,11 +1,15 @@
 # Histórico de versões
 
+## Sprint 17.3 — revisão editorial em andamento — 16/12/2026
+
+Preparação documental externa, sem alteração funcional ou homologação definitiva.
+
 ## Sprint 17.2 — acabamento homologado no escopo acadêmico — 13/12/2026
 
 - Product Owner homologou os refinamentos da Sprint 17.2 no escopo acadêmico e autorizou a instalação do README definitivo e das seis capturas oficiais.
 - Adicionado favicon derivado da marca circular V2, com recursos para navegadores e Apple Touch; corrigida a camada responsiva de Golden Reflection e padronizados cabeçalho e rodapé da Order Bag com Personalize.
 - Suítes: 28/28, 11/11 e 23/23; cenário Double Smash: duas configurações, contador 2 e R$ 93,90; 92 links verificados, oito larguras testadas em estados selecionados e coleta persistente sem erros classificados de console ou rede.
-- A tag `v2.0.0-academic-final` e as versões acadêmicas anteriores foram preservadas. Commit, push, merge, deploy e mudanças de visibilidade continuam condicionados a autorização posterior.
+- A tag `v2.0.0-academic-final` e as versões acadêmicas anteriores foram preservadas. Commit e push foram posteriormente autorizados e concluídos em 13/12/2026, na tag `v2.0.1-academic`. Main permaneceu inalterada; novas operações exigem autorização específica.
 
 ## Homologação oficial da V2 — 08/12/2026
 

@@ -1,4 +1,8 @@
-﻿# Checklist de homologação do PO
+# Checklist de homologação do PO
+
+## Estado vigente — 16/12/2026
+
+A Sprint 17.2 foi homologada no escopo acadêmico em 13/12/2026. Os itens complementares abaixo continuam sem marcação quando não há evidência específica.
 
 ## Resultado oficial do PO — 08/12/2026
 
@@ -32,5 +36,5 @@ O checklist complementar abaixo é preservado para trabalhos futuros: seus itens
 
 - [ ] Revisar cada pendência da [matriz de direitos](MATRIZ-DIREITOS-17.md), incluindo Signature Steam, Golden Fresh, marcas, fotos, posters e PDFs derivados.
 - [ ] Confirmar licenças e direitos de terceiros antes de eventual divulgação pública; os integrantes e suas contribuições foram informados pelo PO e constam na entrega final.
-- [ ] Revisar a [proposta de versionamento](PREPARACAO-SPRINT-17.md), seleção de arquivos e backup; autorizar separadamente operações futuras.
+- [ ] Revisar a [proposta de versionamento](https://github.com/GDGui/g2p-burger-co/blob/develop/docs/PREPARACAO-SPRINT-17.md), seleção de arquivos e backup; autorizar separadamente operações futuras.
 - [ ] Validar caminhos e mídia no subdiretório da hospedagem final. Decidir sobre direitos, homologação e publicação separadamente; nenhuma dessas decisões está presumida.

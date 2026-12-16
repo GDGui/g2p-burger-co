@@ -1,5 +1,9 @@
 # Créditos de imagem e vídeo — G2P Burger & Co.
 
+## Estado vigente — 16/12/2026
+
+O repositório está público, embora a autorização registrada em 08/12/2026 seja acadêmica privada. A disponibilidade pública não comprova direitos. Consultar a matriz individual e reconciliar as pendências antes de ampliar a divulgação.
+
 ## Confirmação do PO para entrega privada — 08/12/2026
 
 O PO confirmou identidade, selos, vídeos institucionais, fotografias e PDFs para a entrega acadêmica privada e informou que os logos e selos foram criados pelo grupo no Figma. Esta declaração não substitui a comprovação independente das fontes, das licenças ou dos direitos de terceiros registrados abaixo e no inventário. As pendências de publicação pública, incluindo Signature Steam e Golden Fresh, permanecem abertas; preservar as condições aplicáveis e os arquivos OFL.

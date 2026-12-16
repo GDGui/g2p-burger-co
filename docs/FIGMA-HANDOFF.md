@@ -1,5 +1,9 @@
 # G2P Burger & Co. — Design Handoff
 
+## Estado vigente — 16/12/2026
+
+A referência homologada da implementação web é `v2.0.1-academic` (commit `7283beb2eca9bb134e137f63ea4761130df1891b`), enviada à branch `develop` em 13/12/2026. A Sprint 17.3 está em revisão editorial; não implica nova homologação, integração à main ou autorização de divulgação pública. O Figma permanece referência de design. A comparação visual exaustiva com a versão atual ainda não foi realizada.
+
 ## Estado da entrega web — 08/12/2026
 
 A V2 web foi homologada e congelada na tag `v2.0.0-academic-final`. A sincronização futura do Figma permanece pendente e não altera a homologação acadêmica web. Os registros abaixo preservam o histórico de cada etapa; a Sprint 15.2 mantém suas ressalvas originais e a 15.3 foi homologada após validação presencial.
