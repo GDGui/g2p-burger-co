@@ -25,7 +25,7 @@ function focusTrap(dialog) {
     else if (!event.shiftKey && document.activeElement === elements.at(-1)) { event.preventDefault(); elements[0].focus(); }
   });
 }
-export function openOrderBag(source) {
+export function openOrderBag(source, options = {}) {
   if (document.querySelector('.order-bag[open]')) return;
   const dialog = node('dialog', null, 'order-bag');
   dialog.setAttribute('aria-labelledby', 'order-bag-title');
@@ -37,6 +37,7 @@ export function openOrderBag(source) {
   let nextStep = null;
   const oldOverflow = document.documentElement.style.overflow;
   function report(message) { status.textContent = message; }
+  function chooseMore() { nextStep = () => openQuickOrder(source, options); dialog.close(); }
   function render() {
     const state = orderBag.snapshot();
     content.replaceChildren();
@@ -44,7 +45,7 @@ export function openOrderBag(source) {
     finish.disabled = !state.items.length;
     if (!state.items.length) {
       const empty = node('div', null, 'order-bag-empty'); empty.append(node('h3', 'Sua sacola está vazia'), node('p', 'Explore o cardápio e escolha seus favoritos.'));
-      const link = node('a', 'EXPLORAR CARDÁPIO'); link.href = 'cardapio.html'; empty.append(link); content.append(empty); return;
+      const link = node('a', 'EXPLORAR CARDÁPIO'); link.href = 'cardapio.html'; empty.append(link, button('Escolha rápida', chooseMore)); content.append(empty); return;
     }
     state.items.forEach(item => {
       const product = products.find(p => p.id === item.productId); const key = configurationKey(item);
@@ -59,7 +60,7 @@ export function openOrderBag(source) {
             if (!current || JSON.stringify(current) !== JSON.stringify(item)) throw new Error('Este item mudou em outra aba. Volte à sacola e tente novamente.');
             orderBag.edit(key, config);
           },
-          onClose() { openOrderBag(source); },
+          onClose() { openOrderBag(source, options); },
         });
         dialog.close();
       }, `Editar ${product.name}`);
@@ -72,7 +73,7 @@ export function openOrderBag(source) {
     });
     const clear = button('Esvaziar sacola', async () => {
       const before = JSON.stringify(orderBag.snapshot().items); if (await confirmG2P({ title: 'Esvaziar sacola?', description: 'Todos os produtos serão removidos.', confirmLabel: 'Esvaziar', source: clear })) { if (before !== JSON.stringify(orderBag.snapshot().items)) { report('A sacola mudou. Revise os itens antes de esvaziar.'); return; } orderBag.clear(); dialog.querySelector('[data-close]').focus(); report('Sacola esvaziada.'); }
-    }); clear.className = 'order-bag-clear'; content.append(clear);
+    }); clear.className = 'order-bag-clear'; content.append(button('Continuar escolhendo', chooseMore), clear);
   }
   finish.addEventListener('click', async () => {
     const state = orderBag.snapshot(); if (!state.items.length) return;
@@ -85,9 +86,63 @@ export function openOrderBag(source) {
   });
   dialog.querySelectorAll('[data-close]').forEach(control => control.addEventListener('click', () => dialog.close()));
   dialog.addEventListener('click', event => { if (event.target === dialog && matchMedia('(min-width: 768px)').matches) dialog.close(); });
-  dialog.addEventListener('close', () => { unsubscribe(); document.documentElement.style.overflow = oldOverflow; dialog.remove(); if (nextStep) nextStep(); else source?.focus(); });
+  dialog.addEventListener('close', () => { unsubscribe(); document.documentElement.style.overflow = oldOverflow; dialog.remove(); if (nextStep) nextStep(); else { source?.focus(); options.onClose?.(); } });
   focusTrap(dialog); document.body.append(dialog); unsubscribe = orderBag.subscribe(render); render(); document.documentElement.style.overflow = 'hidden'; dialog.showModal(); dialog.querySelector('[data-close]').focus();
 }
+// Categorias de escolha rápida: agrupamento visual, sem duplicar o catálogo comercial.
+export const quickCategories = [
+  ['Favoritos', p => p.category === 'favoritos'],
+  ['Hambúrgueres', p => ['premium', 'classica', 'essencial'].includes(p.category)],
+  ['Acomp. e combos', p => p.category === 'acompanhamentos'],
+  ['Bebidas', p => p.category === 'bebidas'],
+  ['Milkshakes', p => p.category === 'cervejas-shakes' && p.id.endsWith('-shake')],
+  ['Cervejas', p => p.category === 'cervejas-shakes' && !p.id.endsWith('-shake')],
+  ['Sweet Collection', p => p.category === 'sweet'],
+  ['Golden Signature', p => p.category === 'signature'],
+];
+
+export function openQuickOrder(source, options = {}, selected = 0) {
+  if (document.querySelector('.quick-order[open]')) return;
+  const dialog = node('dialog', null, 'quick-order');
+  dialog.setAttribute('aria-labelledby', 'quick-order-title');
+  dialog.innerHTML = '<header><button type="button" data-back aria-label="Voltar à sacola">←</button><div><h2 id="quick-order-title">Escolha seu pedido</h2><p>Sua experiência, suas escolhas.</p></div><button type="button" data-close aria-label="Fechar">×</button></header><div class="quick-order-content"><h3>O que você deseja pedir?</h3><a class="quick-menu-link" href="cardapio.html">Ver cardápio completo ↗</a><div class="quick-categories" role="group" aria-label="Categorias"></div><div class="quick-list-heading"><h3></h3><span aria-live="polite"></span></div><div class="quick-list"></div></div><footer><button type="button" data-bag><span>Minha sacola</span><strong></strong></button></footer>';
+  const categories = dialog.querySelector('.quick-categories');
+  const list = dialog.querySelector('.quick-list');
+  const previousOverflow = document.documentElement.style.overflow;
+  let onward = null;
+  function go(action) { onward = action; dialog.close(); }
+  function render() {
+    const [label, includes] = quickCategories[selected];
+    const matches = products.filter(includes);
+    [...categories.children].forEach((control, i) => control.setAttribute('aria-pressed', String(i === selected)));
+    dialog.querySelector('.quick-list-heading h3').textContent = label;
+    dialog.querySelector('.quick-list-heading span').textContent = matches.length + (matches.length === 1 ? ' opção' : ' opções');
+    list.replaceChildren();
+    matches.forEach(product => {
+      const item = button('', () => go(() => openPersonalize(product.id, source, undefined, {
+        onClose(saved) {
+          if (saved) openOrderBag(source, options);
+          else openQuickOrder(source, options, selected);
+        },
+      })));
+      item.className = 'quick-product';
+      const info = node('span'); info.append(node('strong', product.name), node('small', [money(product.priceCents), product.measure].filter(Boolean).join(' · ')));
+      const arrow = node('span', '›'); arrow.setAttribute('aria-hidden', 'true');
+      item.append(info, arrow); list.append(item);
+    });
+  }
+  quickCategories.forEach(([label], i) => categories.append(button(label, () => { selected = i; render(); })));
+  const showBag = () => go(() => openOrderBag(source, options));
+  dialog.querySelector('[data-back]').addEventListener('click', showBag);
+  dialog.querySelector('[data-bag]').addEventListener('click', showBag);
+  dialog.querySelector('[data-close]').addEventListener('click', () => dialog.close());
+  dialog.addEventListener('click', event => { if (event.target === dialog && matchMedia('(min-width: 768px)').matches) dialog.close(); });
+  const updateTotal = state => { dialog.querySelector('footer strong').textContent = money(state.totalCents); };
+  const unsubscribe = orderBag.subscribe(updateTotal);
+  dialog.addEventListener('close', () => { unsubscribe(); document.documentElement.style.overflow = previousOverflow; dialog.remove(); if (onward) onward(); else { source?.focus(); options.onClose?.(); } });
+  focusTrap(dialog); document.body.append(dialog); render(); updateTotal(orderBag.snapshot()); document.documentElement.style.overflow = 'hidden'; dialog.showModal(); dialog.querySelector('[data-back]').focus();
+}
+
 export function initOrderBag(header) {
   const trigger = header.querySelector('.header-bag');
   trigger.addEventListener('click', () => openOrderBag(trigger));

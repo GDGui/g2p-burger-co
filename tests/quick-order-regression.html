@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="pt-BR">
+<head><meta charset="utf-8"><base href="../"><meta name="viewport" content="width=device-width,initial-scale=1"><title>G2P — regressão de escolha rápida</title><link rel="stylesheet" href="css/fonts.css"><link rel="stylesheet" href="css/tokens.css"><link rel="stylesheet" href="css/personalize.css"></head>
+<body>
+<p>Teste isolado: os dados do pedido existente são preservados ao final.</p>
+<button id="source">Abrir sacola</button><pre id="result">Executando…</pre>
+<script type="module">
+import { products } from "./js/catalog.js";
+import { orderBag } from "./js/order-bag.js";
+import { originalConfiguration } from "./js/personalization.js";
+import { openOrderBag, quickCategories } from "./js/order-bag-ui.js";
+const checks=[]; const check=(name,ok)=>checks.push({name,ok:!!ok});
+const old=orderBag.snapshot().items;
+const source=document.querySelector('#source');
+const wait=async selector=>{for(let i=0;i<100;i++){const el=document.querySelector(selector);if(el)return el;await new Promise(r=>setTimeout(r,25))}throw Error('Timeout: '+selector)};
+try {
+  orderBag.clear();
+  check('40 produtos em exatamente uma categoria', products.length===40 && products.every(p=>quickCategories.filter(([,f])=>f(p)).length===1));
+  openOrderBag(source);
+  let bag=await wait('.order-bag[open]');
+  bag.querySelector('.order-bag-empty button').click();
+  let quick=await wait('.quick-order[open]');
+  const controls=[...quick.querySelectorAll('.quick-categories button')];
+  check('oito categorias', controls.length===8);
+  for(let i=0;i<controls.length;i++){controls[i].click();check('categoria '+controls[i].textContent,quick.querySelectorAll('.quick-product').length===products.filter(quickCategories[i][1]).length);}
+  controls[0].click();quick.querySelectorAll('.quick-product')[1].click();
+  let panel=await wait('.personalize-dialog[open]');
+  check('produto selecionado',panel.querySelector('.personalize-product h3').textContent==='Double Smash Supremo');
+  panel.querySelector('[data-close]').click();quick=await wait('.quick-order[open]');
+  check('cancelar preserva sacola e categoria',orderBag.snapshot().count===0 && quick.querySelector('.quick-categories [aria-pressed="true"]').textContent==='Favoritos');
+  quick.querySelectorAll('.quick-product')[1].click();panel=await wait('.personalize-dialog[open]');
+  panel.querySelector('[data-submit]').click();bag=await wait('.order-bag[open]');
+  check('inclusão abre sacola com total certo',orderBag.snapshot().count===1&&orderBag.snapshot().totalCents===4400&&bag.querySelector('.order-bag-item h3').textContent==='Double Smash Supremo');
+  bag.querySelector('.order-bag-content > button:not(.order-bag-clear)').click();quick=await wait('.quick-order[open]');
+  quick.querySelectorAll('.quick-product')[2].click();panel=await wait('.personalize-dialog[open]');
+  panel.querySelector('[data-submit]').click();bag=await wait('.order-bag[open]');
+  check('segundo item preserva primeiro',orderBag.snapshot().count===2&&orderBag.snapshot().totalCents===8600);
+  bag.close();
+  await new Promise(r=>setTimeout(r,50));openOrderBag(source);bag=await wait('.order-bag[open]');
+  check('reabertura preserva pedido',bag.querySelectorAll('.order-bag-item').length===2);
+  bag.close();
+} catch(error){checks.push({name:String(error),ok:false})}
+finally{for(const d of document.querySelectorAll('dialog[open]'))d.close();await new Promise(r=>setTimeout(r,50));orderBag.clear();old.forEach(item=>orderBag.add(item));document.querySelector('#result').textContent=JSON.stringify({passed:checks.filter(c=>c.ok).length,checks},null,2)}
+</script></body></html>

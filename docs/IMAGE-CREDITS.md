@@ -1,20 +1,44 @@
 # Créditos de imagem e vídeo — G2P Burger & Co.
 
+## Pictogramas de contato — opção B (21/12/2026)
+
+Por autorização do PO, a versão corrente de Home e Cardápio Digital (desktop e mobile) substitui os três logotipos de terceiros por pictogramas genéricos de galeria, comunidade e mensagem, gerados para o projeto com Figma AI e refinados com auxílio do ChatGPT. Os SVGs locais usam traço dourado #E0A96D, 24 × 24 px e rótulos explícitos (Instagram, Facebook e WhatsApp). Os nomes identificam apenas canais demonstrativos: não há perfis verificados, links comerciais, vínculo ou endosso. Não se reivindica exclusividade autoral dos pictogramas. A substituição não altera as demais restrições de mídia e publicação. Opção B homologada visualmente pelo PO no HTML desktop e mobile; publicação permanece pendente. Registros anteriores sobre os logotipos descrevem estados históricos, não a composição atual.
+
+## Histórico do ajuste de escopo — 21/12/2026
+
+A seção ACOMPANHE A G2P passa a apresentar somente Instagram, Facebook e WhatsApp, com contatos demonstrativos e sem destinos externos. O quarto canal e seu SVG foram retirados da versão corrente por decisão do PO. Naquele momento, a remoção não liberava os direitos dos três ícones restantes nem dos demais ativos. Homologação do ajuste e publicação permanecem pendentes.
+
+## Declaração de autoria e histórico dos ícones sociais
+
+Os ícones de redes sociais são utilizados exclusivamente para identificação visual das respectivas plataformas, em contexto acadêmico, demonstrativo e de portfólio. Foram incorporados como arquivos SVG locais, sem implicar autoria sobre as marcas, associação comercial ou endosso das empresas representadas.
+
+Segundo o PO, o logotipo G2P e a animação da logo do footer foram criados com auxílio do ChatGPT. Os registros anteriores de criação pelo grupo no Figma devem ser interpretados à luz dessa declaração, sem atribuir autoria humana exclusiva ou presumir direitos sobre elementos de terceiros. Os quatro SVGs sociais foram reutilizados do código no Figma, eliminando os vínculos das instâncias substituídas. A origem inicial dos desenhos e as permissões de reprodução, adaptação e uso das marcas permanecem não comprovadas; não se atribui a biblioteca Untitled UI como fonte confirmada. A substituição técnica não regulariza direitos. As demais pendências de mídia, privacidade e publicação permanecem vigentes.
+
+---
+
 ## Estado vigente — 16/12/2026
 
 Em 16/12/2026, o Product Owner Guilherme Dourado Nascimento declarou que os logos, selos Signature e ícones institucionais são criações originais do grupo no Figma; que os três integrantes concordam com a divulgação no GitHub e em portfólios profissionais; que o vídeo Signature Steam foi gerado por IA especificamente para a G2P; que as imagens geradas por IA e o mapa fictício foram produzidos para o projeto; que fotografias e vídeos externos foram obtidos do Pexels e Unsplash; e que os três PDFs foram produzidos durante o desenvolvimento.
 
-Essa declaração registra autorização do grupo e contexto de autoria, mas não constitui prova jurídica independente, não atribui exclusividade autoral a materiais gerados por IA e não elimina as condições dos ativos de terceiros incorporados. O inventário reclassificado contém 72 recursos presentes, cinco documentos OFL e um registro histórico ausente. A divulgação pública permanece condicionada à resolução das associações externas abaixo.
+Essa declaração registra autorização do grupo e contexto de autoria, mas não constitui prova jurídica independente, não atribui exclusividade autoral a materiais gerados por IA e não elimina as condições dos ativos de terceiros incorporados. O inventário reclassificado contém 71 recursos presentes, cinco documentos OFL e um registro histórico ausente. A divulgação pública permanece condicionada à resolução das associações externas abaixo.
+
+### Consolidação das fontes declaradas pelo PO — 16/12/2026
+
+O PO confirmou as seguintes associações de origem para as sete imagens existentes: [Bacon Classic](https://www.pexels.com/photo/12325278/), [Mushroom Melt](https://www.pexels.com/photo/17398044/), [Rustic Brie](https://www.pexels.com/photo/34407508/), [Golden Shake](https://unsplash.com/photos/HKNvtYSZa7E), [Dulce Pancakes](https://www.pexels.com/photo/15128148/), [Golden Signature](https://www.pexels.com/photo/11867534/) e [Golden Fresh](https://www.pexels.com/photo/7014080/). A declaração é evidência de origem informada pelo PO; não substitui a verificação técnica independente da correspondência, da licença ou das condições de terceiros. O tratamento com IA do Mushroom Melt permanece registrado e não implica autoria integral.
+
+Também foram declaradas as fontes dos vídeos [Hero](https://www.pexels.com/pt-br/video/hamburguer-31741794/), [Nossa Inspiração](https://www.pexels.com/video/delicious-burger-and-fries-at-cozy-cafe-39494325/) e [Nossa Proposta](https://www.pexels.com/video/three-freshly-cooked-hamburgers-5488025/). O PO declarou que os quatro posters foram extraídos dos respectivos vídeos. Tecnicamente, os posters permanecem condicionais: `hero-poster.webp`, `nossa-inspiracao-poster.webp` e `nossa-proposta-video-poster.webp` são os arquivos efetivamente usados como fallback; `nossa-proposta-poster.webp` é distinto e não é referenciado pelo atributo `poster` do vídeo. A extração não foi comprovada independentemente.
+
+O novo `assets/images/desserts/golden-petit-gateau.webp` foi gerado pelo ChatGPT, homologado visualmente pelo PO em 16/12/2026 e integrado no caminho funcional existente. Características verificadas: WebP, 1536 × 1024, 441.314 bytes, SHA-256 `645652584e7b8170687d75eb5e4a37ac5ce7751a99dc06e35aae24aa7ce30eaf`. A classificação continua sujeita às ressalvas próprias de material gerado por IA.
 
 ### Pendências externas remanescentes
 
-- `assets/images/burgers/bacon-classic.webp` — Pexels 12325278; autor e correspondência não confirmados, página indisponível. Ação: recuperar a fonte ou substituir somente com autorização posterior.
-- `assets/images/burgers/mushroom-melt.webp` — Pexels 17398044; tratamento com IA e fonte original sem correspondência comprovada. Ação: comprovar a origem e as condições aplicáveis.
-- `assets/images/burgers/rustic-brie.webp` — Pexels 34407508; Ramon Rangel associado, página indisponível. Ação: preservar a ressalva e confirmar a correspondência/licença.
-- `assets/images/desserts/dulce-pancakes.webp` — Pexels 15128148; ABNER LOBO e licença da plataforma identificados, mas associação com o arquivo local ainda não comprovada. Ação: manter evidência da página e confirmar a correspondência.
-- `assets/images/desserts/golden-signature.webp` — Pexels 11867534; Gonzalo Acuña e licença da plataforma identificados, mas associação com o arquivo local ainda não comprovada. Ação: manter evidência da página e confirmar a correspondência.
-- `assets/images/drinks/golden-fresh.webp` — Pexels 7014080; fonte e autor não validados. Ação: recuperar e verificar a fonte e a adequação do uso sem álcool.
-- `assets/images/drinks/golden-shake.webp` — Unsplash HKNvtYSZa7E; Kimia Kazemi associada, página indisponível. Ação: confirmar a correspondência e as condições da licença.
+- `assets/images/burgers/bacon-classic.webp` — fonte Pexels 12325278 declarada pelo PO; correspondência técnica independente e condições de publicação pendentes.
+- `assets/images/burgers/mushroom-melt.webp` — fonte Pexels 17398044 declarada pelo PO; tratamento com IA preservado e verificação técnica/condições pendentes.
+- `assets/images/burgers/rustic-brie.webp` — fonte Pexels 34407508 declarada pelo PO; correspondência técnica e condições pendentes.
+- `assets/images/desserts/dulce-pancakes.webp` — fonte Pexels 15128148 declarada pelo PO; correspondência técnica e condições pendentes.
+- `assets/images/desserts/golden-signature.webp` — fonte Pexels 11867534 declarada pelo PO; correspondência técnica e condições pendentes.
+- `assets/images/drinks/golden-fresh.webp` — fonte Pexels 7014080 declarada pelo PO; correspondência técnica e adequação sem álcool pendentes.
+- `assets/images/drinks/golden-shake.webp` — fonte Unsplash HKNvtYSZa7E declarada pelo PO; correspondência técnica e condições pendentes.
 - `assets/images/restaurant/hero-poster.webp` — vídeo Pexels 31741794; correspondência e condições de uso pendentes. Ação: validar a fonte antes da divulgação.
 - `assets/images/restaurant/nossa-proposta-poster.webp` — Pexels 5488051; Bonus Studio associado, página indisponível. Ação: confirmar a correspondência/licença.
 - `assets/videos/nossa-proposta.mp4` — Pexels 5488025; Bonus Studio associado, mas a autorização pública do arquivo local não foi comprovada. Ação: preservar a ressalva e confirmar as condições.
@@ -85,3 +109,18 @@ A classificação diz respeito à evidência de cada recurso, não autoriza publ
 **Bloqueadores de publicação:** Signature Steam tem master e identidade visual documentados, mas autoria e autorização pública não informadas. Golden Fresh corresponde visualmente à imagem do Figma, porém a origem candidata não foi confirmada; o título registrado da URL candidata menciona bebida alcoólica, enquanto o produto é descrito como sem álcool. Não se conclui a composição da bebida pela fotografia nem pela URL. Logos, selos, ícones e outros derivados têm direitos da identidade original a esclarecer. As imagens com autoria ou vínculo pendentes, posters, PDFs e mídias de terceiros também dependem das evidências específicas listadas no CSV. Não substituir ou publicar esses recursos sem esclarecimento.
 
 A comparação visual das 16 fotografias cadastradas com as páginas do Figma encontrou as mesmas cenas, sem comprovar igualdade binária, autoria ou licença. A folha de contato foi preservada no backup de auditoria, fora do pacote. Figma `2389:96` e a página 5 do PDF mostram o selo junto ao Truffle Signature.
+
+## Sprint 17.3 — ativos preservados
+
+O arquivo `assets/images/desserts/golden-petit-gateau.webp` foi preservado sem nova cópia, conversão ou compressão; SHA-256 `645652584e7b8170687d75eb5e4a37ac5ce7751a99dc06e35aae24aa7ce30eaf`. Os quatro SVGs sociais continuam provisórios, com hashes e restrições individuais registrados em `REGISTRO-ICONES-SOCIAIS-17-3.md`; a integração visual local não autoriza publicação.
+
+## Consolidação de encerramento — ícones e mídias (22/12/2026)
+
+Este registro atualiza o estado corrente; registros anteriores são históricos. Opção B (pictogramas genéricos) homologada no HTML desktop e mobile. Ícones de localização e horário homologados pelo PO em 320, 360, 390, 430 e 1440 px; CSS salvo conferido. Figma Mobile atualizado e aprovado visualmente; reconferência do componente desktop pendente. Nenhum commit, merge ou deploy confirmado nesta etapa.
+
+- Localização: Solar Map Point Outline, 480 Design, [fonte](https://github.com/480-Design/Solar-Icon-Set), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) conforme identificação anterior da coleção; adaptação de cor dourada e dimensionamento. Correspondência individual e termos da versão original ainda a confirmar.
+- Horário: candidato Solar Clock Square Bold Duotone; atribuição à coleção Solar/480 Design condicionada à confirmação individual.
+- Golden Line: produção do grupo no Figma e reprodução no HTML, conforme declaração do PO.
+- Poster separado Nossa Proposta: PO declara extração do vídeo Nossa Proposta (Pexels 5488025, Bonus Studio). Registro anterior da foto 5488051 permanece como evidência conflitante, não como origem confirmada. Correspondência técnica pendente.
+- PDFs: tamanhos e SHA-256 atualizados conforme terminal do PO; revisão de conteúdo incorporado pendente.
+- A licença geral não comprova a origem individual. Publicação condicionada à auditoria restante; não constitui parecer jurídico.

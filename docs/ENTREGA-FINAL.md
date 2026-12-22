@@ -1,5 +1,21 @@
 # Entrega final — G2P Burger & Co.
 
+## Pictogramas de contato — opção B (21/12/2026)
+
+Por autorização do PO, a versão corrente de Home e Cardápio Digital (desktop e mobile) substitui os três logotipos de terceiros por pictogramas genéricos de galeria, comunidade e mensagem, gerados para o projeto com Figma AI e refinados com auxílio do ChatGPT. Os SVGs locais usam traço dourado #E0A96D, 24 × 24 px e rótulos explícitos (Instagram, Facebook e WhatsApp). Os nomes identificam apenas canais demonstrativos: não há perfis verificados, links comerciais, vínculo ou endosso. Não se reivindica exclusividade autoral dos pictogramas. A substituição não altera as demais restrições de mídia e publicação. Opção B homologada visualmente pelo PO no HTML desktop e mobile; publicação permanece pendente. Registros anteriores sobre os logotipos descrevem estados históricos, não a composição atual.
+
+## Histórico do ajuste de escopo — 21/12/2026
+
+A seção ACOMPANHE A G2P passa a apresentar somente Instagram, Facebook e WhatsApp, com contatos demonstrativos e sem destinos externos. O quarto canal e seu SVG foram retirados da versão corrente por decisão do PO. Naquele momento, a remoção não liberava os direitos dos três ícones restantes nem dos demais ativos. Homologação do ajuste e publicação permanecem pendentes.
+
+## Consolidação final — situação vigente
+
+A Sprint 17.3 foi homologada pelo PO no escopo acadêmico, incluindo a escolha rápida e os fluxos de personalização e sacola. A Sprint 18 (gravação) foi dispensada, não homologada. As quatro suítes executadas pelo PO em Chrome via Live Server local passaram 77/77 testes, sem falhas: motor 28, Personalize UI 11, Order Bag 23 e escolha rápida 15. Não se trata de nova execução E2E completa nem de certificação de acessibilidade. Os registros anteriores descrevem o estado de suas respectivas etapas.
+
+O Figma foi organizado em oito páginas numeradas, com sete novos guias e índice inicial atualizado. Foram substituídas 24 instâncias sociais nas telas e modelos ativos e oito no arquivo histórico por SVGs locais; o PO aprovou visualmente as telas oficiais. As oito substituições históricas tiveram validação estrutural; inspeção visual final pendente. A exportação .fig, a revisão de direitos, a validação de hospedagem e a publicação definitiva permanecem pendentes. Não há novo commit, push ou deploy desta consolidação.
+
+---
+
 ## Estado vigente — 16/12/2026
 
 A referência homologada da implementação web é `v2.0.1-academic` (commit `7283beb2eca9bb134e137f63ea4761130df1891b`), enviada à branch `develop` em 13/12/2026. A Sprint 17.3 está em revisão editorial; não implica nova homologação, integração à main ou autorização de divulgação pública.
@@ -47,3 +63,24 @@ O PO homologou a Sprint 14 com ressalvas para entrega acadêmica (7/7 critérios
 O clone limpo validado da tag V2 passou 28/28 testes do motor, 11/11 de Personalize e 23/23 da sacola; foram avaliadas oito larguras e 63 recursos por HTTP em cenários selecionados. A árvore da tag tem 144 arquivos, e o commit funcional teve 81 alterações. Esses resultados não certificam produção comercial ou acessibilidade integral.
 
 Em 13/12/2026, o PO homologou o encerramento da Sprint 17.2 no escopo acadêmico, com as limitações documentadas. O commit e o push foram autorizados posteriormente e concluídos em 13/12/2026. Novas operações de versionamento, integração ou publicação exigem autorização específica.
+
+## Sprint 17.3 — estado local em avaliação
+
+Em 16/12/2026, o Footer Premium Compact e os PDFs revisados foram integrados localmente com autorização específica do PO. O mapa incorporado mantém a ressalva aceita em emulação mobile; os ícones sociais e demais ativos pendentes continuam sem autorização pública irrestrita. A Sprint 17.3 foi homologada tecnicamente no escopo acadêmico, com ressalvas documentadas, sem autorização de publicação pública.
+
+## Homologação técnica final da Sprint 17.3 — 16/12/2026
+
+O Product Owner homologou tecnicamente a integração local no escopo acadêmico após avaliação manual dos dez itens: Home; Cardápio Digital; Footer Premium Compact; Golden Petit Gâteau no Cardápio e no Personalize; G2P Personalize; G2P Order Bag; Cardápio PDF; Política de Privacidade; Termos de Uso; e navegação/composição mobile.
+
+Esta homologação preserva a limitação aceita do Google Maps mobile, as pendências de direitos e procedência dos ativos, a avaliação de privacidade do conteúdo externo, as limitações ambientais dos testes automatizados, a validação estrutural automatizada inconclusiva dos PDFs, a ausência de certificação integral de acessibilidade/jurídica e a sincronização futura com o Figma. Não constitui autorização de publicação pública.
+
+## Consolidação de encerramento — ícones e mídias (22/12/2026)
+
+Este registro atualiza o estado corrente; registros anteriores são históricos. Opção B (pictogramas genéricos) homologada no HTML desktop e mobile. Ícones de localização e horário homologados pelo PO em 320, 360, 390, 430 e 1440 px; CSS salvo conferido. Figma Mobile atualizado e aprovado visualmente; reconferência do componente desktop pendente. Nenhum commit, merge ou deploy confirmado nesta etapa.
+
+- Localização: Solar Map Point Outline, 480 Design, [fonte](https://github.com/480-Design/Solar-Icon-Set), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) conforme identificação anterior da coleção; adaptação de cor dourada e dimensionamento. Correspondência individual e termos da versão original ainda a confirmar.
+- Horário: candidato Solar Clock Square Bold Duotone; atribuição à coleção Solar/480 Design condicionada à confirmação individual.
+- Golden Line: produção do grupo no Figma e reprodução no HTML, conforme declaração do PO.
+- Poster separado Nossa Proposta: PO declara extração do vídeo Nossa Proposta (Pexels 5488025, Bonus Studio). Registro anterior da foto 5488051 permanece como evidência conflitante, não como origem confirmada. Correspondência técnica pendente.
+- PDFs: tamanhos e SHA-256 atualizados conforme terminal do PO; revisão de conteúdo incorporado pendente.
+- A licença geral não comprova a origem individual. Publicação condicionada à auditoria restante; não constitui parecer jurídico.

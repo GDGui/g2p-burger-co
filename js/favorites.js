@@ -1,6 +1,7 @@
 import { setupMotionControl } from "./motion-control.js";
 import { products } from "./catalog.js";
 import { openPersonalize } from "./personalize-ui.js";
+import { openOrderBag } from "./order-bag-ui.js";
 
 export function initFavorites(section) {
   const featured = products.filter((product) => product.category === "favoritos");
@@ -13,8 +14,6 @@ export function initFavorites(section) {
   });
   const track = section.querySelector(".favorites-track");
   const controls = section.querySelectorAll(".favorites-pagination button");
-  const dialog = section.querySelector(".favorite-dialog");
-  const closeDialog = section.querySelector("[data-favorites-close]");
   const addButtons = section.querySelectorAll("[data-favorite-add]");
   const reducedMotion = matchMedia("(prefers-reduced-motion: reduce)");
   const desktop = matchMedia("(min-width: 68em)");
@@ -22,7 +21,6 @@ export function initFavorites(section) {
   let activeIndex = 0;
   let animationFrame;
   let revealObserver;
-  let dialogSource;
   let pointerStart;
   let slideFrame;
   let autoplayId;
@@ -36,7 +34,7 @@ export function initFavorites(section) {
 
   function scheduleAutoplay() {
     clearTimeout(autoplayId);
-    if (reducedMotion.matches || manuallyPaused || !visible || document.hidden || dragging || sliding || dialog.open || document.querySelector(".personalize-dialog[open]")) return;
+    if (reducedMotion.matches || manuallyPaused || !visible || document.hidden || dragging || sliding || document.querySelector(".personalize-dialog[open], .order-bag[open], .quick-order[open]")) return;
     autoplayId = setTimeout(() => scrollToIndex((activeIndex + 1) % controls.length), 4000);
   }
 
@@ -195,14 +193,17 @@ export function initFavorites(section) {
 
   addButtons.forEach((button, index) => {
     button.addEventListener("click", () => {
-      openPersonalize(featured[index].id, button);
+      openPersonalize(featured[index].id, button, undefined, {
+        onClose(saved) {
+          if (saved) openOrderBag(button, { onClose: scheduleAutoplay });
+          else { button.focus(); scheduleAutoplay(); }
+        },
+      });
       scheduleAutoplay();
-      document.querySelector(".personalize-dialog").addEventListener("close", scheduleAutoplay, { once: true });
     });
   });
 
-  closeDialog.addEventListener("click", () => dialog.close());
-  dialog.addEventListener("close", () => { dialogSource?.focus(); scheduleAutoplay(); });
+  document.addEventListener("close", () => queueMicrotask(scheduleAutoplay), true);
   reducedMotion.addEventListener("change", () => { toggle.hidden = reducedMotion.matches; updateMotion(); scheduleAutoplay(); });
   desktop.addEventListener("change", updateMotion);
   setActive(0);

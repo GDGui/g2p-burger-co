@@ -11,6 +11,9 @@
  panel.querySelector('[data-submit]').click(); await waitFor(()=>!document.querySelector('.personalize-dialog[open]'),'adição Home');
  check('Home adiciona e badge', orderBag.snapshot().count===1 && document.querySelector('.header-bag-count').textContent==='1');
  await waitFor(()=>!document.querySelector('.personalize-dialog'),'fechamento Home');
+ const openedBag=await waitFor(()=>document.querySelector('.order-bag[open]'),'sacola automática Home');
+ check('sacola automática',openedBag.querySelector('.order-bag-item h3').textContent==='Classique Burger');
+ await close(openedBag,()=>openedBag.close());
  const source=document.querySelector('.header-bag');
  for(const product of products) {
    openPersonalize(product.id,source); panel=document.querySelector('.personalize-dialog[open]');

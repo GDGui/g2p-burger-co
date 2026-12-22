@@ -1,11 +1,29 @@
 # Histórico de versões
 
+## Pictogramas de contato — opção B (21/12/2026)
+
+Por autorização do PO, a versão corrente de Home e Cardápio Digital (desktop e mobile) substitui os três logotipos de terceiros por pictogramas genéricos de galeria, comunidade e mensagem, gerados para o projeto com Figma AI e refinados com auxílio do ChatGPT. Os SVGs locais usam traço dourado #E0A96D, 24 × 24 px e rótulos explícitos (Instagram, Facebook e WhatsApp). Os nomes identificam apenas canais demonstrativos: não há perfis verificados, links comerciais, vínculo ou endosso. Não se reivindica exclusividade autoral dos pictogramas. A substituição não altera as demais restrições de mídia e publicação. Opção B homologada visualmente pelo PO no HTML desktop e mobile; publicação permanece pendente. Registros anteriores sobre os logotipos descrevem estados históricos, não a composição atual.
+
+## Histórico do ajuste de escopo — 21/12/2026
+
+A seção ACOMPANHE A G2P passa a apresentar somente Instagram, Facebook e WhatsApp, com contatos demonstrativos e sem destinos externos. O quarto canal e seu SVG foram retirados da versão corrente por decisão do PO. Naquele momento, a remoção não liberava os direitos dos três ícones restantes nem dos demais ativos. Homologação do ajuste e publicação permanecem pendentes.
+
+## Consolidação final — situação vigente
+
+A Sprint 17.3 foi homologada pelo PO no escopo acadêmico, incluindo a escolha rápida e os fluxos de personalização e sacola. A Sprint 18 (gravação) foi dispensada, não homologada. As quatro suítes executadas pelo PO em Chrome via Live Server local passaram 77/77 testes, sem falhas: motor 28, Personalize UI 11, Order Bag 23 e escolha rápida 15. Não se trata de nova execução E2E completa nem de certificação de acessibilidade. Os registros anteriores descrevem o estado de suas respectivas etapas.
+
+O Figma foi organizado em oito páginas numeradas, com sete novos guias e índice inicial atualizado. Foram substituídas 24 instâncias sociais nas telas e modelos ativos e oito no arquivo histórico por SVGs locais; o PO aprovou visualmente as telas oficiais. As oito substituições históricas tiveram validação estrutural; inspeção visual final pendente. A exportação .fig, a revisão de direitos, a validação de hospedagem e a publicação definitiva permanecem pendentes. Não há novo commit, push ou deploy desta consolidação.
+
+---
+
 ## Sprint 17.3 — consolidação de autoria e autorização pública — 16/12/2026
 
 - Registrada a declaração do PO Guilherme Dourado Nascimento sobre autoria do grupo, concordância dos três integrantes com divulgação pública, materiais gerados por IA para a G2P, fontes externas Pexels/Unsplash e produção dos três PDFs.
 - Reclassificados os 78 registros do inventário: 72 recursos presentes, cinco documentos de licença OFL e um registro histórico ausente. A declaração não foi tratada como prova jurídica independente nem como exclusividade autoral de materiais gerados por IA.
 - Concentradas as ressalvas remanescentes nas associações e correspondências de fotografias e vídeos externos. Nenhum código funcional, ativo homologado ou Figma foi alterado; não houve commit, push ou publicação.
 - Reconciliada a contagem de pendências: dez recursos externos e o 11º recurso `assets/images/restaurant/nossa-proposta-video-poster.webp`, usado pelo vídeo e ainda sem origem comprovada. Registrada a confirmação declaratória do PO sobre a correspondência do vídeo com o Pexels 5488025, sem tratá-la como comprovação técnica independente.
+- Integrado o Golden Petit Gâteau homologado pelo PO, preservando o caminho funcional e sem alterações em código: WebP 1536 × 1024, 441.314 bytes, SHA-256 `645652584e7b8170687d75eb5e4a37ac5ce7751a99dc06e35aae24aa7ce30eaf`.
+- Consolidadas as declarações do PO para sete imagens, três vídeos e quatro posters. As declarações foram diferenciadas de comprovações técnicas independentes; a Sprint 17.3 continua sem homologação final.
 
 ## Sprint 17.3 — revisão editorial em andamento — 16/12/2026
 
@@ -218,3 +236,26 @@ Corrigidos erro de sintaxe da sacola, Escape em diálogo aninhado, associação 
 - PDF extraído localmente e confrontado por página com 40 produtos; referências Figma e comparação visual das 16 fotografias registradas em PERSONALIZACAO.md. Associação individual de preço no PDF exige cuidado com a extração em colunas.
 - Inventário técnico e classificação de 63 recursos atualizados; seis fontes com OFL, 32 recursos com documentação incompleta ou condições pendentes e 25 com origem ou direitos não comprovados. Direitos do Signature Steam e origem/adequação de Golden Fresh continuam bloqueadores.
 - Verificações automatizadas de mídia, movimento reduzido, toque simulado, contraste nominal e sacola preenchida executadas em Chrome; limites e pendências registrados. Não há autorização para publicação nem homologação das Sprints 14, 15 ou 16.
+
+## Sprint 17.3 — integração local consolidada — 16/12/2026
+
+- Integrado o Footer Premium Compact homologado pelo PO em Home e Cardápio Digital, incluindo composição social demonstrativa, mapa incorporado, link externo para exploração dos Jardins, barra institucional e preservação de Signature Steam, pausa e navegação por teclado.
+- Instalados `assets/documents/politica-de-privacidade-g2p.pdf` e `assets/documents/cardapio-g2p.pdf` a partir dos PDFs revisados conferidos por SHA-256. `termos-de-uso-g2p.pdf` e `golden-petit-gateau.webp` permaneceram inalterados.
+- Mantidas a limitação aceita do Google Maps mobile, a pendência dos direitos/procedência dos quatro ícones sociais, as demais restrições de publicação e a sincronização futura com o Figma. Nenhuma operação de versionamento ou publicação foi realizada.
+
+### Homologação técnica final — 16/12/2026
+
+- O PO Guilherme Dourado Nascimento aprovou manualmente os dez itens da Sprint 17.3 no escopo acadêmico: Home; Cardápio Digital; Footer; Golden Petit Gâteau no Cardápio e Personalize; Personalize; Order Bag; Cardápio PDF; Política de Privacidade; Termos de Uso; e mobile.
+- A aprovação manual complementa, sem substituir, os testes automatizados, verificações estáticas e validações estruturais inconclusivas registrados no relatório.
+- Permanecem bloqueios de publicação: direitos/procedência dos ícones e demais ativos, avaliação de privacidade do Google Maps, limitações ambientais de automação, ausência de certificação integral de acessibilidade/jurídica e sincronização pendente do Figma.
+
+## 18/12/2026 — proposta de consolidação final 17.3 (não versionada)
+
+- Favoritos web passam a abrir a sacola após confirmação, sem o diálogo legado.
+- Escolha rápida adicionada à sacola: oito filtros, catálogo único, retorno à sacola e cancelamento sem inclusão.
+- Espaçamento social refinado; protótipo Figma corrigido para três variantes desktop, três mobile e um ponto inicial por dispositivo.
+- Regressão de navegador pendente; versão homologada e tags anteriores preservadas. Ver [relatório](RELATORIO-CONSOLIDACAO-FINAL.md).
+
+## Consolidação de encerramento — ícones e mídias (22/12/2026)
+
+Este registro atualiza o estado corrente; registros anteriores são históricos. Opção B (pictogramas genéricos) homologada no HTML desktop e mobile. Ícones de localização e horário homologados pelo PO em 320, 360, 390, 430 e 1440 px; CSS salvo conferido. Figma Mobile atualizado e aprovado visualmente; reconferência do componente desktop pendente. Nenhum commit, merge ou deploy confirmado nesta etapa.

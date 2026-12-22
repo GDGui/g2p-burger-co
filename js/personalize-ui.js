@@ -78,9 +78,10 @@ export function openPersonalize(id, source, existing, options = {}) {
     const row = el("div", null, "personalize-row"); row.append(el("span", "Quantidade", "personalize-row-label"), counter("produto", config.quantity, 1, Number.MAX_SAFE_INTEGER, count => { config.quantity = count; })); other.append(row);
     restore = el("button", "Restaurar configuração", "personalize-restore"); restore.type = "button"; restore.addEventListener("click", async () => { if (await confirmG2P({ title: "Restaurar configuração?", description: "Suas escolhas serão substituídas pela configuração original.", confirmLabel: "Restaurar", source: restore })) { config = originalConfiguration(id); render(); dialog.querySelector("[data-close]").focus(); } }); other.append(restore); update();
   }
+  let saved = false;
   const previousOverflow = document.documentElement.style.overflow;
-  dialog.addEventListener("close", () => { document.documentElement.style.overflow = previousOverflow; dialog.remove(); if (options.onClose) options.onClose(); else source?.focus(); });
+  dialog.addEventListener("close", () => { document.documentElement.style.overflow = previousOverflow; dialog.remove(); if (options.onClose) options.onClose(saved); else source?.focus(); });
   dialog.addEventListener("click", e => { if (e.target.closest("[data-close]") || (e.target === dialog && matchMedia("(min-width: 768px)").matches)) dialog.close(); });
-  dialog.querySelector("[data-submit]").addEventListener("click", () => { try { const normalized = normalizeConfiguration(config); if (options.onSave) options.onSave(normalized); else orderBag.add(normalized); dialog.close(); } catch (error) { dialog.querySelector(".personalize-error").textContent = `Não foi possível salvar: ${error.message}`; } });
+  dialog.querySelector("[data-submit]").addEventListener("click", () => { try { const normalized = normalizeConfiguration(config); if (options.onSave) options.onSave(normalized); else orderBag.add(normalized); saved = true; dialog.close(); } catch (error) { dialog.querySelector(".personalize-error").textContent = `Não foi possível salvar: ${error.message}`; } });
   trap(dialog); document.body.append(dialog); render(); document.documentElement.style.overflow = "hidden"; dialog.showModal(); dialog.querySelector("[data-close]").focus();
 }
