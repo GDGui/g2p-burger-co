@@ -542,9 +542,9 @@ svg {
   inset-block-start: 100%;
   inset-inline: 0;
   pointer-events: none;
-  opacity: .35;
-  filter: blur(2.8px);
-  transform: scaleY(-.45) translateY(-100%);
+  opacity: .45;
+  filter: blur(2px);
+  transform: none;
   transform-origin: top;
 }
 
