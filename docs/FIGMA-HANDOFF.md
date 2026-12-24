@@ -1,14 +1,24 @@
 # G2P Burger & Co. — Design Handoff
 
-## Pictogramas de contato — opção B (21/12/2026)
+## Referência vigente — Figma pessoal (23/12/2026)
 
-Por autorização do PO, a versão corrente de Home e Cardápio Digital (desktop e mobile) substitui os três logotipos de terceiros por pictogramas genéricos de galeria, comunidade e mensagem, gerados para o projeto com Figma AI e refinados com auxílio do ChatGPT. Os SVGs locais usam traço dourado #E0A96D, 24 × 24 px e rótulos explícitos (Instagram, Facebook e WhatsApp). Os nomes identificam apenas canais demonstrativos: não há perfis verificados, links comerciais, vínculo ou endosso. Não se reivindica exclusividade autoral dos pictogramas. A substituição não altera as demais restrições de mídia e publicação. Opção B homologada visualmente pelo PO no HTML desktop e mobile; publicação permanece pendente. Registros anteriores sobre os logotipos descrevem estados históricos, não a composição atual.
+[Design no Figma pessoal](https://www.figma.com/design/daplmSY2ZiGAk3pmKZZ5b9/) · [Protótipo desktop](https://www.figma.com/proto/daplmSY2ZiGAk3pmKZZ5b9/?node-id=3153-1500&starting-point-node-id=3153%3A1500) · [Demonstração web](https://gdgui.github.io/g2p-burger-co/)
+
+O PO duplicou o projeto para a conta pessoal, preservando a estrutura e as interações. A primeira recuperação por importação de .fig não preservou todos os vídeos e animações; a duplicação posterior foi homologada pelo PO em todos os 11 itens conferidos. O link pessoal é a referência para apresentação e navegação pelos guias e fluxos desktop/mobile. O acesso anônimo ainda requer conferência independente.
+
+Os links, IDs, medidas e variantes do arquivo estudantil permanecem abaixo como evidência histórica de implementação. Não são o ponto de partida vigente para apresentação. Não se presume correspondência geométrica integral de todos os componentes da cópia.
+
+Nenhuma alteração funcional ou visual está incluída nesta revisão de documentação. Créditos dos ativos: [complemento de encerramento](CREDITOS-ENCERRAMENTO.md).
+
+## Histórico — pictogramas de contato (21/12/2026)
+
+Por autorização do PO, a versão corrente de Home e Cardápio Digital (desktop e mobile) substitui os três logotipos de terceiros por pictogramas genéricos de galeria, comunidade e mensagem, gerados para o projeto com Figma AI e refinados com auxílio do ChatGPT. Os SVGs locais usam traço dourado #E0A96D, 24 × 24 px e rótulos explícitos (Instagram, Facebook e WhatsApp). Os nomes identificam apenas canais demonstrativos: não há perfis verificados, links comerciais, vínculo ou endosso. Não se reivindica exclusividade autoral dos pictogramas. A substituição não altera as demais restrições de mídia e publicação. Opção B homologada visualmente pelo PO no HTML desktop e mobile; a publicação ainda estava pendente naquela etapa. Registros anteriores sobre os logotipos descrevem estados históricos, não a composição atual.
 
 ## Histórico do ajuste de escopo — 21/12/2026
 
-A seção ACOMPANHE A G2P passa a apresentar somente Instagram, Facebook e WhatsApp, com contatos demonstrativos e sem destinos externos. O quarto canal e seu SVG foram retirados da versão corrente por decisão do PO. Naquele momento, a remoção não liberava os direitos dos três ícones restantes nem dos demais ativos. Homologação do ajuste e publicação permanecem pendentes.
+A seção ACOMPANHE A G2P passa a apresentar somente Instagram, Facebook e WhatsApp, com contatos demonstrativos e sem destinos externos. O quarto canal e seu SVG foram retirados da versão corrente por decisão do PO. Naquele momento, a remoção não liberava os direitos dos três ícones restantes nem dos demais ativos. A homologação do ajuste e a publicação ainda estavam pendentes naquela etapa.
 
-## Consolidação final — situação vigente
+## Consolidação final — registro histórico
 
 A Sprint 17.3 foi homologada pelo PO no escopo acadêmico, incluindo a escolha rápida e os fluxos de personalização e sacola. A Sprint 18 (gravação) foi dispensada, não homologada. As quatro suítes executadas pelo PO em Chrome via Live Server local passaram 77/77 testes, sem falhas: motor 28, Personalize UI 11, Order Bag 23 e escolha rápida 15. Não se trata de nova execução E2E completa nem de certificação de acessibilidade. Os registros anteriores descrevem o estado de suas respectivas etapas.
 
@@ -16,7 +26,7 @@ O Figma foi organizado em oito páginas numeradas, com sete novos guias e índic
 
 ---
 
-## Estado vigente — 16/12/2026
+## Estado histórico — 16/12/2026
 
 A referência homologada da implementação web é `v2.0.1-academic` (commit `7283beb2eca9bb134e137f63ea4761130df1891b`), enviada à branch `develop` em 13/12/2026. A Sprint 17.3 está em revisão editorial; não implica nova homologação, integração à main ou autorização de divulgação pública. O Figma permanece referência de design. A comparação visual exaustiva com a versão atual ainda não foi realizada.
 
@@ -74,7 +84,7 @@ Os arquivos horizontais e experimentais anteriores foram descontinuados após ba
 
 Status: v1.0 — referência de implementação incremental, decisões funcionais homologadas pelo responsável em 01/12/2026. Fonte: leitura direta do Figma e decisões registradas na conversa. A exclusão autorizada da camada residual 23:1057 ocorreu na revisão anterior. Esta versão não altera o Figma e não autoriza por si só a edição de código, versionamento ou publicação. Pendências de implementação e validação permanecem na seção 13.
 
-## 1. Referências oficiais
+## 1. Referências históricas do arquivo estudantil
 
 - [Home desktop](https://www.figma.com/design/SQloJFtpzJqTohIiZYxkb0/?node-id=1-1511): 1440 × 4151 px.
 - [Home mobile](https://www.figma.com/design/SQloJFtpzJqTohIiZYxkb0/?node-id=2618-49): 390 × 5244,5 px.
@@ -381,6 +391,6 @@ Após a homologação técnica acadêmica da Sprint 17.3, a sincronização defi
 
 ## Consolidação de encerramento — ícones e mídias (22/12/2026)
 
-Este registro atualiza o estado corrente; registros anteriores são históricos. Opção B (pictogramas genéricos) homologada no HTML desktop e mobile. Ícones de localização e horário homologados pelo PO em 320, 360, 390, 430 e 1440 px; CSS salvo conferido. Figma Mobile atualizado e aprovado visualmente; reconferência do componente desktop pendente. Nenhum commit, merge ou deploy confirmado nesta etapa.
+Registro histórico da etapa de 22/12/2026; consulte o estado vigente de encerramento acima. Opção B (pictogramas genéricos) homologada no HTML desktop e mobile. Ícones de localização e horário homologados pelo PO em 320, 360, 390, 430 e 1440 px; CSS salvo conferido. Figma Mobile atualizado e aprovado visualmente; reconferência do componente desktop pendente. Nenhum commit, merge ou deploy confirmado nesta etapa.
 
 Nosso Espaço: mobile 20 × 20 px, coluna 20 px, gap 10 px; desktop coluna 24 px, gap 12 px, dimensões intrínsecas; gap entre linhas 16 px. CSS desktop a partir de 68em. SVGs decorativos com alt vazio.

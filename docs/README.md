@@ -2,7 +2,7 @@
 
 ## Estado vigente
 
-Consulte a seção de consolidação final do [Roadmap](ROADMAP.md) e do [relatório](RELATORIO-CONSOLIDACAO-FINAL.md). Sprint 18 dispensada; 77/77 testes locais aprovados. Publicação definitiva pendente.
+Sprint 17.3 homologada no escopo acadêmico; Sprint 18 dispensada pelo PO. A regressão local registrada passou 77/77 testes. Implementação web publicada, `main` e `develop` sincronizadas em `0d93b1f` antes desta revisão documental. Migração do Figma pessoal homologada pelo PO (11 itens). Consulte o [registro atual de entrega](ENTREGA-FINAL.md#estado-da-entrega--23122026) e o [Roadmap](ROADMAP.md). Os relatórios e checklists de sprints preservam o estado histórico de cada etapa; não substituem este registro atual.
 
 ---
 
@@ -33,13 +33,16 @@ Referências técnicas e registros históricos da implementação acadêmica V2.
 - [Roteiro de apresentação](ROTEIRO-APRESENTACAO.md) — referência para a etapa audiovisual.
 
 ## Créditos e direitos
+- [Complemento de créditos de encerramento](CREDITOS-ENCERRAMENTO.md) — comparação dos ícones Solar e declarações finais do PO.
 - [Créditos de mídia](IMAGE-CREDITS.md), [matriz de direitos](MATRIZ-DIREITOS-17.md), [inventário](INVENTARIO.csv) e [classificação do repositório](CLASSIFICACAO-REPOSITORIO.csv).
 - [Cardápio PDF](../assets/documents/cardapio-g2p.pdf), [Política de Privacidade](../assets/documents/politica-de-privacidade-g2p.pdf) e [Termos de Uso](../assets/documents/termos-de-uso-g2p.pdf).
 
 ## Referências externas
-- [Figma oficial](https://www.figma.com/design/SQloJFtpzJqTohIiZYxkb0/)
+- [Figma pessoal — design](https://www.figma.com/design/daplmSY2ZiGAk3pmKZZ5b9/)
+- [Protótipo desktop](https://www.figma.com/proto/daplmSY2ZiGAk3pmKZZ5b9/?node-id=3153-1500&starting-point-node-id=3153%3A1500)
+- [Demonstração web](https://gdgui.github.io/g2p-burger-co/)
 - [Repositório](https://github.com/GDGui/g2p-burger-co)
 
 ## Consolidação de encerramento — ícones e mídias (22/12/2026)
 
-Este registro atualiza o estado corrente; registros anteriores são históricos. Opção B (pictogramas genéricos) homologada no HTML desktop e mobile. Ícones de localização e horário homologados pelo PO em 320, 360, 390, 430 e 1440 px; CSS salvo conferido. Figma Mobile atualizado e aprovado visualmente; reconferência do componente desktop pendente. Nenhum commit, merge ou deploy confirmado nesta etapa.
+Registro histórico da etapa de 22/12/2026; consulte o estado vigente de encerramento acima. Opção B (pictogramas genéricos) homologada no HTML desktop e mobile. Ícones de localização e horário homologados pelo PO em 320, 360, 390, 430 e 1440 px; CSS salvo conferido. Figma Mobile atualizado e aprovado visualmente; reconferência do componente desktop pendente. Nenhum commit, merge ou deploy confirmado nesta etapa.

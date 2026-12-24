@@ -1,14 +1,38 @@
 # Entrega final — G2P Burger & Co.
 
-## Pictogramas de contato — opção B (21/12/2026)
+## Estado da entrega — 23/12/2026
 
-Por autorização do PO, a versão corrente de Home e Cardápio Digital (desktop e mobile) substitui os três logotipos de terceiros por pictogramas genéricos de galeria, comunidade e mensagem, gerados para o projeto com Figma AI e refinados com auxílio do ChatGPT. Os SVGs locais usam traço dourado #E0A96D, 24 × 24 px e rótulos explícitos (Instagram, Facebook e WhatsApp). Os nomes identificam apenas canais demonstrativos: não há perfis verificados, links comerciais, vínculo ou endosso. Não se reivindica exclusividade autoral dos pictogramas. A substituição não altera as demais restrições de mídia e publicação. Opção B homologada visualmente pelo PO no HTML desktop e mobile; publicação permanece pendente. Registros anteriores sobre os logotipos descrevem estados históricos, não a composição atual.
+[Design no Figma pessoal](https://www.figma.com/design/daplmSY2ZiGAk3pmKZZ5b9/) · [Protótipo desktop](https://www.figma.com/proto/daplmSY2ZiGAk3pmKZZ5b9/?node-id=3153-1500&starting-point-node-id=3153%3A1500) · [Demonstração web](https://gdgui.github.io/g2p-burger-co/)
+
+| Frente | Estado registrado |
+|---|---|
+| Implementação web | Publicada no GitHub Pages; último commit funcional `0d93b1f` (ajuste da sombra de Nossa Inspiração aprovado em desktop e mobile). |
+| Git | `main`, `develop` e respectivas referências remotas no mesmo commit funcional, conforme terminal do PO. |
+| Sprint 17.3 | Homologada pelo PO no escopo acadêmico. Regressão registrada: 77/77 testes locais. |
+| Sprint 18 | Dispensada pelo PO; não executada nem homologada. |
+| Figma pessoal | Duplicação homologada pelo PO em 11 itens, incluindo vídeos e animações. O arquivo estudantil permanece referência histórica. |
+| Créditos | [Complemento de encerramento](CREDITOS-ENCERRAMENTO.md) versionado em `88ca1e8`; ressalvas remanescentes documentadas. |
+| Encerramento administrativo | Revisão documental, confirmação de acesso ao protótipo e verificação das cópias de segurança antes da limpeza local. |
+
+### Preservação e recuperação
+
+O PO preparou cinco arquivos: código final em ZIP, histórico Git em bundle, arquivo histórico em ZIP, exportação .fig estudantil e exportação .fig pessoal. O ZIP do código e o histórico foram extraídos com sucesso; o bundle foi clonado e conferido com `git fsck --full`, sem indicação de corrupção. O manifesto SHA-256 permite conferir a integridade das cópias. A homologação do Figma online não equivale a testar novamente a importação de cada .fig.
+
+Os backups de recuperação e o histórico de trabalho são separados do portfólio público. A cópia externa deve ser confirmada por download e comparação SHA-256 antes de excluir originais, e os arquivos de código, bundle e manifesto devem refletir a revisão documental concluída.
+
+### Limites mantidos
+
+A entrega é acadêmica e demonstrativa, sem operação comercial. A disponibilização técnica não certifica conformidade jurídica integral, direitos de terceiros, acessibilidade WCAG ou cobertura universal de dispositivos. As atribuições Solar, decisões relativas ao Golden Fresh e ao poster de Nossa Proposta e ressalvas de correspondência/licença estão no [complemento de créditos](CREDITOS-ENCERRAMENTO.md) e na [matriz de direitos](MATRIZ-DIREITOS-17.md). A limitação aceita do mapa em emulação mobile continua registrada. Os relatos de etapas anteriores abaixo são históricos.
+
+## Histórico — pictogramas de contato (21/12/2026)
+
+Por autorização do PO, a versão corrente de Home e Cardápio Digital (desktop e mobile) substitui os três logotipos de terceiros por pictogramas genéricos de galeria, comunidade e mensagem, gerados para o projeto com Figma AI e refinados com auxílio do ChatGPT. Os SVGs locais usam traço dourado #E0A96D, 24 × 24 px e rótulos explícitos (Instagram, Facebook e WhatsApp). Os nomes identificam apenas canais demonstrativos: não há perfis verificados, links comerciais, vínculo ou endosso. Não se reivindica exclusividade autoral dos pictogramas. A substituição não altera as demais restrições de mídia e publicação. Opção B homologada visualmente pelo PO no HTML desktop e mobile; a publicação ainda estava pendente naquela etapa. Registros anteriores sobre os logotipos descrevem estados históricos, não a composição atual.
 
 ## Histórico do ajuste de escopo — 21/12/2026
 
-A seção ACOMPANHE A G2P passa a apresentar somente Instagram, Facebook e WhatsApp, com contatos demonstrativos e sem destinos externos. O quarto canal e seu SVG foram retirados da versão corrente por decisão do PO. Naquele momento, a remoção não liberava os direitos dos três ícones restantes nem dos demais ativos. Homologação do ajuste e publicação permanecem pendentes.
+A seção ACOMPANHE A G2P passa a apresentar somente Instagram, Facebook e WhatsApp, com contatos demonstrativos e sem destinos externos. O quarto canal e seu SVG foram retirados da versão corrente por decisão do PO. Naquele momento, a remoção não liberava os direitos dos três ícones restantes nem dos demais ativos. A homologação do ajuste e a publicação ainda estavam pendentes naquela etapa.
 
-## Consolidação final — situação vigente
+## Consolidação final — registro histórico
 
 A Sprint 17.3 foi homologada pelo PO no escopo acadêmico, incluindo a escolha rápida e os fluxos de personalização e sacola. A Sprint 18 (gravação) foi dispensada, não homologada. As quatro suítes executadas pelo PO em Chrome via Live Server local passaram 77/77 testes, sem falhas: motor 28, Personalize UI 11, Order Bag 23 e escolha rápida 15. Não se trata de nova execução E2E completa nem de certificação de acessibilidade. Os registros anteriores descrevem o estado de suas respectivas etapas.
 
@@ -16,7 +40,7 @@ O Figma foi organizado em oito páginas numeradas, com sete novos guias e índic
 
 ---
 
-## Estado vigente — 16/12/2026
+## Estado histórico — 16/12/2026
 
 A referência homologada da implementação web é `v2.0.1-academic` (commit `7283beb2eca9bb134e137f63ea4761130df1891b`), enviada à branch `develop` em 13/12/2026. A Sprint 17.3 está em revisão editorial; não implica nova homologação, integração à main ou autorização de divulgação pública.
 
@@ -26,7 +50,7 @@ G2P Burger & Co. é uma hamburgueria fictícia criada para um projeto acadêmico
 
 ## Identidade, Design System e processo
 
-A identidade combina superfícies cocoa e charcoal, dourado brass e off-white; Playfair Display compõe títulos editoriais e Inter, textos e controles. Fotografias, componentes com raio de 8 px, Golden Flow e movimentos pontuais sustentam a apresentação premium. O [Design System](DESIGN-SYSTEM.md) e o [handoff](FIGMA-HANDOFF.md) registram decisões e limitações. O [Figma oficial](https://www.figma.com/design/SQloJFtpzJqTohIiZYxkb0/) é a referência visual; suas telas foram adaptadas para HTML semântico, CSS responsivo e módulos JavaScript puros. Não há framework nem backend.
+A identidade combina superfícies cocoa e charcoal, dourado brass e off-white; Playfair Display compõe títulos editoriais e Inter, textos e controles. Fotografias, componentes com raio de 8 px, Golden Flow e movimentos pontuais sustentam a apresentação premium. O [Design System](DESIGN-SYSTEM.md) e o [handoff](FIGMA-HANDOFF.md) registram decisões e limitações. O [Figma pessoal](https://www.figma.com/design/daplmSY2ZiGAk3pmKZZ5b9/) é a referência visual vigente; suas telas foram adaptadas para HTML semântico, CSS responsivo e módulos JavaScript puros. Não há framework nem backend.
 
 Na Sprint 17.2, foram instalados o favicon institucional derivado da marca circular V2, a correção responsiva de Golden Reflection e a padronização visual da G2P Order Bag com o Personalize. O Header usa o rótulo CARDÁPIO. As seis capturas oficiais ficam em [`docs/screenshots/`](screenshots/). Esses refinamentos são posteriores à versão congelada na tag `v2.0.0-academic-final`.
 
@@ -76,7 +100,7 @@ Esta homologação preserva a limitação aceita do Google Maps mobile, as pend�
 
 ## Consolidação de encerramento — ícones e mídias (22/12/2026)
 
-Este registro atualiza o estado corrente; registros anteriores são históricos. Opção B (pictogramas genéricos) homologada no HTML desktop e mobile. Ícones de localização e horário homologados pelo PO em 320, 360, 390, 430 e 1440 px; CSS salvo conferido. Figma Mobile atualizado e aprovado visualmente; reconferência do componente desktop pendente. Nenhum commit, merge ou deploy confirmado nesta etapa.
+Registro histórico da etapa de 22/12/2026; consulte o estado vigente de encerramento acima. Opção B (pictogramas genéricos) homologada no HTML desktop e mobile. Ícones de localização e horário homologados pelo PO em 320, 360, 390, 430 e 1440 px; CSS salvo conferido. Figma Mobile atualizado e aprovado visualmente; reconferência do componente desktop pendente. Nenhum commit, merge ou deploy confirmado nesta etapa.
 
 - Localização: Solar Map Point Outline, 480 Design, [fonte](https://github.com/480-Design/Solar-Icon-Set), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) conforme identificação anterior da coleção; adaptação de cor dourada e dimensionamento. Correspondência individual e termos da versão original ainda a confirmar.
 - Horário: candidato Solar Clock Square Bold Duotone; atribuição à coleção Solar/480 Design condicionada à confirmação individual.
